@@ -41,7 +41,7 @@ function propertyGroups(host, initial = []) {
   const presets=node(host,'div');presets.className='group-add';
   const presetLabel=node(presets,'label','Reuse a Math graph preset');
   const presetSelect=node(presetLabel,'select');presetSelect.setAttribute('aria-label','Graph preset');
-  const choices=[['bar-labels','Bar category labels'],['axis-stroke','Graph axis stroke'],['pie-colors','Pie palette'],['bar-colors','Multicolor bar palette'],['multi-line-graph','Multi-line palette']];
+  const choices=[['bar-shape','Bar / histogram shape'],['bar-labels','Bar category labels'],['axis-stroke','Graph axis stroke'],['pie-colors','Pie palette'],['bar-colors','Multicolor bar palette'],['multi-line-graph','Multi-line palette']];
   for(const [id,label] of choices)presetSelect.add(new Option(label,id));
   const presetButton=node(presets,'button','+ Use preset');presetButton.type='button';
   node(presets,'p','Creates an editable copy of the current rule. Choose a preset only when it applies to your diagram.').className='group-hint';
@@ -49,7 +49,11 @@ function propertyGroups(host, initial = []) {
   presetButton.onclick=()=>{
     const entries=DATA.subjects.flatMap(s=>s.categories.flatMap(c=>c.elements));
     const key=presetSelect.value;let type,name,values={};
-    if(key==='bar-labels'){
+    if(key==='bar-shape'){
+      const rows=entries.find(e=>e.id==='bar-graph').specs;const value=label=>rows.find(r=>r.label===label)?.value||'';
+      const color=entries.find(e=>e.id==='bar-colors').specs[0].value;
+      type='Shape';name='Bar / histogram';values={'Fill':'Solid','Fill color':color,'Fill opacity':value('Bar fill opacity'),'Stroke':'With stroke','Stroke color':color,'Stroke width':value('Bar outline width'),'Stroke pattern':value('Bar outline pattern')};
+    }else if(key==='bar-labels'){
       const row=entries.find(e=>e.id==='bar-graph').specs.find(r=>r.label==='Bar labels (day/month etc)');
       const parts=row.value.split(',').map(v=>v.trim());
       if(parts.length!==4){alert('This preset has changed. Use the current bar label rule directly.');return;}

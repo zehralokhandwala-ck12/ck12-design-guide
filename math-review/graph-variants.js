@@ -22,7 +22,15 @@
   get('bar-graph').label='Bar graphs — shared rules';
   get('bar-graph').sharedRules=['graph-grid','graph-axis'];
   get('bar-graph').gradeCoverage=gradeCoverage;
-  get('bar-graph').reviewGaps=['Bar outline color, width and fill opacity are not explicit in the current approved bar rules. Historical examples show different treatments; do not infer a new standard from their pixels.'];
+  get('bar-graph').specs.push(
+    {label:'Bar outline width',value:'2 px'},
+    {label:'Bar outline pattern',value:'Solid'},
+    {label:'Bar outline color',value:'Use the assigned color from the approved bar palette'},
+    {label:'Bar fill color',value:'Same palette color as the outline'},
+    {label:'Bar fill opacity',value:'30%'},
+    {label:'Grouped bar gap — between categories',value:'4 px; applies to double bars and groups of three or more'}
+  );
+  get('bar-graph').banners.push({type:'note',text:'Historical examples may show solid fills. Use the approved 2 px outline and matching fill at 30% opacity.'});
   get('bar-graph').specs.push({label:'Grouped bar gap — within category',value:'4 px between adjacent bars; applies to double bars and groups of three or more'});
   const doubleGap=get('bar-graph').specs.find(r=>r.label==='Double bar gap');
   // Keep the original shared-card row for old links and editor history; its label restricts its scope.
@@ -35,16 +43,14 @@
       images:[image('grade-9/image4.png','Horizontal bar graph example')],gradeCoverage,
       reviewGaps:['An explicit spacing rule for category text beside horizontal bars is not supplied. The vertical-label rotation instruction must not be assumed to describe horizontal bar orientation.']},
     {id:'double-bar-graph',label:'Double bar graph',sharedRules:['bar-graph','bar-colors'],
-      specs:[{label:'Within-category bar gap',value:doubleGap.value}],
+      specs:[{label:'Within-category bar gap',value:doubleGap.value},{label:'Between-category group gap',value:'4 px'}],
       images:[image('2025/image22.png','Double bar graph — two bars per category')],gradeCoverage},
     {id:'grouped-bar-graph',label:'Grouped bar graph — three or more series',sharedRules:['bar-graph','bar-colors'],
-      specs:[{label:'Within-category bar gap',value:'4 px between adjacent bars in the same category'},{label:'Example structure',value:'Three series per category are illustrated in the reference.'}],
-      images:[image('grade-9/image6.png','Grouped bar graph — three series per category')],gradeCoverage,
-      reviewGaps:['Spacing between category groups is not separately specified.']},
-    {id:'histogram',label:'Histogram',sharedRules:[],
-      specs:[{label:'Bin gap',value:'0 px — adjacent bins touch'}],
-      images:[image('grade-10/image21.png','Histogram — axis and contiguous bins'),image('grade-9/image2.png','Histogram — income distribution')],
-      reviewGaps:['Confirm histogram fill, outline and opacity.','Confirm which shared axis, grid and typography rules apply to histograms.']}
+      specs:[{label:'Within-category bar gap',value:'4 px between adjacent bars in the same category'},{label:'Between-category group gap',value:'4 px'},{label:'Example structure',value:'Three series per category are illustrated in the reference.'}],
+      images:[image('grade-9/image6.png','Grouped bar graph — three series per category')],gradeCoverage},
+    {id:'histogram',label:'Histogram',sharedRules:['bar-graph','bar-colors','graph-axis','graph-grid'],
+      specs:[{label:'Bin gap',value:'0 px — adjacent bins touch'},{label:'Appearance and typography',value:'Use the shared bar outline, fill, palette and typography rules'},{label:'Spacing override',value:'The 0 px bin gap replaces the ordinary bar and grouped-bar spacing rules'}],
+      images:[image('grade-10/image21.png','Histogram — axis and contiguous bins'),image('grade-9/image2.png','Histogram — income distribution')]}
   ];
   graphs.elements.splice(graphs.elements.indexOf(get('bar-graph'))+1,0,...variants);
   get('linear-graph').label='Linear graph';

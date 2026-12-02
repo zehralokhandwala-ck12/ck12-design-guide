@@ -29,11 +29,11 @@ Reviewed graph sections and Word tables in Math Spec 2025 and Grade 10, plus the
 | Linear | Axis rule linked; grid rule separately available | Listed; CK12 suffix restored | 4 px / black listed; grade coverage review | Equation-line treatment review | Equation text color approved | Label offset listed in notes | Existing figures |
 | Function/inequality | Specific grid color/opacity listed; other geometry review | Listed; 10 Bold restored for axis numerals | Review | Boundary treatment review | Region shades and opacity listed | Review | Existing figures |
 | Multi-line | Review applicability | Equation text follows graph label color rule | Review | Width/dash/arrowheads review | Ordered seven-color palette approved | Review | Existing example |
-| Vertical bar | Common graph rules linked | Shared bar rules | Not presumed applicable | Bar outline review | Approved multicolor palette linked; fill opacity review | Ordinary bar gap listed | Three examples |
-| Horizontal bar | Common graph rules linked | Shared bar rules; horizontal-specific text offset review | Not presumed applicable | Bar outline review | Palette linked; fill opacity review | Ordinary bar gap; label clearance review | Horizontal example |
-| Double bar | Common graph rules linked | Shared bar rules | Not presumed applicable | Bar outline review | Palette linked; fill opacity review | 4 px within category documented | Double-bar example |
-| Grouped bar, 3+ | Common graph rules linked | Shared bar rules | Not presumed applicable | Bar outline review | Palette linked; fill opacity review | 4 px within group approved; between-group rule pending | Three-series example |
-| Histogram | Confirm inheritance | Confirm inheritance | Not presumed applicable | Outline review | Fill/opacity review | 0 px gap approved; adjacent bins touch | Two examples |
+| Vertical bar | Common graph rules linked | Shared bar rules | Not presumed applicable | 2 px solid outline approved | Approved multicolor palette linked; 30% fill opacity approved | Ordinary bar gap listed | Three examples |
+| Horizontal bar | Common graph rules linked | Shared bar rules; horizontal-specific text offset review | Not presumed applicable | 2 px solid outline approved | Palette linked; 30% fill opacity approved | Ordinary bar gap; label clearance review | Horizontal example |
+| Double bar | Common graph rules linked | Shared bar rules | Not presumed applicable | 2 px solid outline approved | Palette linked; 30% fill opacity approved | 4 px within category documented | Double-bar example |
+| Grouped bar, 3+ | Common graph rules linked | Shared bar rules | Not presumed applicable | 2 px solid outline approved | Palette linked; 30% fill opacity approved | 4 px within group approved; 4 px between groups approved | Three-series example |
+| Histogram | Shared graph axes/grid | Shared bar typography | Not presumed applicable | 2 px solid outline | Shared palette; 30% fill | 0 px gap approved; adjacent bins touch | Two examples |
 | Pie | Axes/grid not part of the documented pie rules | Listed, including inside/outside distinction | Leader points listed | Segment/leader/angle marker rules listed | Ordered eight-color palette approved | Placement cases illustrated | Existing examples retained |
 
 ## Decisions approved — 2 December 2026
@@ -48,3 +48,12 @@ Further review should establish bar outline/fill opacity and histogram inheritan
 Validate unique IDs, preservation of the nine prior bar/histogram references, direct navigation to every new card, sidebar links, search, contributor destinations, preset values, and graph tables after source corrections. Human task testing with both designers is still outstanding; browser checks do not replace it.
 
 Completed automated checks: graph IDs are unique; all nine prior bar/histogram references still exist; the Graphs page renders 14 cards; new types appear in contributor destinations; sidebar navigation reaches the horizontal card; histogram search resolves to its own card; presets reproduce the approved bar colors and CK12 label font; the restored inequality numeral style renders with 40% opacity; tested mobile view has no horizontal page overflow. The repository proposal pilot also passes with the new graph baseline. No test records were published.
+
+## Appearance decisions approved — 2 December 2026
+
+- All bars: 2 px solid outline in the assigned bar-palette color; matching fill at 30% opacity.
+- Both within-category and between-category group gaps: 4 px, including double bars and groups of three or more.
+- Histograms share bar appearance, palette, typography, common axes and grid. Their 0 px bin gap overrides all ordinary/grouped bar gap rules.
+- Ordinary ungrouped bar spacing retains the existing 1.5× bar-width rule.
+- The outline/fill, histogram inheritance and between-group questions in the initial coverage matrix are now resolved by these decisions. Historical screenshots remain placement references, not conflicting approved appearance rules.
+- The Bar / histogram shape preset starts with the first approved palette color and the shared appearance values; editors can select another palette color.
