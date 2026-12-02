@@ -54,8 +54,21 @@
   ];
   graphs.elements.splice(graphs.elements.indexOf(get('bar-graph'))+1,0,...variants);
   get('linear-graph').label='Linear graph';
-  get('linear-graph').reviewGaps=['Equation-line stroke width, dash, cap and arrowhead are not explicit in this card.','Grade-specific graph point sizes are not stated; do not substitute ordinary geometry or number-line point rules.'];
-  get('function-graph').reviewGaps=['Boundary-line width, solid/dashed treatment and arrow settings need an explicit specification.','Point treatment and its grade applicability are not stated.'];
-  get('multi-line-graph').reviewGaps=['This card specifies the ordered line palette. It does not establish line width, dash, arrowheads or point rules.'];
+  for(const id of ['linear-graph','function-graph','multi-line-graph']){
+    get(id).specs.push(
+      {label:'Plotted line stroke width',value:'2 px'},
+      {label:'Plotted line cap',value:'Round'},
+      {label:'Plotted line join',value:'Round'},
+      {label:'Plotted line arrowhead',value:'Arrow 7, 60% scale'}
+    );
+  }
+  get('linear-graph').specs.push({label:'Plotted line pattern',value:'Solid'});
+  get('multi-line-graph').specs.push({label:'Plotted line pattern',value:'Solid'});
+  get('function-graph').specs.push({label:'Boundary pattern — documented inclusive examples',value:'Solid'});
+  const pointDiameter=get('linear-graph').specs.find(r=>r.label==='Point diameter');
+  pointDiameter.value='Grade-specific; exact grade mapping pending confirmation';
+  get('linear-graph').reviewGaps=['Confirm plotted-point diameters by grade. The previous blanket 4 px rule is superseded by the grade-specific direction.','Open endpoint dimensions and treatment remain unresolved.'];
+  get('function-graph').reviewGaps=['Confirm plotted-point diameters by grade and open endpoint treatment.','Strict-inequality boundary notation is outside the supplied examples and remains unresolved; no dash dimensions have been approved.'];
+  get('multi-line-graph').reviewGaps=['Confirm plotted-point diameters by grade and open endpoint treatment.'];
   get('pie-chart').sharedRules=['pie-colors'];
 })();

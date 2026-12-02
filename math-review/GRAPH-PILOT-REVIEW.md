@@ -57,3 +57,11 @@ Completed automated checks: graph IDs are unique; all nine prior bar/histogram r
 - Ordinary ungrouped bar spacing retains the existing 1.5× bar-width rule.
 - The outline/fill, histogram inheritance and between-group questions in the initial coverage matrix are now resolved by these decisions. Historical screenshots remain placement references, not conflicting approved appearance rules.
 - The Bar / histogram shape preset starts with the first approved palette color and the shared appearance values; editors can select another palette color.
+
+## Plotted-line decisions — 2 December 2026
+
+Approved same stroke geometry as graph axes: 2 px, round cap/join, Arrow 7 at 60% for ordinary plotted lines, multiple lines and inequality boundaries. This does not replace the approved colored-line palette with axis gray.
+
+Solid lines remain the chosen style for ordinary plotted lines and the supplied inclusive-inequality examples. The proposed strict-inequality dash rule was not found in the CK-12 source documents and was not approved. Strict-inequality notation remains unresolved; the site does not claim that solid boundaries correctly represent excluded boundary points.
+
+Plotted point size must be grade-specific. Removed the blanket 4 px working rule pending confirmation of the mapping: diagram points use 10 / 6 / 4 px for Grades 6–7 / 8–9 / 10+, while number-line points use 10 / 6 / 6 px. Open endpoints also remain unresolved.
