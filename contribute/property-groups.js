@@ -27,6 +27,7 @@ function propertyGroups(host, initial = []) {
       ['Start arrowhead'], ['End arrowhead'], ['Arrowhead scale', '100%'], ['Length'], ['Notes / exceptions']
     ],
     'Spacing / canvas': [['Width'], ['Height'], ['Padding'], ['Gap'], ['Alignment'], ['Notes / exceptions']],
+    Palette: [['Primary color','#999999'],['Secondary color','#999999'],['3rd color','#999999'],['4th color','#999999'],['5th color','#999999'],['6th color','#999999'],['7th color','#999999'],['8th color','#999999'],['Notes / exceptions']],
     Custom: [['Value']]
   };
   function node(parent, tag, text) { const n=document.createElement(tag);if(text)n.textContent=text;parent.append(n);return n; }
@@ -37,7 +38,32 @@ function propertyGroups(host, initial = []) {
   for(const type of Object.keys(definitions))select.add(new Option(type,type));
   const add=node(bar,'button','+ Add group');add.type='button';
   const hint=node(host,'p','Fill only the settings you know. Blank fields are omitted, not treated as defaults. Include units for sizes and spacing.');hint.className='group-hint';
+  const presets=node(host,'div');presets.className='group-add';
+  const presetLabel=node(presets,'label','Reuse a Math graph preset');
+  const presetSelect=node(presetLabel,'select');presetSelect.setAttribute('aria-label','Graph preset');
+  const choices=[['bar-labels','Bar category labels'],['axis-stroke','Graph axis stroke'],['pie-colors','Pie palette'],['bar-colors','Multicolor bar palette'],['multi-line-graph','Multi-line palette']];
+  for(const [id,label] of choices)presetSelect.add(new Option(label,id));
+  const presetButton=node(presets,'button','+ Use preset');presetButton.type='button';
+  node(presets,'p','Creates an editable copy of the current rule. Choose a preset only when it applies to your diagram.').className='group-hint';
   const groups=[];
+  presetButton.onclick=()=>{
+    const entries=DATA.subjects.flatMap(s=>s.categories.flatMap(c=>c.elements));
+    const key=presetSelect.value;let type,name,values={};
+    if(key==='bar-labels'){
+      const row=entries.find(e=>e.id==='bar-graph').specs.find(r=>r.label==='Bar labels (day/month etc)');
+      const parts=row.value.split(',').map(v=>v.trim());
+      if(parts.length!==4){alert('This preset has changed. Use the current bar label rule directly.');return;}
+      type='Text';name='Bar category labels';values={'Font family':parts[0],'Font size':parts[1],'Text color':parts[2],'Named font style':parts[3]};
+    }else if(key==='axis-stroke'){
+      const rows=entries.find(e=>e.id==='graph-axis').specs;const value=label=>rows.find(r=>r.label===label)?.value||'';
+      type='Line / arrow';name='Graph axis';values={'Stroke color':value('Color'),'Stroke width':value('Size'),'Cap':value('Cap / Corner'),'End arrowhead':value('Arrowhead')};
+    }else{
+      const entry=entries.find(e=>e.id===key);type='Palette';name=entry.label;
+      const names=['Primary color','Secondary color','3rd color','4th color','5th color','6th color','7th color','8th color'];
+      entry.specs.forEach((r,i)=>{if(names[i])values[names[i]]=r.value;});
+    }
+    create(type,{name,values}).focus();
+  };
   function create(type, seed) {
     const box=node(list,'fieldset');box.className='property-group';node(box,'legend',type);
     const nameLabel=node(box,'label',type==='Custom'?'Property name':'Name / role');

@@ -444,6 +444,8 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 .spec-table{border:1px solid #d5dce0;table-layout:fixed}.spec-table thead th{background:#eef2f4;text-transform:none;letter-spacing:0;font-size:15px;padding:13px 16px;color:var(--text);border-bottom:1px solid #cbd3d8}.spec-table thead th:first-child{width:30%}.spec-table tbody .lc{width:30%;padding:16px;vertical-align:top;background:#f7f9fa;color:var(--text);font-size:15px;line-height:1.6;font-weight:600;text-transform:none;letter-spacing:0;border-bottom:1px solid #d5dce0}.spec-table tbody td{padding:16px!important;vertical-align:top;border-bottom:1px solid #d5dce0;font-size:15px}.spec-table tbody tr:last-child>*{border-bottom:0}.spec-table .compound-spec{gap:9px}.spec-table .compound-spec>div{grid-template-columns:150px minmax(0,1fr)}.spec-table .compound-spec dt{font-size:14px}.spec-table .compound-spec dd{font-size:15px}.spec-table .property-group-heading th{padding:15px 16px;background:#eaf0ed;border-bottom:1px solid #cbd5cf;font-size:16px;text-transform:none;letter-spacing:0}.gt th,.gt td{vertical-align:top!important}.gt .compound-spec{padding:8px;background:#f7f9fa;border:1px solid #e0e5e8;border-radius:4px}
 @media(max-width:650px){.spec-table tbody .lc,.spec-table thead th:first-child{width:36%}.spec-table .compound-spec>div{grid-template-columns:1fr;gap:2px}.spec-table tbody td,.spec-table tbody .lc{padding:12px!important}}
 .table-footnote{margin-top:9px;font-size:13px;color:var(--text-muted)}
+.shared-rule-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin:0 0 20px;font-size:15px}.shared-rule-links span{font-weight:600}.shared-rule-links a{color:var(--green-dark);text-underline-offset:3px}.graph-review{margin-bottom:20px;border:1px solid var(--border);border-radius:6px;padding:12px 16px;font-size:15px}.graph-review summary{cursor:pointer;font-weight:600}.graph-review table{margin-top:14px}.graph-review ul{padding-left:22px;margin-top:12px;line-height:1.7}
+.category-subnav a.nav-variant{padding-left:22px;font-size:13px}
 </style></head>
 <body>
 
@@ -487,10 +489,10 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 <!-- Resources dropdown panel -->
 <div id="res-dropdown" class="res-dropdown" role="region" aria-label="Downloads and resources"></div>
 
-<script src="specs.js?v=drive-audit2"></script>
+<script src="specs.js?v=drive-audit2"></script><script src="math-review/graph-variants.js?v=graphpilot1"></script>
 <script src="contribute/model.js?v=4"></script>
-<script src="contribute/save.js"></script><script src="contribute/resources.js"></script><script src="contribute/property-picker.js"></script><script src="contribute/property-groups.js?v=groups1"></script><script src="contribute/editor-session.js?v=drafts1"></script><script src="contribute/property-values.js?v=tables2"></script><script defer src="contribute/card-editor.js?v=drafts1"></script><script src="contribute/published.js?v=f209a3fac474"></script>
-<script src="math-review/guide-links.js?v=curated2"></script>
+<script src="contribute/save.js"></script><script src="contribute/resources.js"></script><script src="contribute/property-picker.js"></script><script src="contribute/property-groups.js?v=graphpilot1"></script><script src="contribute/editor-session.js?v=drafts1"></script><script src="contribute/property-values.js?v=tables2"></script><script defer src="contribute/card-editor.js?v=drafts1"></script><script src="contribute/published.js?v=f209a3fac474"></script>
+<script src="math-review/guide-links.js?v=graphpilot1"></script>
 <script>
 /* ── HELPERS ── */
 function cp(text) {
@@ -723,6 +725,12 @@ function renderEl(el, accentColor, subjectBadge) {
     </div>
     <div class="card-body">`;
 
+  if(el.sharedRules?.length){
+    const entries=SpecChanges.entries(DATA);
+    h+='<div class="shared-rule-links"><span>Shared rules</span>'+el.sharedRules.map(id=>{const rule=entries.find(e=>e.id===id);return rule?'<a href="?spec='+id+'">'+rule.label+'</a>':''}).join('')+'</div>';
+  }
+  if(el.gradeCoverage?.length){h+='<details class="graph-review"><summary>Grade applicability</summary><table class="spec-table"><thead><tr><th>Grades</th><th>How these rules apply</th></tr></thead><tbody>'+el.gradeCoverage.map(r=>'<tr><th class="lc" scope="row">'+escapeSearchText(r.grade)+'</th><td>'+escapeSearchText(r.rule)+'</td></tr>').join('')+'</tbody></table></details>';}
+  if(el.reviewGaps?.length)h+='<details class="graph-review"><summary>Needs review ('+el.reviewGaps.length+')</summary><ul>'+el.reviewGaps.map(g=>'<li>'+escapeSearchText(g)+'</li>').join('')+'</ul></details>';
   const review = subjectBadge === 'math' ? mathReviewLinks[el.id] : null;
   const placements = (el.placements || []).filter(item => !el.hiddenImages?.includes(item.src));
   if (el.id === 'pie-chart') {
@@ -784,21 +792,7 @@ function renderEl(el, accentColor, subjectBadge) {
   if (!sourceReview) {
     const images = [...(review?.images || []).filter(img=>!el.hiddenImages?.includes(img.src)), ...(el.images || [])];
     const distinctImages=images.filter((image, i) => !placements.some(item => item.src === image.src) && images.findIndex(other => other.src === image.src) === i);
-    if(el.id==='bar-graph'){
-      const types=[
-        ['Vertical bar graphs', /vertical bar graph|bar graph label callouts|horizontal labels|vertically arranged categories/i],
-        ['Horizontal bar graphs', /horizontal bar graph/i],
-        ['Grouped and double bar graphs', /double bar|grouped bar/i],
-        ['Histograms', /histogram/i]
-      ];
-      h+='<nav class="section-jumps" aria-label="Bar graph examples">'+types.filter(([,match])=>distinctImages.some(img=>match.test(img.caption))).map(([title],i)=>'<a href="#bar-example-'+SpecChanges.slug(title)+'">'+title+'</a>').join('')+'</nav>';
-      for(const [title,match] of types){
-        const examples=distinctImages.filter(img=>match.test(img.caption));
-        if(examples.length)h += '<section class="graph-type" id="bar-example-'+SpecChanges.slug(title)+'"><h4>'+title+'</h4>'+imgGallery(examples)+'</section>';
-      }
-      const other=distinctImages.filter(img=>!types.some(([,match])=>match.test(img.caption)));
-      if(other.length)h+=imgGallery(other);
-    }else h+=imgGallery(distinctImages);
+    h+=imgGallery(distinctImages);
   }
   if (el.banners && el.id !== 'pie-chart') el.banners.forEach(b => { h += bnr(b); });
 
@@ -849,7 +843,7 @@ function renderPage(sid, cid, elementId, rowKey, selectedGrade) {
   }
 
   const sectionSets={
-    graphs:[['Grid & axes',['graph-grid','graph-axis']],['Line & function graphs',['linear-graph','function-graph','multi-line-graph']],['Bar graphs & histograms',['bar-graph','bar-colors']],['Pie charts',['pie-chart','pie-colors']]],
+    graphs:[['Grid & axes',['graph-grid','graph-axis']],['Line & function graphs',['linear-graph','function-graph','multi-line-graph']],['Bar graphs',['bar-graph','vertical-bar-graph','horizontal-bar-graph','double-bar-graph','grouped-bar-graph','bar-colors']],['Histograms',['histogram']],['Pie charts',['pie-chart','pie-colors']]],
     'chem-molecular':[['Ball & stick models',['ball-stick-small','ball-stick-large']],['Crystal & space-filling models',['cubic-crystal','space-filling']],['Lewis dots',['lewis-dot-chem','lewis-dot-model']]],
     'chem-equations':[['Text & captions',['chem-equation-font','chem-names']],['Reaction & rotation arrows',['equation-arrows','reversible-reaction','rotation-arrows']]],
     'bio-cell-references':[['Cell structures',['cell-membrane','mitochondria','ribosome','membrane-proteins']],['DNA & chromosomes',['chromosome','dna-atgc','nucleus-dna']],['Cell types & enzymes',['plant-cell','bacteria-cell','enzymes']]]
@@ -869,7 +863,7 @@ function renderPage(sid, cid, elementId, rowKey, selectedGrade) {
 
   h += `</div>`;
   document.getElementById('content').innerHTML = h;
-  updateCategoryNav(sid,cid,sections.length?sections.map(g=>({id:g.id,label:g.label})):cat.elements.map(el=>({id:'spec-'+el.id,label:el.label})));
+  updateCategoryNav(sid,cid,sections.length?sections.map(g=>({id:g.id,label:g.label,children:g.elements.filter(e=>['vertical-bar-graph','horizontal-bar-graph','double-bar-graph','grouped-bar-graph'].includes(e.id)).map(e=>({id:'spec-'+e.id,label:e.label}))})):cat.elements.map(el=>({id:'spec-'+el.id,label:el.label})));
   document.getElementById('main').scrollTop = 0;
   if (elementId) {
     const card = document.getElementById('spec-' + elementId);
@@ -918,8 +912,8 @@ function updateCategoryNav(sid,cid,items){
   if(parent && items.length>1){
     const list=document.createElement('div');list.className='category-subnav';
     list.setAttribute('role','navigation');list.setAttribute('aria-label',parent.textContent.trim()+' subsections');
-    for(const item of items){
-      const link=document.createElement('a');link.href='#'+item.id;link.dataset.sectionTarget=item.id;link.textContent=item.label;
+    for(const item of items.flatMap(item=>[item,...(item.children||[]).map(child=>({...child,nested:true}))])){
+      const link=document.createElement('a');link.href='#'+item.id;link.dataset.sectionTarget=item.id;link.textContent=item.label;if(item.nested)link.className='nav-variant';
       link.onclick=event=>{
         event.preventDefault();
         const target=document.getElementById(item.id);if(!target)return;

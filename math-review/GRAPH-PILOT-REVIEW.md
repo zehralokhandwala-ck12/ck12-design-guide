@@ -1,0 +1,50 @@
+# Math graph pilot — 2 December 2026
+
+## Source check
+
+Reviewed graph sections and Word tables in Math Spec 2025 and Grade 10, plus the graph cross-references in Grades 6–9. Visually checked the Grade 9 horizontal/grouped examples and Grade 10 histogram. Existing curated figures remain available.
+
+- Grade 6 and 7 bar sections refer to Grade 10 details and Grade 9 examples.
+- Grade 8 Linear & Bar Graph does the same.
+- Grade 9 Linear & Bar Graph refers to Grade 10 details.
+- Math 2025 says to follow common graph rules for bar axes, labels and markers.
+- Math 2025 gives a 1.5× bar-width gap and specifically a 4 px same-category gap for double bars. It does not explicitly generalize that latter rule to three or more bars.
+- Historic figures illustrate style/placement; user-approved palette and color decisions remain authoritative.
+
+## Changes
+
+1. Separate vertical, horizontal, double, grouped (3+ series), and histogram cards. Keep shared bar rules in the existing `bar-graph` card so prior links and edit history still resolve.
+2. Move variant screenshots to the relevant cards, keeping the Grade 10 annotation reference with shared rules. No source image is deleted.
+3. Show explicit shared-rule links and grade applicability. Histogram does not silently inherit the ordinary bar gap.
+4. Restore the CK12 font-family suffix omitted from the site's graph tables, and restore the Math 2025 inequality axis-numeral style, 10 Bold. Preserve the approved equation text colors.
+5. Provide editable Math graph presets for category labels, axis stroke and the three approved graph palettes. Presets copy current guide values and do not silently synchronize later edits.
+6. Add contextual, collapsed review questions rather than inventing values.
+
+## Coverage matrix
+
+“Listed” means a working rule exists, not that every possible setting or grade has been independently verified. “Review” means the source or applicability is incomplete. A linked rule must be read with its exceptions.
+
+| Type | Axes/grid | Typography | Points | Stroke/arrow details | Fill/palette | Spacing | References |
+|---|---|---|---|---|---|---|---|
+| Linear | Axis rule linked; grid rule separately available | Listed; CK12 suffix restored | 4 px / black listed; grade coverage review | Equation-line treatment review | Equation text color approved | Label offset listed in notes | Existing figures |
+| Function/inequality | Specific grid color/opacity listed; other geometry review | Listed; 10 Bold restored for axis numerals | Review | Boundary treatment review | Region shades and opacity listed | Review | Existing figures |
+| Multi-line | Review applicability | Equation text follows graph label color rule | Review | Width/dash/arrowheads review | Ordered seven-color palette approved | Review | Existing example |
+| Vertical bar | Common graph rules linked | Shared bar rules | Not presumed applicable | Bar outline review | Approved multicolor palette linked; fill opacity review | Ordinary bar gap listed | Three examples |
+| Horizontal bar | Common graph rules linked | Shared bar rules; horizontal-specific text offset review | Not presumed applicable | Bar outline review | Palette linked; fill opacity review | Ordinary bar gap; label clearance review | Horizontal example |
+| Double bar | Common graph rules linked | Shared bar rules | Not presumed applicable | Bar outline review | Palette linked; fill opacity review | 4 px within category documented | Double-bar example |
+| Grouped bar, 3+ | Common graph rules linked | Shared bar rules | Not presumed applicable | Bar outline review | Palette linked; fill opacity review | Within-group and between-group rules pending | Three-series example |
+| Histogram | Confirm inheritance | Confirm inheritance | Not presumed applicable | Outline review | Fill/opacity review | Examples touch; numeric rule pending | Two examples |
+| Pie | Axes/grid not part of the documented pie rules | Listed, including inside/outside distinction | Leader points listed | Segment/leader/angle marker rules listed | Ordered eight-color palette approved | Placement cases illustrated | Existing examples retained |
+
+## Decisions requested
+
+- Does the double-bar 4 px gap apply to groups of three or more bars?
+- Should histogram bins explicitly use a 0 px gap, as illustrated?
+
+Further review should establish bar outline/fill opacity and histogram inheritance. No new defaults for those properties have been introduced.
+
+## Validation scope
+
+Validate unique IDs, preservation of the nine prior bar/histogram references, direct navigation to every new card, sidebar links, search, contributor destinations, preset values, and graph tables after source corrections. Human task testing with both designers is still outstanding; browser checks do not replace it.
+
+Completed automated checks: graph IDs are unique; all nine prior bar/histogram references still exist; the Graphs page renders 14 cards; new types appear in contributor destinations; sidebar navigation reaches the horizontal card; histogram search resolves to its own card; presets reproduce the approved bar colors and CK12 label font; the restored inequality numeral style renders with 40% opacity; tested mobile view has no horizontal page overflow. The repository proposal pilot also passes with the new graph baseline. No test records were published.

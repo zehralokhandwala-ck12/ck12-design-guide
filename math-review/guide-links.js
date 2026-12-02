@@ -1142,3 +1142,6 @@ const mathReviewLinks = {
     ]
   }
 };
+
+// Variant figures are displayed on their own cards. The source library retains every original.
+mathReviewLinks["bar-graph"].images=mathReviewLinks["bar-graph"].images.filter(img=>img.src==="source-images/math/grade-10/image31.png");

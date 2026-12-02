@@ -1,10 +1,10 @@
 name: Check spec proposals
 on:
   pull_request:
-    paths: ['contribute/**', 'scripts/prepare-spec.cjs', 'specs.js', 'source-images/catalog.json', '.github/workflows/*spec*.yml']
+    paths: ['contribute/**', 'scripts/prepare-spec.cjs', 'specs.js', 'math-review/graph-variants.js', 'source-images/catalog.json', '.github/workflows/*spec*.yml']
   push:
     branches: [main]
-    paths: ['contribute/**', 'scripts/prepare-spec.cjs', 'specs.js', 'source-images/catalog.json', '.github/workflows/*spec*.yml']
+    paths: ['contribute/**', 'scripts/prepare-spec.cjs', 'specs.js', 'math-review/graph-variants.js', 'source-images/catalog.json', '.github/workflows/*spec*.yml']
 permissions:
   contents: read
 jobs:

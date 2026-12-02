@@ -14,7 +14,7 @@ const git = (...args) => execFileSync('git', args, {encoding:'utf8'}).trim();
 const digest = data => crypto.createHash('sha256').update(data).digest('hex');
 
 function loadState() {
-  const data = vm.runInNewContext(fs.readFileSync('specs.js','utf8') + '\nDATA');
+  const data = vm.runInNewContext(fs.readFileSync('specs.js','utf8') + '\n' + fs.readFileSync('math-review/graph-variants.js','utf8') + '\nDATA');
   const file = fs.readFileSync(registryPath,'utf8').trim();
   assert.ok(file.startsWith(registryPrefix) && file.endsWith(';'), 'Invalid reviewed registry');
   const records = JSON.parse(file.slice(registryPrefix.length,-1));
