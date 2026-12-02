@@ -23,6 +23,7 @@
   get('bar-graph').sharedRules=['graph-grid','graph-axis'];
   get('bar-graph').gradeCoverage=gradeCoverage;
   get('bar-graph').reviewGaps=['Bar outline color, width and fill opacity are not explicit in the current approved bar rules. Historical examples show different treatments; do not infer a new standard from their pixels.'];
+  get('bar-graph').specs.push({label:'Grouped bar gap — within category',value:'4 px between adjacent bars; applies to double bars and groups of three or more'});
   const doubleGap=get('bar-graph').specs.find(r=>r.label==='Double bar gap');
   // Keep the original shared-card row for old links and editor history; its label restricts its scope.
   const variants=[
@@ -37,13 +38,13 @@
       specs:[{label:'Within-category bar gap',value:doubleGap.value}],
       images:[image('2025/image22.png','Double bar graph — two bars per category')],gradeCoverage},
     {id:'grouped-bar-graph',label:'Grouped bar graph — three or more series',sharedRules:['bar-graph','bar-colors'],
-      specs:[{label:'Example structure',value:'Three series per category are illustrated in the reference.'}],
+      specs:[{label:'Within-category bar gap',value:'4 px between adjacent bars in the same category'},{label:'Example structure',value:'Three series per category are illustrated in the reference.'}],
       images:[image('grade-9/image6.png','Grouped bar graph — three series per category')],gradeCoverage,
-      reviewGaps:['Within-category spacing for three or more bars needs a decision. The written 4 px rule names double bars only.','Spacing between category groups is not separately specified.']},
+      reviewGaps:['Spacing between category groups is not separately specified.']},
     {id:'histogram',label:'Histogram',sharedRules:[],
-      specs:[{label:'Source example',value:'Adjacent bins are illustrated with touching bars. The numeric gap is pending confirmation.'}],
+      specs:[{label:'Bin gap',value:'0 px — adjacent bins touch'}],
       images:[image('grade-10/image21.png','Histogram — axis and contiguous bins'),image('grade-9/image2.png','Histogram — income distribution')],
-      reviewGaps:['Confirm the numeric bin gap; do not inherit the bar graph 1.5× gap.','Confirm histogram fill, outline and opacity.','Confirm which shared axis, grid and typography rules apply to histograms.']}
+      reviewGaps:['Confirm histogram fill, outline and opacity.','Confirm which shared axis, grid and typography rules apply to histograms.']}
   ];
   graphs.elements.splice(graphs.elements.indexOf(get('bar-graph'))+1,0,...variants);
   get('linear-graph').label='Linear graph';

@@ -32,14 +32,14 @@ Reviewed graph sections and Word tables in Math Spec 2025 and Grade 10, plus the
 | Vertical bar | Common graph rules linked | Shared bar rules | Not presumed applicable | Bar outline review | Approved multicolor palette linked; fill opacity review | Ordinary bar gap listed | Three examples |
 | Horizontal bar | Common graph rules linked | Shared bar rules; horizontal-specific text offset review | Not presumed applicable | Bar outline review | Palette linked; fill opacity review | Ordinary bar gap; label clearance review | Horizontal example |
 | Double bar | Common graph rules linked | Shared bar rules | Not presumed applicable | Bar outline review | Palette linked; fill opacity review | 4 px within category documented | Double-bar example |
-| Grouped bar, 3+ | Common graph rules linked | Shared bar rules | Not presumed applicable | Bar outline review | Palette linked; fill opacity review | Within-group and between-group rules pending | Three-series example |
-| Histogram | Confirm inheritance | Confirm inheritance | Not presumed applicable | Outline review | Fill/opacity review | Examples touch; numeric rule pending | Two examples |
+| Grouped bar, 3+ | Common graph rules linked | Shared bar rules | Not presumed applicable | Bar outline review | Palette linked; fill opacity review | 4 px within group approved; between-group rule pending | Three-series example |
+| Histogram | Confirm inheritance | Confirm inheritance | Not presumed applicable | Outline review | Fill/opacity review | 0 px gap approved; adjacent bins touch | Two examples |
 | Pie | Axes/grid not part of the documented pie rules | Listed, including inside/outside distinction | Leader points listed | Segment/leader/angle marker rules listed | Ordered eight-color palette approved | Placement cases illustrated | Existing examples retained |
 
-## Decisions requested
+## Decisions approved — 2 December 2026
 
-- Does the double-bar 4 px gap apply to groups of three or more bars?
-- Should histogram bins explicitly use a 0 px gap, as illustrated?
+- Use 4 px between adjacent bars within the same category for all grouped bars, including double bars and groups of three or more. This does not set the gap between category groups.
+- Histogram bins use a 0 px gap: adjacent bins touch. Do not inherit the ordinary bar graph 1.5× gap.
 
 Further review should establish bar outline/fill opacity and histogram inheritance. No new defaults for those properties have been introduced.
 
