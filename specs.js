@@ -492,7 +492,12 @@ const DATA = { subjects: [
 
     { id:"sequence", label:"Sequence Diagrams", elements:[{
       id:"sequence-spec", label:"Sequence Diagram", gradeVaries:true, images:[],
-      gradeTable:{ columns:["Property","Grade 6","Grade 7–10+"], rows:[
+      gradeTable:{ columns:["Property","Grade 6","Grade 7–10+"],
+        typographyRoles:{
+          "Callout 1 — counter / ordinal":["Counter numeral · callout 1","Ordinal numeral · callout 1"],
+          "Callout 2 — annotation / circle numeral":["Annotation · callout 2","Circle numeral · callout 2"],
+          "Callout 3 — result / term":["Result numeral · callout 3","Term label · callout 3"],
+        }, rows:[
         {label:"Line color", values:["#666666","#999999"], highlight:true, type:"color"},
         {label:"Callout 1 — counter / ordinal font", values:["Latin Modern Roman CK12","Latin Modern Roman CK12"], highlight:false},
         {label:"Callout 1 — counter / ordinal size", values:["18px","14px"], highlight:true},

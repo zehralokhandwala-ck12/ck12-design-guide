@@ -448,6 +448,16 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 .category-subnav a.nav-variant{padding-left:22px;font-size:13px}
 </style><style>
 .spec-card,.category-section{scroll-margin-top:8px!important}
+.grade-type-table{min-width:860px}
+.grade-type-table thead th:nth-child(1){width:23%}
+.grade-type-table thead th:nth-child(2){width:13%}
+.grade-type-table thead th:nth-child(3){width:22%}
+.grade-type-table thead th:nth-child(4){width:17%}
+.grade-type-table thead th:nth-child(5){width:10%}
+.grade-type-table thead th:nth-child(6){width:15%}
+.grade-type-table td:nth-child(2){white-space:nowrap;font-weight:600}
+.grade-type-table .type-role-start>*{border-top:2px solid var(--border2)}
+.grade-type-table [data-match-row]:focus{outline:2px solid var(--green);outline-offset:3px}
 /* Navigation hierarchy: primary actions, then contextual location. */
 .guide-menu a{font-size:17px;font-weight:700;min-height:44px}
 .sticky-bar{display:block;padding:0;background:var(--surface,#fff)}
@@ -601,6 +611,30 @@ function propertyKey(kind, row) {
     .replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '');
 }
 
+function gradeTypography(gt,title){
+  const groups=new Map();
+  for(const row of gt.rows){
+    const match=row.label.match(/^(.*) (font|style|size|color)$/i);if(!match)continue;
+    if(!groups.has(match[1]))groups.set(match[1],{});
+    groups.get(match[1])[match[2].toLowerCase()]=row;
+  }
+  const complete=[...groups].filter(([,fields])=>['font','style','size','color'].every(key=>fields[key]));
+  if(!complete.length)return {html:'',remaining:gt};
+  const used=new Set(complete.flatMap(([,fields])=>Object.values(fields)));
+  let html='<section class="spec-table-section"><h4>Typography by grade</h4><div class="spec-table-scroll" tabindex="0" role="region" aria-label="Typography by grade for '+escapeAttribute(title)+'"><table class="type-spec-table grade-type-table"><thead><tr><th scope="col">Element</th><th scope="col">Grades</th><th scope="col">Font family</th><th scope="col">Style</th><th scope="col">Size</th><th scope="col">Color</th></tr></thead><tbody>';
+  for(const [role,fields] of complete){
+    gt.columns.slice(1).forEach((grade,i)=>{
+      html+='<tr'+(i===0?' class="type-role-start"':'')+'><th scope="row">'+escapeSearchText(gt.typographyRoles?.[role]?.[i]||role)+'</th><td>'+escapeSearchText(grade)+'</td>';
+      for(const key of ['font','style','size','color']){
+        const row=fields[key],value=row.values[i];
+        html+='<td><span data-match-row="'+propertyKey('grade',row)+'" data-grade-scope="'+escapeAttribute(grade)+'" tabindex="-1">'+(key==='color'?swBtn(value):escapeSearchText(value))+'</span></td>';
+      }
+      html+='</tr>';
+    });
+  }
+  html+='</tbody></table></div></section>';
+  return {html,remaining:{...gt,rows:gt.rows.filter(row=>!used.has(row))}};
+}
 function gTable(gt, title) {
   let h = `<div class="gt-wrap" tabindex="0" role="region" aria-label="Grade comparison for ${escapeAttribute(title)}"><table class="gt" role="table" style="--grade-columns:${gt.columns.length-1}">
     <thead><tr>`;
@@ -774,7 +808,11 @@ function renderEl(el, accentColor, subjectBadge) {
       <iframe src="${el.docEmbed}" class="doc-embed" title="${el.label}" loading="lazy"></iframe>
     </div>`;
   }
-  if (hasGradeTable) h += gTable(el.gradeTable, el.label);
+  if (hasGradeTable) {
+    const grouped=gradeTypography(el.gradeTable,el.label);
+    h+=grouped.html;
+    if(grouped.remaining.rows.length)h+=gTable(grouped.remaining,el.label);
+  }
 
   if (el.specs && el.specs.length) {
     const typography=[],other=[];
@@ -890,7 +928,7 @@ function renderPage(sid, cid, elementId, rowKey, selectedGrade) {
   if (elementId) {
     const card = document.getElementById('spec-' + elementId);
     const target = Array.from(card?.querySelectorAll('[data-match-row]') || [])
-      .find(row => row.dataset.matchRow === rowKey) || card;
+      .find(row => row.dataset.matchRow === rowKey && (!selectedGrade || !row.dataset.gradeScope || gradeApplies(row.dataset.gradeScope,selectedGrade))) || card;
     if (selectedGrade && card) {
       card.querySelector('.card-title').insertAdjacentHTML('afterend', `<span class="grade-pill">Grade ${selectedGrade}</span>`);
       const headers = target?.closest('.gt')?.tHead.rows[0].cells;
