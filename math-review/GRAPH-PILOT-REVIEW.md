@@ -65,3 +65,7 @@ Approved same stroke geometry as graph axes: 2 px, round cap/join, Arrow 7 at 60
 Solid lines remain the chosen style for ordinary plotted lines and the supplied inclusive-inequality examples. The proposed strict-inequality dash rule was not found in the CK-12 source documents and was not approved. Strict-inequality notation remains unresolved; the site does not claim that solid boundaries correctly represent excluded boundary points.
 
 Plotted point size must be grade-specific. Removed the blanket 4 px working rule pending confirmation of the mapping: diagram points use 10 / 6 / 4 px for Grades 6–7 / 8–9 / 10+, while number-line points use 10 / 6 / 6 px. Open endpoints also remain unresolved.
+
+## Plotted-point grade mapping implemented — 3 December 2026
+
+User approved Diagram point diameters for plotted graphs: Grades 6–7 = 10 px; Grades 8–9 = 6 px; Grade 10+ = 4 px. These appear as comparison tables on the linear, function/inequality and multi-line graph cards. The former blanket linear-graph diameter row is removed. Number-line diameters remain 10 / 6 / 6 px. Open endpoints and strict-inequality notation remain unresolved.

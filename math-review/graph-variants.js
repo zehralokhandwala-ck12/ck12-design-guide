@@ -65,10 +65,15 @@
   get('linear-graph').specs.push({label:'Plotted line pattern',value:'Solid'});
   get('multi-line-graph').specs.push({label:'Plotted line pattern',value:'Solid'});
   get('function-graph').specs.push({label:'Boundary pattern — documented inclusive examples',value:'Solid'});
-  const pointDiameter=get('linear-graph').specs.find(r=>r.label==='Point diameter');
-  pointDiameter.value='Grade-specific; exact grade mapping pending confirmation';
-  get('linear-graph').reviewGaps=['Confirm plotted-point diameters by grade. The previous blanket 4 px rule is superseded by the grade-specific direction.','Open endpoint dimensions and treatment remain unresolved.'];
-  get('function-graph').reviewGaps=['Confirm plotted-point diameters by grade and open endpoint treatment.','Strict-inequality boundary notation is outside the supplied examples and remains unresolved; no dash dimensions have been approved.'];
-  get('multi-line-graph').reviewGaps=['Confirm plotted-point diameters by grade and open endpoint treatment.'];
+  // Approved plotted-point sizes; number-line and open-endpoint rules are separate.
+  get('linear-graph').specs=get('linear-graph').specs.filter(r=>r.label!=='Point diameter');
+  for(const id of ['linear-graph','function-graph','multi-line-graph']){
+    get(id).gradeTable={columns:['Property','Grade 6–7','Grade 8–9','Grade 10+'],rows:[
+      {label:'Plotted point diameter',values:['10 px','6 px','4 px'],highlight:true}
+    ]};
+  }
+  get('linear-graph').reviewGaps=['Open endpoint dimensions and treatment remain unresolved.'];
+  get('function-graph').reviewGaps=['Open endpoint dimensions and treatment remain unresolved.','Strict-inequality boundary notation is outside the supplied examples and remains unresolved; no dash dimensions have been approved.'];
+  get('multi-line-graph').reviewGaps=['Open endpoint dimensions and treatment remain unresolved.'];
   get('pie-chart').sharedRules=['pie-colors'];
 })();
