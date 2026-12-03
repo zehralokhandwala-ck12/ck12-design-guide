@@ -458,6 +458,14 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 .grade-type-table td:nth-child(2){white-space:nowrap;font-weight:600}
 .grade-type-table .type-role-start>*{border-top:2px solid var(--border2)}
 .grade-type-table [data-match-row]:focus{outline:2px solid var(--green);outline-offset:3px}
+.artwork-page{max-width:1060px;margin:auto;padding:28px 36px 64px}
+.artwork-page section{margin-top:34px;padding-top:24px;border-top:1px solid var(--border)}
+.artwork-page h2{font-size:22px;margin-bottom:16px}.artwork-page p,.artwork-page li{font-size:16px;line-height:1.75}.artwork-page ul{padding-left:24px}.artwork-page li{margin-bottom:12px}
+.artwork-builder label{display:block;font-weight:650;font-size:16px;margin-top:24px}.artwork-builder .field-hint{font-size:14px;color:var(--text-muted);margin:8px 0}
+.artwork-builder textarea{width:100%;box-sizing:border-box;padding:14px;border:1px solid var(--border2);border-radius:6px;font:16px/1.6 var(--sans);resize:vertical}
+.artwork-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0}.artwork-actions button{min-height:44px;border:1px solid var(--green);border-radius:6px;padding:10px 16px;font:600 15px var(--sans);background:white;color:var(--green-dark);cursor:pointer}
+.artwork-actions button:first-child{background:var(--green);color:white}.artwork-builder summary{cursor:pointer;min-height:44px;font-weight:600}.artwork-builder pre{white-space:pre-wrap;font:14px/1.7 var(--sans);padding:18px;background:var(--bg)}
+@media(max-width:760px){.artwork-page{padding:20px 18px 48px}}
 /* Navigation hierarchy: primary actions, then contextual location. */
 .guide-menu a{font-size:17px;font-weight:700;min-height:44px}
 .sticky-bar{display:block;padding:0;background:var(--surface,#fff)}
@@ -523,6 +531,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 <script src="specs.js?v=drive-audit2"></script><script src="math-review/graph-variants.js?v=points-approved1"></script>
 <script src="contribute/model.js?v=4"></script>
 <script src="contribute/save.js"></script><script src="contribute/resources.js"></script><script src="contribute/property-picker.js"></script><script src="contribute/property-groups.js?v=appearance-approved1"></script><script src="contribute/editor-session.js?v=drafts1"></script><script src="contribute/property-values.js?v=tables2"></script><script defer src="contribute/card-editor.js?v=drafts1"></script><script src="contribute/published.js?v=f209a3fac474"></script>
+<script src="artwork.js"></script>
 <script src="math-review/guide-links.js?v=graphpilot1"></script>
 <script>
 /* ── HELPERS ── */
@@ -1055,7 +1064,7 @@ function buildNav() {
 
 function guideMenu(subject, returnTo) {
   const downloads = '?downloads=' + (subject || 'all') + (returnTo ? '&return=' + encodeURIComponent(returnTo) : '');
-  return `<nav class="guide-menu" aria-label="Guide navigation"><a href="?">Overview</a><a href="${downloads}" ${subject ? 'data-download-pane="'+subject+'" aria-label="'+DATA.subjects.find(s=>s.id===subject).label+' downloads"' : ''}>Downloads</a><a href="contribute/${subject ? '?subject='+subject : ''}">Add spec</a></nav>`;
+  return `<nav class="guide-menu" aria-label="Guide navigation"><a href="?">Overview</a><a href="${downloads}" ${subject ? 'data-download-pane="'+subject+'" aria-label="'+DATA.subjects.find(s=>s.id===subject).label+' downloads"' : ''}>Downloads</a><a href="?artwork=${subject||'biology'}">Generate artwork</a><a href="contribute/${subject ? '?subject='+subject : ''}">Add spec</a></nav>`;
 }
 function renderSubject(subject){
   closeResDropdown();
@@ -1276,6 +1285,7 @@ function restoreReader() {
   si.value = params.get('q') || '';
   clearNav();
   document.querySelectorAll('#nav .nh').forEach(item => item.classList.remove('nh'));
+  if(params.has('artwork')){ArtworkGuide.render(params.get('artwork'));return;}
   if(params.has('downloads')){renderDownloads(params.get('downloads'),params.get('return'));return;}
   const spec = params.get('spec');
   const subject = spec
