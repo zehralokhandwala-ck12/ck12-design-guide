@@ -1,0 +1,2469 @@
+[
+  {
+    "location": "B1",
+    "kind": "p",
+    "text": [
+      "Math Specifications "
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B2",
+    "kind": "sdt",
+    "text": [
+      "Canvas Size-1Diagram outline2Solid line2Dotted/Dash line3Points-3Diagram labelling-5Please refer to these .ai files of different types of diagrams for reference.5Math symbol for Label13Angle marker13Length markers15Parallel line markers15Vectors19Number line20Specs-20Graphs-23Graph grid23Graph axis marker1Linear graph24Specifications-25Bar Graphs27Specifications29Usage31Pie Chart31File31"
+    ],
+    "rows": [],
+    "images": [],
+    "links": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "location": "B14",
+    "kind": "p",
+    "text": [
+      "Canvas Size-"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B15",
+    "kind": "p",
+    "text": [
+      "Canvas size varies from asset to asset. Standard canvas size is 320-350 px.In case of graphs with multiple plot points and details it can go upto 400-450 px and in some corner cases where more space is needed we use 500px. Anything beyond 500 px height is not advisable."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B17",
+    "kind": "p",
+    "text": [
+      "Padding space- "
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B19",
+    "kind": "p",
+    "text": [
+      "There should be no more than 10-15 px padding space in any image. With a few exceptions for example in case of number line we give more than 10 px padding vertically to balance the image."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B20",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image10.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B22",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image12.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B24",
+    "kind": "p",
+    "text": [
+      "Diagram outline"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B25",
+    "kind": "p",
+    "text": [
+      "Solid line"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B26",
+    "kind": "tbl",
+    "text": [
+      "Name",
+      "Size",
+      "Color",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "",
+      "Solid line",
+      "2px",
+      "999999",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      ""
+    ],
+    "rows": [
+      [
+        "Name",
+        "Size",
+        "Color",
+        "Cap",
+        "Corner",
+        "Align stroke",
+        ""
+      ],
+      [
+        "Solid line",
+        "2px",
+        "999999",
+        "Round cap",
+        "Round",
+        "Align stroke to center",
+        ""
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B28",
+    "kind": "p",
+    "text": [
+      "Example"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B30",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image31.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B32",
+    "kind": "p",
+    "text": [
+      "X & Y value in the transform panel- by keeping xxx.5 in the x and y coordinate the quality of image turns out better and less blurry in png image format. While it is not possible for every diagram, this should be maintained wherever feasible."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B35",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image33.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B40",
+    "kind": "p",
+    "text": [
+      "Dotted/Dash line"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B41",
+    "kind": "tbl",
+    "text": [
+      "Name",
+      "Size",
+      "Color",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "Dash",
+      "",
+      "Dotted line",
+      "2px",
+      "bbbbbb",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "6pt",
+      ""
+    ],
+    "rows": [
+      [
+        "Name",
+        "Size",
+        "Color",
+        "Cap",
+        "Corner",
+        "Align stroke",
+        "Dash",
+        ""
+      ],
+      [
+        "Dotted line",
+        "2px",
+        "bbbbbb",
+        "Round cap",
+        "Round",
+        "Align stroke to center",
+        "6pt",
+        ""
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B46",
+    "kind": "p",
+    "text": [
+      "Example:"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B48",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image13.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B54",
+    "kind": "p",
+    "text": [
+      "Points-"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B57",
+    "kind": "tbl",
+    "text": [
+      "Name",
+      "Size",
+      "Color",
+      "Diagram",
+      "4px",
+      "000000",
+      "Hollow Point",
+      "4px",
+      "Fill- ffffffStroke- 000000 (1px)",
+      "Vectors",
+      "5 px",
+      "000000",
+      "Construction",
+      "4px",
+      "000000",
+      "Number line",
+      "4px",
+      "000000"
+    ],
+    "rows": [
+      [
+        "Name",
+        "Size",
+        "Color"
+      ],
+      [
+        "Diagram",
+        "4px",
+        "000000"
+      ],
+      [
+        "Hollow Point",
+        "4px",
+        "Fill- ffffffStroke- 000000 (1px)"
+      ],
+      [
+        "Vectors",
+        "5 px",
+        "000000"
+      ],
+      [
+        "Construction",
+        "4px",
+        "000000"
+      ],
+      [
+        "Number line",
+        "4px",
+        "000000"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B59",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image15.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B60",
+    "kind": "p",
+    "text": [
+      "Note- point size is 10px for grades 6th -7th.  6 px for grades 8th -9th. 10th grade onwards we follow 4px point size."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B67",
+    "kind": "p",
+    "text": [
+      "Example for Diagram"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B69",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image25.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B78",
+    "kind": "p",
+    "text": [
+      "Diagram labelling-"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B79",
+    "kind": "p",
+    "text": [
+      "Please refer to these .ai files of different types of diagrams for reference. "
+    ],
+    "rows": [],
+    "images": [],
+    "links": [
+      "https://drive.google.com/open?id=1CN_AgUXP4Dc2roR0qbYdsArv28AY8N0f&usp=drive_fs"
+    ]
+  },
+  {
+    "location": "B80",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image14.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B83",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Name",
+      "Size",
+      "Color",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "",
+      "1",
+      "arrow(length marker)",
+      "2px",
+      "999999",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      ""
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Name",
+        "Size",
+        "Color",
+        "Cap",
+        "Corner",
+        "Align stroke",
+        ""
+      ],
+      [
+        "1",
+        "arrow(length marker)",
+        "2px",
+        "999999",
+        "Round cap",
+        "Round",
+        "Align stroke to center",
+        ""
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B93",
+    "kind": "p",
+    "text": [
+      "Label"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B94",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Font",
+      "size",
+      "color",
+      "Font style",
+      "2",
+      "Latin Modern Roman CK12",
+      "18px",
+      "666666",
+      "10 Bold Italic",
+      "3",
+      "Latin Modern Roman CK12",
+      "18px",
+      "999999",
+      "Numeral  is 10 Bold & unit of measurement is 10 Bold Itali"
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Font",
+        "size",
+        "color",
+        "Font style"
+      ],
+      [
+        "2",
+        "Latin Modern Roman CK12",
+        "18px",
+        "666666",
+        "10 Bold Italic"
+      ],
+      [
+        "3",
+        "Latin Modern Roman CK12",
+        "18px",
+        "999999",
+        "Numeral  is 10 Bold & unit of measurement is 10 Bold Itali"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B98",
+    "kind": "p",
+    "text": [
+      "All vertex labels should be center aligned in the paragraph panel"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B99",
+    "kind": "p",
+    "text": [
+      "Measurement labels 6cm, 28cm should be left aligned in the paragraph panel"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B101",
+    "kind": "p",
+    "text": [
+      "Measurement labels 10cm, 36cm should be center aligned in the paragraph panel"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B103",
+    "kind": "p",
+    "text": [
+      "Note"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B104",
+    "kind": "p",
+    "text": [
+      "text alignment helps in maintaining the space between text and diagram/artwork, It has to be aligned based on its placement so that if the text is changed later it doesn't overlap the diagram/artwork.There should be spacing of 10 px between  the label and the diagram line."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B108",
+    "kind": "p",
+    "text": [
+      "Example: "
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B109",
+    "kind": "p",
+    "text": [
+      "Center Aligned"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B111",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image16.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B113",
+    "kind": "p",
+    "text": [
+      "Left Aligned"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B114",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image40.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B116",
+    "kind": "p",
+    "text": [
+      "Right Aligned"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B117",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image37.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B129",
+    "kind": "p",
+    "text": [
+      "DiagramsIf there's limited space or multiple labels in the diagram, you can align the label along the direction of the line.This helps clarify which label corresponds to which line segment. Ensure that the angle of the line, the arrowhead marker, and the label are aligned to keep things clear and consistent."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B130",
+    "kind": "p",
+    "text": [
+      "In this image- When showing the radius, there's no need to use arrow markers since it's already clear that r=6r = 6r=6 cm. But for the diameter, we’ve used arrows because point O is the midpoint, and we want to make it clear that we’re referring to the full diameter—not just up to point O. This helps avoid any confusion for the user."
+    ],
+    "rows": [],
+    "images": [
+      "media/image35.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B134",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image18.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B135",
+    "kind": "p",
+    "text": [
+      "In case of concentric circles we always show arrow markers to mark radius.Since there can be confusion about which radius we are referring to."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B138",
+    "kind": "p",
+    "text": [
+      "Length Arrow marker-"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B139",
+    "kind": "p",
+    "text": [
+      "While adding length arrow markers, the arrow is always placed first and then the label. There is a spacing of 10 px between the arrow and the diagram line. "
+    ],
+    "rows": [],
+    "images": [
+      "media/image19.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B141",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image34.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B142",
+    "kind": "p",
+    "text": [
+      "If there is not enough space to accommodate arrow length marker and label or there are multiple length markers , we can use this method to save space. "
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B143",
+    "kind": "p",
+    "text": [
+      "Arrow size-In complex diagrams with many labels with more labels and details, normal (60%) arrowhead size is not feasible. In such cases we reduce the arrowhead size to 40%(illustrator)"
+    ],
+    "rows": [],
+    "images": [
+      "media/image36.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B146",
+    "kind": "p",
+    "text": [
+      "Math symbol for Label"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B148",
+    "kind": "p",
+    "text": [
+      "Use Latin Modern Roman CK12 regular font for all math symbols & give 100px space for the character as shown in the image.Please copy paste symbols from the given sheet."
+    ],
+    "rows": [],
+    "images": [],
+    "links": [
+      "https://drive.google.com/open?id=1apHXJKmDtaWwHqaDuy9yuW0fNPYFtOfo&usp=drive_fs"
+    ]
+  },
+  {
+    "location": "B151",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image38.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B153",
+    "kind": "p",
+    "text": [
+      "Guide to place point labels-."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B155",
+    "kind": "p",
+    "text": [
+      " "
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B156",
+    "kind": "p",
+    "text": [
+      "Click here for the ai file on how to place point labels."
+    ],
+    "rows": [],
+    "images": [
+      "media/image41.png"
+    ],
+    "links": [
+      "https://drive.google.com/open?id=1CQwbXSi8yEYCIywe2ti5cx3ay95RhSn8&usp=drive_fs"
+    ]
+  },
+  {
+    "location": "B161",
+    "kind": "p",
+    "text": [
+      "Angle marker"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B164",
+    "kind": "tbl",
+    "text": [
+      "Name",
+      "Size",
+      "Color",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "Angle marker",
+      "3px",
+      "666666",
+      "Butt cap",
+      "Miter join",
+      "Align stroke to center"
+    ],
+    "rows": [
+      [
+        "Name",
+        "Size",
+        "Color",
+        "Cap",
+        "Corner",
+        "Align stroke"
+      ],
+      [
+        "Angle marker",
+        "3px",
+        "666666",
+        "Butt cap",
+        "Miter join",
+        "Align stroke to center"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B167",
+    "kind": "p",
+    "text": [
+      "Arc radius should start from 40px & gap between 2arcs should be 10px"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B169",
+    "kind": "p",
+    "text": [
+      "Note: Decide arc radius depends on diagram size."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B171",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image39.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B174",
+    "kind": "p",
+    "text": [
+      "Note-"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B175",
+    "kind": "p",
+    "text": [
+      "90° angle Marker should start from 15px & we can increase till 25px based on diagram size"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B176",
+    "kind": "p",
+    "text": [
+      "There is no need to write 90° while using a square angle marker. "
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B177",
+    "kind": "p",
+    "text": [
+      "In case of a complicated image and no space to align labels, we use small arrowhead (40% scale in illustrator) Refer to the image below-"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B178",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image28.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B189",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image8.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B193",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image17.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B195",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image20.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B197",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image24.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B202",
+    "kind": "p",
+    "text": [
+      "Length markers"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B206",
+    "kind": "tbl",
+    "text": [
+      "Name",
+      "Size",
+      "Color",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "",
+      "Hatch",
+      "Markers",
+      "2px",
+      "cccccc",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      ""
+    ],
+    "rows": [
+      [
+        "Name",
+        "Size",
+        "Color",
+        "Cap",
+        "Corner",
+        "Align stroke",
+        ""
+      ],
+      [
+        "Hatch / Markers",
+        "2px",
+        "cccccc",
+        "Round cap",
+        "Round",
+        "Align stroke to center",
+        ""
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B210",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image29.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B214",
+    "kind": "p",
+    "text": [
+      "Note: we can use a 10px height Hatch marker depending on diagram size"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B219",
+    "kind": "p",
+    "text": [
+      "Parallel line markers"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B221",
+    "kind": "tbl",
+    "text": [
+      "Name",
+      "Size",
+      "Color",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "Feathers",
+      "2px",
+      "cccccc",
+      "Round cap",
+      "Round",
+      "Align stroke to center"
+    ],
+    "rows": [
+      [
+        "Name",
+        "Size",
+        "Color",
+        "Cap",
+        "Corner",
+        "Align stroke"
+      ],
+      [
+        "Feathers",
+        "2px",
+        "cccccc",
+        "Round cap",
+        "Round",
+        "Align stroke to center"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B223",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image3.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B227",
+    "kind": "p",
+    "text": [
+      "Vectors"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B228",
+    "kind": "p",
+    "text": [
+      "Note- we have changed vector guidelines and old assets might have different styles of vector arrowheads."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B231",
+    "kind": "p",
+    "text": [
+      "Point size- Please note we use 5px point size in vectors. "
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B232",
+    "kind": "p",
+    "text": [
+      "Vector specs in illustrator- Select arrow 7 in illustrator"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B233",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image30.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B235",
+    "kind": "p",
+    "text": [
+      "Vector Colors-"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B237",
+    "kind": "tbl",
+    "text": [
+      "Color code",
+      "",
+      "#ec008c",
+      "Primary",
+      "#00ceab",
+      "Secondary",
+      "#7575fc",
+      "Tertiary ",
+      "#ff6b00",
+      "quaternary",
+      "#1590ff",
+      "senary"
+    ],
+    "rows": [
+      [
+        "Color code",
+        ""
+      ],
+      [
+        "#ec008c",
+        "Primary"
+      ],
+      [
+        "#00ceab",
+        "Secondary"
+      ],
+      [
+        "#7575fc",
+        "Tertiary "
+      ],
+      [
+        "#ff6b00",
+        "quaternary"
+      ],
+      [
+        "#1590ff",
+        "senary"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B238",
+    "kind": "p",
+    "text": [
+      "Examples-"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B239",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image2.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B240",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image34.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B245",
+    "kind": "p",
+    "text": [
+      "Number line"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B246",
+    "kind": "p",
+    "text": [
+      "Specs-"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B247",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Name",
+      "Size",
+      "Color",
+      "Arrowhead",
+      "Cap",
+      "Corner",
+      "1",
+      "Number line",
+      "2px",
+      "999999",
+      "Arrow 7 with 60% scale",
+      "Round cap",
+      "Round",
+      "2",
+      "Graph axis marker",
+      "2px",
+      "999999",
+      "NA",
+      "Round cap",
+      "Round",
+      "3",
+      "Graph axis number",
+      "18 px",
+      "999999",
+      "NA",
+      "",
+      "",
+      "4",
+      "Point",
+      "6px",
+      "000000",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Name",
+        "Size",
+        "Color",
+        "Arrowhead",
+        "Cap",
+        "Corner"
+      ],
+      [
+        "1",
+        "Number line",
+        "2px",
+        "999999",
+        "Arrow 7 with 60% scale",
+        "Round cap",
+        "Round"
+      ],
+      [
+        "2",
+        "Graph axis marker",
+        "2px",
+        "999999",
+        "NA",
+        "Round cap",
+        "Round"
+      ],
+      [
+        "3",
+        "Graph axis number",
+        "18 px",
+        "999999",
+        "NA",
+        "",
+        ""
+      ],
+      [
+        "4",
+        "Point",
+        "6px",
+        "000000",
+        "NA",
+        "NA",
+        "NA"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B250",
+    "kind": "p",
+    "text": [
+      "Font Family"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B252",
+    "kind": "tbl",
+    "text": [
+      "",
+      "Font",
+      "size",
+      "color",
+      "Font style",
+      "5",
+      "Latin Modern Roman CK12",
+      "18px",
+      "666666",
+      "10 Bold",
+      "6",
+      "Number line font",
+      "18px",
+      "666666",
+      "10 Bold"
+    ],
+    "rows": [
+      [
+        "",
+        "Font",
+        "size",
+        "color",
+        "Font style"
+      ],
+      [
+        "5",
+        "Latin Modern Roman CK12",
+        "18px",
+        "666666",
+        "10 Bold"
+      ],
+      [
+        "6",
+        "Number line font",
+        "18px",
+        "666666",
+        "10 Bold"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B255",
+    "kind": "p",
+    "text": [
+      "Reference Image:"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B257",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image26.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B259",
+    "kind": "p",
+    "text": [
+      "Note: minus(-) symbol should be hyphen on number line"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B264",
+    "kind": "p",
+    "text": [
+      "Graphs- "
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B265",
+    "kind": "p",
+    "text": [
+      "AP Image Guidelines - "
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B266",
+    "kind": "p",
+    "text": [
+      "Please refer to this document-"
+    ],
+    "rows": [],
+    "images": [],
+    "links": [
+      "https://docs.google.com/document/d/15O2UthiEJMu-_0EfefMBEcZs7Dd_mQ9emk4hqyPk0h4/edit?tab=t.0",
+      "https://docs.google.com/document/d/15O2UthiEJMu-_0EfefMBEcZs7Dd_mQ9emk4hqyPk0h4/edit?tab=t.0"
+    ]
+  },
+  {
+    "location": "B267",
+    "kind": "p",
+    "text": [
+      "Graph grid"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B269",
+    "kind": "tbl",
+    "text": [
+      "Size",
+      "Color",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "",
+      "1px",
+      "e6e6e6",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      ""
+    ],
+    "rows": [
+      [
+        "Size",
+        "Color",
+        "Cap",
+        "Corner",
+        "Align stroke",
+        ""
+      ],
+      [
+        "1px",
+        "e6e6e6",
+        "Round cap",
+        "Round",
+        "Align stroke to center",
+        ""
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B274",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image1.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B276",
+    "kind": "p",
+    "text": [
+      "Graph axis marker"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B278",
+    "kind": "tbl",
+    "text": [
+      "Name",
+      "Size",
+      "Color",
+      "Arrow head",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "Height/Width",
+      "Graph axis marker",
+      "2px",
+      "999999",
+      "NA",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "10px"
+    ],
+    "rows": [
+      [
+        "Name",
+        "Size",
+        "Color",
+        "Arrow head",
+        "Cap",
+        "Corner",
+        "Align stroke",
+        "Height/Width"
+      ],
+      [
+        "Graph axis marker",
+        "2px",
+        "999999",
+        "NA",
+        "Round cap",
+        "Round",
+        "Align stroke to center",
+        "10px"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B280",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image27.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B285",
+    "kind": "p",
+    "text": [
+      "Linear graph"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B286",
+    "kind": "p",
+    "text": [
+      "Note- The y axis label should be on the right side of the axis for bar graphs and on the left side of the axis for function graphs.There should be a distance of 10px between axis line and axis label"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B288",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image5.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B299",
+    "kind": "p",
+    "text": [
+      "Specifications-"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B301",
+    "kind": "tbl",
+    "text": [
+      "Element",
+      "Specifications",
+      "Graph Axis arrows",
+      "Thickness: 2px",
+      "Color: #999999",
+      "Cap: Round",
+      "Join: Round",
+      "Arrow Type: 7",
+      "Arrow Size: 60%",
+      "Points",
+      "Diameter: 4px",
+      "Color: #000000",
+      "Labels - Alphabets(on plotted graphs or coordinates) eg-A(0,1) or A, B or (1,0) etc",
+      "Font Family: Latin Modern Roman CK-12",
+      "Font Size: 16px",
+      "Type: 10 Bold Italic ",
+      "Color: #666666",
+      "Labels- graph axis markers Numerals ",
+      "",
+      "Font Family: Latin Modern Roman CK-12",
+      "Font Size: 14 px, Color: #999999, ",
+      "Type: 10 Bold ",
+      "Labels- graph axis",
+      "(x axis, y axis )",
+      "Font Family: Latin Modern Roman CK-12",
+      "Font Size: 14 px, Color: #999999, ",
+      "Type: 10 Bold italics",
+      "Labels- graph axis",
+      "(X,X’, Y, Y’ )",
+      "Font Family: Latin Modern Roman CK-12",
+      "Font Size: 16 px, Color: #999999, ",
+      "Type: 10 Bold italics",
+      "Graph Equation",
+      "Font Family: Latin Modern Roman CK-12",
+      "Font Size: 16px",
+      "For alphabet (fontType): 10 Bold Italic",
+      "For Numericals (fontType): 10 Bold",
+      "Color: #666666",
+      "",
+      ""
+    ],
+    "rows": [
+      [
+        "Element",
+        "Specifications"
+      ],
+      [
+        "Graph Axis arrows",
+        "Thickness: 2px / Color: #999999 / Cap: Round / Join: Round / Arrow Type: 7 / Arrow Size: 60%"
+      ],
+      [
+        "Points",
+        "Diameter: 4px / Color: #000000"
+      ],
+      [
+        "Labels - Alphabets(on plotted graphs or coordinates) eg-A(0,1) or A, B or (1,0) etc",
+        "Font Family: Latin Modern Roman CK-12 / Font Size: 16px / Type: 10 Bold Italic  / Color: #666666"
+      ],
+      [
+        "Labels- graph axis markers Numerals  / ",
+        "Font Family: Latin Modern Roman CK-12 / Font Size: 14 px, Color: #999999,  / Type: 10 Bold "
+      ],
+      [
+        "Labels- graph axis / (x axis, y axis )",
+        "Font Family: Latin Modern Roman CK-12 / Font Size: 14 px, Color: #999999,  / Type: 10 Bold italics"
+      ],
+      [
+        "Labels- graph axis / (X,X’, Y, Y’ )",
+        "Font Family: Latin Modern Roman CK-12 / Font Size: 16 px, Color: #999999,  / Type: 10 Bold italics"
+      ],
+      [
+        "Graph Equation",
+        "Font Family: Latin Modern Roman CK-12 / Font Size: 16px / For alphabet (fontType): 10 Bold Italic / For Numericals (fontType): 10 Bold / Color: #666666"
+      ],
+      [
+        "",
+        ""
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B305",
+    "kind": "p",
+    "text": [
+      "Function Graphs (inequality)"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B306",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image9.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B307",
+    "kind": "p",
+    "text": [
+      "Note- These specs are specific to only these graphs."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B309",
+    "kind": "p",
+    "text": [
+      "Graph shades-"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B311",
+    "kind": "p",
+    "text": [
+      "All graph shades are of same color as the arrow but with opacity-The opacity has to be decided according to the hue of the arrows.(Purple hue at 20% is way more than orange hue at same 20%) designer has to take a call according to the number of shades or arrows shown in the graph"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B313",
+    "kind": "p",
+    "text": [
+      "To show solution region in the graph use color #4D80F5, opacity - 40%. This will be constant in all graphs"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B315",
+    "kind": "p",
+    "text": [
+      "Graph shades opacity guide-"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B317",
+    "kind": "p",
+    "text": [
+      "#EE706B - 20% opacity"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B318",
+    "kind": "p",
+    "text": [
+      "#5BC9CA - 20% opacity"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B319",
+    "kind": "p",
+    "text": [
+      "#5EBF43 - 15% opacity"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B320",
+    "kind": "p",
+    "text": [
+      "#A165EF - 10% opacity"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B321",
+    "kind": "p",
+    "text": [
+      "#2189F9 -  15% opacity"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B322",
+    "kind": "p",
+    "text": [
+      "#F29D38 - 25% opacity"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B323",
+    "kind": "p",
+    "text": [
+      "#CDCA52-30% opacity"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B324",
+    "kind": "p",
+    "text": [
+      "Specifications "
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B325",
+    "kind": "tbl",
+    "text": [
+      "Element",
+      "Specifications",
+      "",
+      "",
+      "Labels - Alphabets(on plotted graphs or coordinates) eg-A(0,1) or A, B or (1,0) etc",
+      "Font Family: Latin Modern Roman CK-12",
+      "Font Size: 16px",
+      "Type: 10 Bold Italic ",
+      "Color: #666666",
+      "Labels- graph axis markers Numerals ",
+      "",
+      "Font Family: Latin Modern Roman CK-12",
+      "Font Size: 14 px, Color: #000000, opacity -40%",
+      "Type: 10 Bold ",
+      "Labels- graph axis",
+      "(x axis, y axis )",
+      "Font Family: Latin Modern Roman CK-12",
+      "Font Size: 14 px, Color: #666666, ",
+      "Type: 10 Bold italics",
+      "Labels- graph axis",
+      "(X,X’, Y, Y’ )",
+      "Font Family: Latin Modern Roman CK-12",
+      "Font Size: 16 px, Color: #666666, ",
+      "Type: 10 Bold italics",
+      "Graph Equation",
+      "Font Family: Latin Modern Roman CK-12",
+      "Font Size: 16px",
+      "For alphabet (fontType): 10 Bold Italic",
+      "For Numericals (fontType): 10 Bold",
+      "Color: #4a4a4a",
+      "Graph grids",
+      " Color: #000000, opacity -10%, stroke- 1 px",
+      ""
+    ],
+    "rows": [
+      [
+        "Element",
+        "Specifications"
+      ],
+      [
+        "",
+        ""
+      ],
+      [
+        "Labels - Alphabets(on plotted graphs or coordinates) eg-A(0,1) or A, B or (1,0) etc",
+        "Font Family: Latin Modern Roman CK-12 / Font Size: 16px / Type: 10 Bold Italic  / Color: #666666"
+      ],
+      [
+        "Labels- graph axis markers Numerals  / ",
+        "Font Family: Latin Modern Roman CK-12 / Font Size: 14 px, Color: #000000, opacity -40% / Type: 10 Bold "
+      ],
+      [
+        "Labels- graph axis / (x axis, y axis )",
+        "Font Family: Latin Modern Roman CK-12 / Font Size: 14 px, Color: #666666,  / Type: 10 Bold italics"
+      ],
+      [
+        "Labels- graph axis / (X,X’, Y, Y’ )",
+        "Font Family: Latin Modern Roman CK-12 / Font Size: 16 px, Color: #666666,  / Type: 10 Bold italics"
+      ],
+      [
+        "Graph Equation",
+        "Font Family: Latin Modern Roman CK-12 / Font Size: 16px / For alphabet (fontType): 10 Bold Italic / For Numericals (fontType): 10 Bold / Color: #4a4a4a"
+      ],
+      [
+        "Graph grids",
+        " Color: #000000, opacity -10%, stroke- 1 px / "
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B327",
+    "kind": "p",
+    "text": [
+      "Bar Graphs"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B329",
+    "kind": "p",
+    "text": [
+      "Horizontal alignment - If there is enough space such that the labels are at least 10px distance from each other we keep the labels horizontal .Note- the axis line layer (x-axis/y-axis ) should always be above the bar graph layer. "
+    ],
+    "rows": [],
+    "images": [
+      "media/image23.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B338",
+    "kind": "p",
+    "text": [
+      "Vertical alignment  - If bar graph labels are such that there isn't enough space to maintain space, we align vertically. Please note: there should be 10 px of spacing between bar graph labels (sunday,monday etc) and the graph axis heading (days of the week)"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B341",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image32.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B342",
+    "kind": "p",
+    "text": [
+      "Double bar graph"
+    ],
+    "rows": [],
+    "images": [
+      "media/image22.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B346",
+    "kind": "p",
+    "text": [
+      "Specifications"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B347",
+    "kind": "p",
+    "text": [
+      "Please follow graph specs for common elements like graph axis arrows, graph axis labels, markers etc."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B352",
+    "kind": "tbl",
+    "text": [
+      "Element",
+      "Specifications",
+      "",
+      "",
+      "Horizontal or vertical lines",
+      "Thickness: 1px",
+      "Color: e6e6e6",
+      "Cap: Round",
+      "Join: Round",
+      "Labels - bar graph(sunday, monday , june etc)",
+      "Font Family: Latin Modern Roman CK-12",
+      "Font Size: 14px",
+      "Type: 10 Bold ",
+      "Color: #999999",
+      "Labels - axis ",
+      "(days of week, temperature etc.)",
+      "Font Family:Proxima nova ",
+      "Font Size: 18px",
+      "Type: Regular",
+      "Color: #999999",
+      "Legends",
+      "Font Family: Latin Modern Roman CK-12",
+      "Font Size: 14px",
+      "Type: 10 Bold",
+      "Color: #999999",
+      "Title(Chart title, Axis title)",
+      "Font Family: Proxima Nova",
+      "Font Size: 18px",
+      "Type: Normal",
+      "Color: #999999",
+      "Data on bar graph(34, 31 etc)",
+      "Font Family: Latin Modern Roman CK-12",
+      "Font Size: 14px",
+      "Type: 10 Bold ",
+      "Color: #999999"
+    ],
+    "rows": [
+      [
+        "Element",
+        "Specifications"
+      ],
+      [
+        "",
+        ""
+      ],
+      [
+        "Horizontal or vertical lines",
+        "Thickness: 1px / Color: e6e6e6 / Cap: Round / Join: Round"
+      ],
+      [
+        "Labels - bar graph(sunday, monday , june etc)",
+        "Font Family: Latin Modern Roman CK-12 / Font Size: 14px / Type: 10 Bold  / Color: #999999"
+      ],
+      [
+        "Labels - axis  / (days of week, temperature etc.)",
+        "Font Family:Proxima nova  / Font Size: 18px / Type: Regular / Color: #999999"
+      ],
+      [
+        "Legends",
+        "Font Family: Latin Modern Roman CK-12 / Font Size: 14px / Type: 10 Bold / Color: #999999"
+      ],
+      [
+        "Title(Chart title, Axis title)",
+        "Font Family: Proxima Nova / Font Size: 18px / Type: Normal / Color: #999999"
+      ],
+      [
+        "Data on bar graph(34, 31 etc)",
+        "Font Family: Latin Modern Roman CK-12 / Font Size: 14px / Type: 10 Bold  / Color: #999999"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B354",
+    "kind": "p",
+    "text": [
+      "Usage"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B355",
+    "kind": "p",
+    "text": [
+      "In the bar graph, the gap between the bars is 1.5 times the width of the bar."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B356",
+    "kind": "p",
+    "text": [
+      "In a double bar graph, the distance between two consecutive bars of the same category is 4 pixels."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B357",
+    "kind": "p",
+    "text": [
+      "Pie Chart"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B359",
+    "kind": "p",
+    "text": [
+      "When the data cannot fit inside the pie chart."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B361",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image4.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B363",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image6.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B370",
+    "kind": "p",
+    "text": [
+      "When the data can fit inside the pie chart."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B372",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image11.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B375",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image7.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B379",
+    "kind": "p",
+    "text": [
+      "When the percentage or angle cannot fit inside the pie chart."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B381",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image21.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B385",
+    "kind": "p",
+    "text": [
+      "File"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B386",
+    "kind": "p",
+    "text": [
+      "https://drive.google.com/file/d/1egheyvUESNyesFVDy-P8KIOIFBttUEY9/view?usp=sharing"
+    ],
+    "rows": [],
+    "images": [],
+    "links": [
+      "https://drive.google.com/file/d/1egheyvUESNyesFVDy-P8KIOIFBttUEY9/view?usp=sharing"
+    ]
+  },
+  {
+    "location": "B389",
+    "kind": "p",
+    "text": [
+      "Specifications"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B391",
+    "kind": "p",
+    "text": [
+      "Pie chart colors-"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B392",
+    "kind": "tbl",
+    "text": [
+      "Color code",
+      "",
+      "#80C0FF",
+      "Primary",
+      "#F68DFF",
+      "Secondary",
+      "#FFA282",
+      "Tertiary ",
+      "#94E67E",
+      "quaternary",
+      "#EAD53B",
+      "senary",
+      "#A3A0FF",
+      "",
+      "#FF8C96",
+      "",
+      "#7FA2CC",
+      ""
+    ],
+    "rows": [
+      [
+        "Color code",
+        ""
+      ],
+      [
+        "#80C0FF",
+        "Primary"
+      ],
+      [
+        "#F68DFF",
+        "Secondary"
+      ],
+      [
+        "#FFA282",
+        "Tertiary "
+      ],
+      [
+        "#94E67E",
+        "quaternary"
+      ],
+      [
+        "#EAD53B",
+        "senary"
+      ],
+      [
+        "#A3A0FF",
+        ""
+      ],
+      [
+        "#FF8C96",
+        ""
+      ],
+      [
+        "#7FA2CC",
+        ""
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B402",
+    "kind": "tbl",
+    "text": [
+      "",
+      "",
+      "Labels - Numerals",
+      "(inside pie chart)",
+      "Font Family: Latin Modern Roman CK-12",
+      "Font Size: 18px",
+      "Type: 10 Bold",
+      "Color: #000000",
+      "Labels -text",
+      "(inside pie chart)",
+      "Font Family: Proxima Nova",
+      "Font Size: 18px",
+      "Type: 10 Bold",
+      "Color: #000000",
+      "Label line",
+      "",
+      "Thickness: 1 px",
+      "Color: #000000",
+      "Cap: Round",
+      "Join: Round",
+      "Label -points",
+      "Diameter: 6px",
+      "Color: #000000",
+      "Legends",
+      "Font Family: Proxima Nova",
+      "Font Size: 18px",
+      "Type: Regular",
+      "Color: #666666",
+      "Title",
+      "",
+      "Font Family: Proxima Nova",
+      "Font Size: 21px",
+      "Type: Bold",
+      "Color: #000000"
+    ],
+    "rows": [
+      [
+        "",
+        ""
+      ],
+      [
+        "Labels - Numerals / (inside pie chart)",
+        "Font Family: Latin Modern Roman CK-12 / Font Size: 18px / Type: 10 Bold / Color: #000000"
+      ],
+      [
+        "Labels -text / (inside pie chart)",
+        "Font Family: Proxima Nova / Font Size: 18px / Type: 10 Bold / Color: #000000"
+      ],
+      [
+        "Label line / ",
+        "Thickness: 1 px / Color: #000000 / Cap: Round / Join: Round"
+      ],
+      [
+        "Label -points",
+        "Diameter: 6px / Color: #000000"
+      ],
+      [
+        "Legends",
+        "Font Family: Proxima Nova / Font Size: 18px / Type: Regular / Color: #666666"
+      ],
+      [
+        "Title / ",
+        "Font Family: Proxima Nova / Font Size: 21px / Type: Bold / Color: #000000"
+      ]
+    ],
+    "images": [],
+    "links": []
+  }
+]

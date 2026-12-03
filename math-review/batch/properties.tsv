@@ -1,0 +1,337 @@
+category	card	cardId	kind	property	scope	value
+Canvas & Padding	Canvas Size	canvas-size	property	Standard	As written	320–350px
+Canvas & Padding	Canvas Size	canvas-size	property	Complex graphs	As written	400–450px
+Canvas & Padding	Canvas Size	canvas-size	property	Space-demanding diagrams	As written	500 px; heights above 500 px are not advised
+Canvas & Padding	Canvas Size	canvas-size	property	Padding (max)	As written	10–15px
+Lines	Solid Line	solid-line	property	Size	As written	2px
+Lines	Solid Line	solid-line	property	Color (Grade 8+)	As written	#999999
+Lines	Solid Line	solid-line	property	Color (Grade 6–7)	As written	#666666
+Lines	Solid Line	solid-line	property	Cap	As written	Round
+Lines	Solid Line	solid-line	property	Corner	As written	Round
+Lines	Solid Line	solid-line	property	Align Stroke	As written	Center
+Lines	Dotted / Dash Line	dotted-line	property	Size	As written	2px
+Lines	Dotted / Dash Line	dotted-line	property	Color (Grade 8+)	As written	#bbbbbb
+Lines	Dotted / Dash Line	dotted-line	property	Color (Grade 6–7)	As written	#666666
+Lines	Dotted / Dash Line	dotted-line	property	Cap	As written	Round
+Lines	Dotted / Dash Line	dotted-line	property	Corner	As written	Round
+Lines	Dotted / Dash Line	dotted-line	property	Align Stroke	As written	Center
+Lines	Dotted / Dash Line	dotted-line	property	Dash	As written	6pt
+Points	Points — Size by Grade	points-size	property	Hollow point diameter in the Math 2025 example	As written	4 px
+Points	Points — Size by Grade	points-size	grade comparison	Diagram point	Grade 6–7	10px
+Points	Points — Size by Grade	points-size	grade comparison	Diagram point	Grade 8–9	6px
+Points	Points — Size by Grade	points-size	grade comparison	Diagram point	Grade 10+	4px
+Points	Points — Size by Grade	points-size	grade comparison	Construction point	Grade 6–7	6px
+Points	Points — Size by Grade	points-size	grade comparison	Construction point	Grade 8–9	6px
+Points	Points — Size by Grade	points-size	grade comparison	Construction point	Grade 10+	4px
+Points	Points — Size by Grade	points-size	grade comparison	Number line point	Grade 6–7	10px
+Points	Points — Size by Grade	points-size	grade comparison	Number line point	Grade 8–9	6px
+Points	Points — Size by Grade	points-size	grade comparison	Number line point	Grade 10+	6px
+Points	Points — Size by Grade	points-size	grade comparison	Hollow point	Grade 6–7	Fill #fff · Stroke 1px #000
+Points	Points — Size by Grade	points-size	grade comparison	Hollow point	Grade 8–9	Fill #fff · Stroke 1px #000
+Points	Points — Size by Grade	points-size	grade comparison	Hollow point	Grade 10+	Fill #fff · Stroke 1px #000
+Points	Points — Size by Grade	points-size	grade comparison	Vector point (all grades)	Grade 6–7	5px
+Points	Points — Size by Grade	points-size	grade comparison	Vector point (all grades)	Grade 8–9	5px
+Points	Points — Size by Grade	points-size	grade comparison	Vector point (all grades)	Grade 10+	5px
+Points	Points — Size by Grade	points-size	grade comparison	Color (all solid)	Grade 6–7	#000000
+Points	Points — Size by Grade	points-size	grade comparison	Color (all solid)	Grade 8–9	#000000
+Points	Points — Size by Grade	points-size	grade comparison	Color (all solid)	Grade 10+	#000000
+Diagram Labelling	Arrow (Length Marker)	arrow-length-marker	property	Arrow to diagram line	As written	10 px
+Diagram Labelling	Arrow (Length Marker)	arrow-length-marker	property	Arrowhead scale	As written	60% standard, 40% when labels are crowded
+Diagram Labelling	Arrow (Length Marker)	arrow-length-marker	property	Size	As written	2px
+Diagram Labelling	Arrow (Length Marker)	arrow-length-marker	property	Color (Grade 8+)	As written	#999999
+Diagram Labelling	Arrow (Length Marker)	arrow-length-marker	property	Color (Grade 6–7)	As written	#666666
+Diagram Labelling	Arrow (Length Marker)	arrow-length-marker	property	Cap	As written	Round
+Diagram Labelling	Arrow (Length Marker)	arrow-length-marker	property	Corner	As written	Round
+Diagram Labelling	Arrow (Length Marker)	arrow-length-marker	property	Align Stroke	As written	Center
+Diagram Labelling	Vertex Label	vertex-label	property	Font	As written	Latin Modern Roman CK12
+Diagram Labelling	Vertex Label	vertex-label	property	Size	As written	18px
+Diagram Labelling	Vertex Label	vertex-label	property	Color	As written	#666666
+Diagram Labelling	Vertex Label	vertex-label	property	Style	As written	10 Bold Italic
+Diagram Labelling	Vertex Label	vertex-label	property	Alignment	As written	Center (paragraph panel)
+Diagram Labelling	Measurement Label	measurement-label	property	Label to diagram line	As written	10 px
+Diagram Labelling	Measurement Label	measurement-label	property	Font	As written	Latin Modern Roman CK12
+Diagram Labelling	Measurement Label	measurement-label	property	Size	As written	18px
+Diagram Labelling	Measurement Label	measurement-label	property	Color (Grade 8+)	As written	#999999
+Diagram Labelling	Measurement Label	measurement-label	property	Color (Grade 6–7)	As written	#333333
+Diagram Labelling	Measurement Label	measurement-label	property	Numeral style	As written	10 Bold
+Diagram Labelling	Measurement Label	measurement-label	property	Unit style	As written	10 Bold Italic
+Diagram Labelling	Math Symbols and Prime Glyphs	math-symbol-label	property	Math symbol font	As written	Latin Modern Roman CK12 (Regular)
+Diagram Labelling	Math Symbols and Prime Glyphs	math-symbol-label	property	Prime glyph font	As written	Latin Modern Roman CK12 · 10 Bold Italic
+Diagram Labelling	Math Symbols and Prime Glyphs	math-symbol-label	property	Prime glyph size	As written	18 pt
+Diagram Labelling	Math Symbols and Prime Glyphs	math-symbol-label	property	Prime glyph tracking	As written	100 in the Illustrator Character panel
+Angle Markers	Angle Marker	angle-marker-spec	property	Size	As written	3px
+Angle Markers	Angle Marker	angle-marker-spec	property	Color (Grade 8+)	As written	#666666
+Angle Markers	Angle Marker	angle-marker-spec	property	Color (Grade 6–7)	As written	#999999
+Angle Markers	Angle Marker	angle-marker-spec	property	Cap	As written	Butt
+Angle Markers	Angle Marker	angle-marker-spec	property	Corner	As written	Miter join
+Angle Markers	Angle Marker	angle-marker-spec	property	Align Stroke	As written	Center
+Angle Markers	Angle Marker	angle-marker-spec	property	Arc start radius	As written	40 px (all grades)
+Angle Markers	Angle Marker	angle-marker-spec	property	Arc gap	As written	10 px between arcs
+Angle Markers	Angle Marker	angle-marker-spec	property	90° marker size	As written	15–25px by diagram
+Equal-Length Marks	Equal-Length Tick Marks (Hatch Marks)	hatch-marker	property	Stroke width	As written	2px
+Equal-Length Marks	Equal-Length Tick Marks (Hatch Marks)	hatch-marker	property	Tick height	As written	15 px (10 px on smaller diagrams)
+Equal-Length Marks	Equal-Length Tick Marks (Hatch Marks)	hatch-marker	property	Spacing between ticks	As written	5 px
+Equal-Length Marks	Equal-Length Tick Marks (Hatch Marks)	hatch-marker	property	Color (Grade 8+)	As written	#cccccc
+Equal-Length Marks	Equal-Length Tick Marks (Hatch Marks)	hatch-marker	property	Color (Grade 6–7)	As written	#bbbbbb
+Equal-Length Marks	Equal-Length Tick Marks (Hatch Marks)	hatch-marker	property	Cap	As written	Round
+Equal-Length Marks	Equal-Length Tick Marks (Hatch Marks)	hatch-marker	property	Corner	As written	Round
+Equal-Length Marks	Equal-Length Tick Marks (Hatch Marks)	hatch-marker	property	Align Stroke	As written	Center
+Parallel Line Markers	Parallel Line Markers (Feathers)	feathers	property	Stroke width	As written	2px
+Parallel Line Markers	Parallel Line Markers (Feathers)	feathers	property	Marker dimension (all grades)	As written	10 px · use 7 px when space is limited
+Parallel Line Markers	Parallel Line Markers (Feathers)	feathers	property	Color (Grade 8+)	As written	#cccccc
+Parallel Line Markers	Parallel Line Markers (Feathers)	feathers	property	Color (Grade 6–7)	As written	#bbbbbb
+Parallel Line Markers	Parallel Line Markers (Feathers)	feathers	property	Cap	As written	Round
+Parallel Line Markers	Parallel Line Markers (Feathers)	feathers	property	Corner	As written	Round
+Parallel Line Markers	Parallel Line Markers (Feathers)	feathers	property	Align Stroke	As written	Center
+Vectors	Vector Specs	vector-spec	property	Illustrator stroke weight	As written	3 pt
+Vectors	Vector Specs	vector-spec	property	End arrow scale	As written	50%
+Vectors	Vector Specs	vector-spec	property	Stroke profile	As written	Uniform
+Vectors	Vector Specs	vector-spec	property	Arrow type	As written	Arrow 7 (Illustrator)
+Vectors	Vector Specs	vector-spec	property	Point size	As written	5px (all grades)
+Vectors	Vector Specs	vector-spec	property	Point color	As written	#000000
+Vectors	Vector Color Palette	vector-colors	property	Primary	As written	#ec008c
+Vectors	Vector Color Palette	vector-colors	property	Secondary	As written	#00ceab
+Vectors	Vector Color Palette	vector-colors	property	Tertiary	As written	#7575fc
+Vectors	Vector Color Palette	vector-colors	property	Quaternary	As written	#ff6b00
+Vectors	Vector Color Palette	vector-colors	property	5th color	As written	#1590FF
+Number Line	Number Line	number-line-spec	property	Size	As written	2px
+Number Line	Number Line	number-line-spec	property	Point diameter (Grades 6–7)	As written	10 px
+Number Line	Number Line	number-line-spec	property	Point diameter (Grade 8 and above)	As written	6 px
+Number Line	Number Line	number-line-spec	property	Point color	As written	#000000
+Number Line	Number Line	number-line-spec	property	Color (Grade 8+)	As written	#999999
+Number Line	Number Line	number-line-spec	property	Color (Grade 6–7)	As written	#666666
+Number Line	Number Line	number-line-spec	property	Arrowhead	As written	Arrow 7, 60% scale
+Number Line	Number Line	number-line-spec	property	Cap / Corner	As written	Round
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Font	Grade 6–7	Latin Modern Roman CK12
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Font	Grade 8–9	Latin Modern Roman CK12
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Font	Grade 10+	Latin Modern Roman CK12
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Size (in graph)	Grade 6–7	14px
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Size (in graph)	Grade 8–9	14px
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Size (in graph)	Grade 10+	14px
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Size (standalone)	Grade 6–7	18px
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Size (standalone)	Grade 8–9	18px
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Size (standalone)	Grade 10+	18px
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Label color	Grade 6–7	#999999
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Label color	Grade 8–9	#999999
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Label color	Grade 10+	#999999
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Style	Grade 6–7	10 Bold
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Style	Grade 8–9	10 Bold
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Style	Grade 10+	10 Bold
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Graph axis marker	Grade 6–7	2px #999999
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Graph axis marker	Grade 8–9	2px #999999
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Graph axis marker	Grade 10+	2px #999999
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Fraction bar color	Grade 6–7	#333333
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Fraction bar color	Grade 8–9	#999999
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Fraction bar color	Grade 10+	#666666
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Fraction bar stroke / cap	Grade 6–7	2px, Round
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Fraction bar stroke / cap	Grade 8–9	2px, Round
+Number Line	Number Line — Labels	number-line-fonts	grade comparison	Fraction bar stroke / cap	Grade 10+	2px, Round
+Graphs	Graph Grid	graph-grid	property	Grid spacing	As written	30 px horizontally and vertically
+Graphs	Graph Grid	graph-grid	property	Size	As written	1px
+Graphs	Graph Grid	graph-grid	property	Color	As written	#e6e6e6
+Graphs	Graph Grid	graph-grid	property	Cap / Corner	As written	Round
+Graphs	Graph Grid	graph-grid	property	Align Stroke	As written	Center
+Graphs	Graph Axis	graph-axis	property	Size	As written	2px
+Graphs	Graph Axis	graph-axis	property	Color	As written	#999999
+Graphs	Graph Axis	graph-axis	property	Arrowhead	As written	Arrow 7, 60% scale
+Graphs	Graph Axis	graph-axis	property	Cap / Corner	As written	Round
+Graphs	Graph Axis	graph-axis	property	Align Stroke	As written	Center
+Graphs	Graph Axis	graph-axis	property	Axis marker height/width	As written	10px
+Graphs	Linear graph	linear-graph	property	Equation font	As written	Latin Modern Roman CK12, 16 px
+Graphs	Linear graph	linear-graph	property	Point color	As written	#000000
+Graphs	Linear graph	linear-graph	property	Alphabet labels	As written	Latin Modern Roman CK12, 16px, #666666, 10 Bold Italic
+Graphs	Linear graph	linear-graph	property	Axis numeral markers	As written	Latin Modern Roman CK12, 14px, #999999, 10 Bold
+Graphs	Linear graph	linear-graph	property	Axis labels (x, y)	As written	Latin Modern Roman CK12, 14px, #999999, 10 Bold Italic
+Graphs	Linear graph	linear-graph	property	Axis labels (X, X′, Y, Y′)	As written	Latin Modern Roman CK12, 16px, #999999, 10 Bold Italic
+Graphs	Linear graph	linear-graph	property	Graph equation color	As written	#999999
+Graphs	Linear graph	linear-graph	property	Equation — alphabet	As written	10 Bold Italic
+Graphs	Linear graph	linear-graph	property	Equation — numeral	As written	10 Bold
+Graphs	Linear graph	linear-graph	property	Descriptive label (axis heading)	As written	Proxima Nova, 18px, #999999, Regular
+Graphs	Linear graph	linear-graph	property	Heading (math symbol text)	As written	Latin Modern Roman CK12, 18px, #999999, 10 Bold / 10 Bold Italic
+Graphs	Linear graph	linear-graph	property	Superscript / subscript	As written	21px
+Graphs	Linear graph	linear-graph	property	Plotted line stroke width	As written	2 px
+Graphs	Linear graph	linear-graph	property	Plotted line cap	As written	Round
+Graphs	Linear graph	linear-graph	property	Plotted line join	As written	Round
+Graphs	Linear graph	linear-graph	property	Plotted line arrowhead	As written	Arrow 7, 60% scale
+Graphs	Linear graph	linear-graph	property	Plotted line pattern	As written	Solid
+Graphs	Linear graph	linear-graph	grade comparison	Plotted point diameter	Grade 6–7	10 px
+Graphs	Linear graph	linear-graph	grade comparison	Plotted point diameter	Grade 8–9	6 px
+Graphs	Linear graph	linear-graph	grade comparison	Plotted point diameter	Grade 10+	4 px
+Graphs	Function / Inequality Graphs	function-graph	property	Equation font	As written	Latin Modern Roman CK12, 16 px · letters 10 Bold Italic · numerals 10 Bold
+Graphs	Function / Inequality Graphs	function-graph	property	Axis labels (X, X′, Y, Y′)	As written	Latin Modern Roman CK12, 16 px, #666666, 10 Bold Italic
+Graphs	Function / Inequality Graphs	function-graph	property	Alphabet labels	As written	Latin Modern Roman CK12, 16px, #666666, 10 Bold Italic
+Graphs	Function / Inequality Graphs	function-graph	property	Axis numeral markers	As written	Latin Modern Roman CK12, 14px, #000000 @ 40% opacity · 10 Bold
+Graphs	Function / Inequality Graphs	function-graph	property	Axis labels (x, y)	As written	Latin Modern Roman CK12, 14px, #666666, 10 Bold Italic
+Graphs	Function / Inequality Graphs	function-graph	property	Graph equation color	As written	#999999
+Graphs	Function / Inequality Graphs	function-graph	property	Equation color on low-contrast fills	As written	#666666
+Graphs	Function / Inequality Graphs	function-graph	property	Grid color	As written	#000000 @ 10% opacity, 1px
+Graphs	Function / Inequality Graphs	function-graph	property	Solution region	As written	#4D80F5 @ 40% opacity
+Graphs	Function / Inequality Graphs	function-graph	property	Region shade 1	As written	#EE706B at 20% opacity
+Graphs	Function / Inequality Graphs	function-graph	property	Region shade 2	As written	#5BC9CA at 20% opacity
+Graphs	Function / Inequality Graphs	function-graph	property	Region shade 3	As written	#5EBF43 at 15% opacity
+Graphs	Function / Inequality Graphs	function-graph	property	Region shade 4	As written	#A165EF at 10% opacity
+Graphs	Function / Inequality Graphs	function-graph	property	Region shade 5	As written	#2189F9 at 15% opacity
+Graphs	Function / Inequality Graphs	function-graph	property	Region shade 6	As written	#F29D38 at 25% opacity
+Graphs	Function / Inequality Graphs	function-graph	property	Region shade 7	As written	#CDCA52 at 30% opacity
+Graphs	Function / Inequality Graphs	function-graph	property	Plotted line stroke width	As written	2 px
+Graphs	Function / Inequality Graphs	function-graph	property	Plotted line cap	As written	Round
+Graphs	Function / Inequality Graphs	function-graph	property	Plotted line join	As written	Round
+Graphs	Function / Inequality Graphs	function-graph	property	Plotted line arrowhead	As written	Arrow 7, 60% scale
+Graphs	Function / Inequality Graphs	function-graph	property	Boundary pattern — documented inclusive examples	As written	Solid
+Graphs	Function / Inequality Graphs	function-graph	grade comparison	Plotted point diameter	Grade 6–7	10 px
+Graphs	Function / Inequality Graphs	function-graph	grade comparison	Plotted point diameter	Grade 8–9	6 px
+Graphs	Function / Inequality Graphs	function-graph	grade comparison	Plotted point diameter	Grade 10+	4 px
+Graphs	Multi-line Graph — Equation Line Colors	multi-line-graph	property	Primary line	As written	#EE706B
+Graphs	Multi-line Graph — Equation Line Colors	multi-line-graph	property	Secondary line	As written	#5BC9CA
+Graphs	Multi-line Graph — Equation Line Colors	multi-line-graph	property	3rd line	As written	#5EBF43
+Graphs	Multi-line Graph — Equation Line Colors	multi-line-graph	property	4th line	As written	#A165EF
+Graphs	Multi-line Graph — Equation Line Colors	multi-line-graph	property	5th line	As written	#2189F9
+Graphs	Multi-line Graph — Equation Line Colors	multi-line-graph	property	6th line	As written	#F29D38
+Graphs	Multi-line Graph — Equation Line Colors	multi-line-graph	property	7th line	As written	#CDCA52
+Graphs	Multi-line Graph — Equation Line Colors	multi-line-graph	property	Plotted line stroke width	As written	2 px
+Graphs	Multi-line Graph — Equation Line Colors	multi-line-graph	property	Plotted line cap	As written	Round
+Graphs	Multi-line Graph — Equation Line Colors	multi-line-graph	property	Plotted line join	As written	Round
+Graphs	Multi-line Graph — Equation Line Colors	multi-line-graph	property	Plotted line arrowhead	As written	Arrow 7, 60% scale
+Graphs	Multi-line Graph — Equation Line Colors	multi-line-graph	property	Plotted line pattern	As written	Solid
+Graphs	Multi-line Graph — Equation Line Colors	multi-line-graph	grade comparison	Plotted point diameter	Grade 6–7	10 px
+Graphs	Multi-line Graph — Equation Line Colors	multi-line-graph	grade comparison	Plotted point diameter	Grade 8–9	6 px
+Graphs	Multi-line Graph — Equation Line Colors	multi-line-graph	grade comparison	Plotted point diameter	Grade 10+	4 px
+Graphs	Bar graphs — shared rules	bar-graph	property	Grade 10 mixed category label (e.g. 5 yr old)	As written	Latin Modern Roman CK12, 14 px, #999999 · numeral 10 Bold, words 10 Bold Italic
+Graphs	Bar graphs — shared rules	bar-graph	property	Category labels to axis heading	As written	10 px of clearance
+Graphs	Bar graphs — shared rules	bar-graph	property	Grid lines	As written	1px, #e6e6e6, Round
+Graphs	Bar graphs — shared rules	bar-graph	property	Bar labels (day/month etc)	As written	Latin Modern Roman CK12, 14px, #999999, 10 Bold
+Graphs	Bar graphs — shared rules	bar-graph	property	Axis label (Days of Week etc)	As written	Proxima Nova, 18px, #999999, Regular
+Graphs	Bar graphs — shared rules	bar-graph	property	Legends	As written	Latin Modern Roman CK12, 14px, #999999, 10 Bold
+Graphs	Bar graphs — shared rules	bar-graph	property	Chart / Axis title	As written	Proxima Nova, 18px, #999999, Normal
+Graphs	Bar graphs — shared rules	bar-graph	property	Data on bars	As written	Latin Modern Roman CK12, 14px, #999999, 10 Bold
+Graphs	Bar graphs — shared rules	bar-graph	property	Bar gap	As written	1.5× bar width
+Graphs	Bar graphs — shared rules	bar-graph	property	Double bar gap	As written	4px (same category)
+Graphs	Bar graphs — shared rules	bar-graph	property	Bar outline width	As written	2 px
+Graphs	Bar graphs — shared rules	bar-graph	property	Bar outline pattern	As written	Solid
+Graphs	Bar graphs — shared rules	bar-graph	property	Bar outline color	As written	Use the assigned color from the approved bar palette
+Graphs	Bar graphs — shared rules	bar-graph	property	Bar fill color	As written	Same palette color as the outline
+Graphs	Bar graphs — shared rules	bar-graph	property	Bar fill opacity	As written	30%
+Graphs	Bar graphs — shared rules	bar-graph	property	Grouped bar gap — between categories	As written	4 px; applies to double bars and groups of three or more
+Graphs	Bar graphs — shared rules	bar-graph	property	Grouped bar gap — within category	As written	4 px between adjacent bars; applies to double bars and groups of three or more
+Graphs	Vertical bar graph	vertical-bar-graph	property	Example orientation	As written	Vertical bars; category labels along the horizontal axis.
+Graphs	Horizontal bar graph	horizontal-bar-graph	property	Example orientation	As written	Horizontal bars; category labels along the vertical axis.
+Graphs	Double bar graph	double-bar-graph	property	Within-category bar gap	As written	4px (same category)
+Graphs	Double bar graph	double-bar-graph	property	Between-category group gap	As written	4 px
+Graphs	Grouped bar graph — three or more series	grouped-bar-graph	property	Within-category bar gap	As written	4 px between adjacent bars in the same category
+Graphs	Grouped bar graph — three or more series	grouped-bar-graph	property	Between-category group gap	As written	4 px
+Graphs	Grouped bar graph — three or more series	grouped-bar-graph	property	Example structure	As written	Three series per category are illustrated in the reference.
+Graphs	Histogram	histogram	property	Bin gap	As written	0 px — adjacent bins touch
+Graphs	Histogram	histogram	property	Appearance and typography	As written	Use the shared bar outline, fill, palette and typography rules
+Graphs	Histogram	histogram	property	Spacing override	As written	The 0 px bin gap replaces the ordinary bar and grouped-bar spacing rules
+Graphs	Multicolor Bar Graph — Color Palette	bar-colors	property	Primary bar color	As written	#FF6666
+Graphs	Multicolor Bar Graph — Color Palette	bar-colors	property	Secondary bar color	As written	#0DC9BB
+Graphs	Multicolor Bar Graph — Color Palette	bar-colors	property	3rd bar color	As written	#5EBF43
+Graphs	Multicolor Bar Graph — Color Palette	bar-colors	property	4th bar color	As written	#DA51E5
+Graphs	Multicolor Bar Graph — Color Palette	bar-colors	property	5th bar color	As written	#3399FF
+Graphs	Multicolor Bar Graph — Color Palette	bar-colors	property	6th bar color	As written	#ADBD00
+Graphs	Multicolor Bar Graph — Color Palette	bar-colors	property	7th bar color	As written	#A165EF
+Graphs	Multicolor Bar Graph — Color Palette	bar-colors	property	8th bar color	As written	#F29D38
+Graphs	Pie Chart	pie-chart	property	Segment stroke	As written	2px, #FFFFFF, Round cap
+Graphs	Pie Chart	pie-chart	property	Angle marker	As written	3px, #666666, Butt cap, Miter join
+Graphs	Pie Chart	pie-chart	property	Label line	As written	1px, #000000, Round
+Graphs	Pie Chart	pie-chart	property	Label points	As written	6px, #000000
+Graphs	Pie Chart	pie-chart	property	Numerals — inside chart	As written	Latin Modern Roman CK12, 18px, #000000, 10 Bold
+Graphs	Pie Chart	pie-chart	property	Descriptive labels — inside chart	As written	Proxima Nova, 18px, #000000, Bold
+Graphs	Pie Chart	pie-chart	property	Descriptive labels — outside chart	As written	Proxima Nova, 18px, #4a4a4a, Regular
+Graphs	Pie Chart	pie-chart	property	Measurement label numerals — outside percentages and angles	As written	Latin Modern Roman CK12, 18px, #000000, 10 Bold
+Graphs	Pie Chart	pie-chart	property	Measurement label alphabets — outside	As written	Latin Modern Roman CK12, 18px, #000000, 10 Bold Italic
+Graphs	Pie Chart	pie-chart	property	Legends	As written	Proxima Nova, 18px, #666666, Regular
+Graphs	Pie Chart	pie-chart	property	Title	As written	Proxima Nova, 21px, #000000, Bold
+Graphs	Pie Chart Color Palette	pie-colors	property	1st	As written	#80C0FF
+Graphs	Pie Chart Color Palette	pie-colors	property	2nd	As written	#F68DFF
+Graphs	Pie Chart Color Palette	pie-colors	property	3rd	As written	#FFA282
+Graphs	Pie Chart Color Palette	pie-colors	property	4th	As written	#94E67E
+Graphs	Pie Chart Color Palette	pie-colors	property	5th	As written	#EAD53B
+Graphs	Pie Chart Color Palette	pie-colors	property	6th	As written	#A3A0FF
+Graphs	Pie Chart Color Palette	pie-colors	property	7th	As written	#FF8C96
+Graphs	Pie Chart Color Palette	pie-colors	property	8th	As written	#7FA2CC
+Construction Diagrams	Construction — Lines	construction-lines	property	Point color	As written	#000000
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Solid line color	Grade 6–7	#666666
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Solid line color	Grade 8–9	#999999
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Solid line color	Grade 10+	#999999
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Dotted line color	Grade 6–7	#666666
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Dotted line color	Grade 8–9	#bbbbbb
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Dotted line color	Grade 10+	#bbbbbb
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Arc color	Grade 6–7	#666666
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Arc color	Grade 8–9	#999999
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Arc color	Grade 10+	#999999
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Equal-length tick mark color	Grade 6–7	#bbbbbb
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Equal-length tick mark color	Grade 8–9	#cccccc
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Equal-length tick mark color	Grade 10+	#cccccc
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Angle marker color	Grade 6–7	#999999
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Angle marker color	Grade 8–9	#666666
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Angle marker color	Grade 10+	#666666
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Point size	Grade 6–7	6px
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Point size	Grade 8–9	6px
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Point size	Grade 10+	4px
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Construction lines and arcs	Grade 6–7	2px
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Construction lines and arcs	Grade 8–9	2px
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Construction lines and arcs	Grade 10+	2px
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Angle marker size	Grade 6–7	3px
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Angle marker size	Grade 8–9	3px
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Angle marker size	Grade 10+	3px
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Line and arc cap	Grade 6–7	Round
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Line and arc cap	Grade 8–9	Round
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Line and arc cap	Grade 10+	Round
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Line and arc join	Grade 6–7	Round
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Line and arc join	Grade 8–9	Round
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Line and arc join	Grade 10+	Round
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Stroke alignment	Grade 6–7	Center
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Stroke alignment	Grade 8–9	Center
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Stroke alignment	Grade 10+	Center
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Angle marker cap	Grade 6–7	Butt
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Angle marker cap	Grade 8–9	Butt
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Angle marker cap	Grade 10+	Butt
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Angle marker corner	Grade 6–7	Miter
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Angle marker corner	Grade 8–9	Miter
+Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Angle marker corner	Grade 10+	Miter
+Construction Diagrams	Construction — Labels	construction-labels	property	Font	As written	Latin Modern Roman CK12
+Construction Diagrams	Construction — Labels	construction-labels	property	Vertex label size	As written	18px
+Construction Diagrams	Construction — Labels	construction-labels	property	Measurement label size	As written	18 px
+Construction Diagrams	Construction — Labels	construction-labels	property	Vertex label color	As written	#666666
+Construction Diagrams	Construction — Labels	construction-labels	property	Vertex label style	As written	10 Bold Italic
+Construction Diagrams	Construction — Labels	construction-labels	property	Measurement label (Grade 8+)	As written	#999999
+Construction Diagrams	Construction — Labels	construction-labels	property	Measurement label (Grade 6–7)	As written	#333333
+Construction Diagrams	Construction — Labels	construction-labels	property	Measurement style	As written	Numeral: 10 Bold · Unit: 10 Bold Italic
+Sequence Diagrams	Sequence Diagram	sequence-spec	property	Grade 6 counter tile diameter	As written	36 px
+Sequence Diagrams	Sequence Diagram	sequence-spec	property	Grade 6 counter tile clearances	As written	10 px at the top, 5 px at the side, 20 px between counters
+Sequence Diagrams	Sequence Diagram	sequence-spec	property	Grade 10 sequence circle diameter	As written	50 px in the sequence example
+Sequence Diagrams	Sequence Diagram	sequence-spec	property	Grade 10 factor tree circle diameter	As written	40 px in the factor tree example
+Sequence Diagrams	Sequence Diagram	sequence-spec	property	Grade 10 factor tree branch to numeral	As written	10 px in the factor tree example
+Sequence Diagrams	Sequence Diagram	sequence-spec	property	Line size	As written	2px
+Sequence Diagrams	Sequence Diagram	sequence-spec	property	Sequence circle stroke	As written	2 px, #999999, centered
+Sequence Diagrams	Sequence Diagram	sequence-spec	property	Grade 10 sequence point size	As written	4 px in the sequence example
+Sequence Diagrams	Sequence Diagram	sequence-spec	property	Point color	As written	#000000
+Sequence Diagrams	Sequence Diagram	sequence-spec	property	Grade 6 Illustrator Scale dialog (source example)	As written	Uniform 120% · Scale Corners enabled · Scale Strokes & Effects disabled
+Sequence Diagrams	Sequence Diagram	sequence-spec	property	Grade 6 sequence arrow	As written	Arrow 7, 1 px stroke, 20% scale
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Line color	Grade 6	#666666
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Line color	Grade 7–10+	#999999
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 1 — counter / ordinal font	Grade 6	Latin Modern Roman CK12
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 1 — counter / ordinal font	Grade 7–10+	Latin Modern Roman CK12
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 1 — counter / ordinal size	Grade 6	18px
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 1 — counter / ordinal size	Grade 7–10+	14px
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 1 — counter / ordinal color	Grade 6	#333333
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 1 — counter / ordinal color	Grade 7–10+	#999999
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 1 — counter / ordinal style	Grade 6	10 Bold
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 1 — counter / ordinal style	Grade 7–10+	10 Bold
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 2 — annotation / circle numeral font	Grade 6	Proxima Nova
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 2 — annotation / circle numeral font	Grade 7–10+	Latin Modern Roman CK12
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 2 — annotation / circle numeral size	Grade 6	18px
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 2 — annotation / circle numeral size	Grade 7–10+	18px
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 2 — annotation / circle numeral color	Grade 6	#000000
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 2 — annotation / circle numeral color	Grade 7–10+	#999999
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 2 — annotation / circle numeral style	Grade 6	Regular
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 2 — annotation / circle numeral style	Grade 7–10+	10 Bold
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 3 — result / term font	Grade 6	Latin Modern Roman CK12
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 3 — result / term font	Grade 7–10+	Latin Modern Roman CK12
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 3 — result / term size	Grade 6	18px
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 3 — result / term size	Grade 7–10+	14px
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 3 — result / term color	Grade 6	#000000
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 3 — result / term color	Grade 7–10+	#999999
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 3 — result / term style	Grade 6	10 Bold
+Sequence Diagrams	Sequence Diagram	sequence-spec	grade comparison	Callout 3 — result / term style	Grade 7–10+	10 Bold Italic

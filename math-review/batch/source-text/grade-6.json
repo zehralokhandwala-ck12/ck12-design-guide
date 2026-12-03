@@ -1,0 +1,372 @@
+[
+  {
+    "location": "B1",
+    "kind": "p",
+    "text": [
+      "Math Specifications - 6th Grade"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B4",
+    "kind": "sdt",
+    "text": [
+      "Graphs1Bar Graph1Sequence diagram2"
+    ],
+    "rows": [],
+    "images": [],
+    "links": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "location": "B7",
+    "kind": "p",
+    "text": [
+      "Graphs"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B9",
+    "kind": "p",
+    "text": [
+      "Refer 7th document for the above details"
+    ],
+    "rows": [],
+    "images": [],
+    "links": [
+      "https://docs.google.com/document/d/1Qnt74wk2Msm0cTe16Z3aA6XVni_WUPcLYdRS1xjvuWM/edit#"
+    ]
+  },
+  {
+    "location": "B11",
+    "kind": "p",
+    "text": [
+      "Bar Graph"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B13",
+    "kind": "p",
+    "text": [
+      "Refer 10th document for other details & refer 9th document for the examples"
+    ],
+    "rows": [],
+    "images": [],
+    "links": [
+      "https://docs.google.com/document/d/1Ar3yjyGwlhzydZ968RAGhRKCwYzL3SwZ4FWMlKMtdTo/edit#heading=h.722n2ncu9wcn",
+      "https://docs.google.com/document/d/1BDxYz17keSW4oG4RFORm_0M2EcEOmRQhpStuqle4Uag/edit#heading=h.l0l21qccqg8z"
+    ]
+  },
+  {
+    "location": "B19",
+    "kind": "p",
+    "text": [
+      "Sequence diagram"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B24",
+    "kind": "p",
+    "text": [
+      "Label"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B25",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Font",
+      "size",
+      "color",
+      "Font style",
+      "1",
+      "Latin Modern Roman CK12",
+      "18px",
+      "333333",
+      "10 Bold",
+      "2",
+      "Proxima Nova",
+      "18px",
+      "000000",
+      "Regular",
+      "3",
+      "Latin Modern Roman CK12",
+      "18px",
+      "000000",
+      "10 Bold"
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Font",
+        "size",
+        "color",
+        "Font style"
+      ],
+      [
+        "1",
+        "Latin Modern Roman CK12",
+        "18px",
+        "333333",
+        "10 Bold"
+      ],
+      [
+        "2",
+        "Proxima Nova",
+        "18px",
+        "000000",
+        "Regular"
+      ],
+      [
+        "3",
+        "Latin Modern Roman CK12",
+        "18px",
+        "000000",
+        "10 Bold"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B31",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image2.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B38",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Name",
+      "Size",
+      "Color",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "1",
+      "Line",
+      "2px",
+      "666666",
+      "Round cap",
+      "Round",
+      "Align stroke to center"
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Name",
+        "Size",
+        "Color",
+        "Cap",
+        "Corner",
+        "Align stroke"
+      ],
+      [
+        "1",
+        "Line",
+        "2px",
+        "666666",
+        "Round cap",
+        "Round",
+        "Align stroke to center"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B41",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image9.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B44",
+    "kind": "p",
+    "text": [
+      "note: refer to diagram section in 7th document for font color & size & 10th document for other details like circle diameter, line size……"
+    ],
+    "rows": [],
+    "images": [],
+    "links": [
+      "https://docs.google.com/document/d/1Qnt74wk2Msm0cTe16Z3aA6XVni_WUPcLYdRS1xjvuWM/edit#heading=h.722n2ncu9wcn",
+      "https://docs.google.com/document/d/1Ar3yjyGwlhzydZ968RAGhRKCwYzL3SwZ4FWMlKMtdTo/edit#"
+    ]
+  },
+  {
+    "location": "B47",
+    "kind": "p",
+    "text": [
+      "How to construct arrow in the sequence diagram"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B50",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image4.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B57",
+    "kind": "p",
+    "text": [
+      "Step 1: Create a circle with 1px stroke (it’s diameter should be equal to the distance between the two axis markers"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B58",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image6.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B65",
+    "kind": "p",
+    "text": [
+      "Step 2: Remove the lower semi circle"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B66",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image1.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B72",
+    "kind": "p",
+    "text": [
+      "Step 3: Now select the top anchor point                    ↓"
+    ],
+    "rows": [],
+    "images": [
+      "media/image8.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B77",
+    "kind": "p",
+    "text": [
+      "Step 4: Bring it down by 3px"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B78",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image7.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B83",
+    "kind": "p",
+    "text": [
+      "Step 5: Place the arrow on the semi-circle and center align it to it   "
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B84",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image3.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B90",
+    "kind": "p",
+    "text": [
+      "Arrow: Use arrow 7 with one pixel & scale it 20% "
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B91",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image5.png"
+    ],
+    "links": []
+  }
+]

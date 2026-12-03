@@ -971,7 +971,7 @@ const mathReviewLinks = {
   },
   "sequence-spec": {
     "fields": {
-      "Arrow": [
+      "Grade 6 sequence arrow": [
         {
           "id": "math-grade-6-p47",
           "label": "Grade 6 · Sequence arrow on a number line"
@@ -1001,7 +1001,7 @@ const mathReviewLinks = {
           "label": "Grade 6 · Illustrator arrowhead settings for a sequence"
         }
       ],
-      "Label 1 size": [
+      "Callout 1 — counter / ordinal size": [
         {
           "id": "math-grade-6-p29",
           "label": "Grade 6 · Sequence diagram labels and tiles"

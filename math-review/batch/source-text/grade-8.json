@@ -1,0 +1,1115 @@
+[
+  {
+    "location": "B1",
+    "kind": "p",
+    "text": [
+      "Math Specifications - 8th Grade"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B4",
+    "kind": "sdt",
+    "text": [
+      "Diagram outline2Solid line2Dotted line2Diagram2Prime Symbol for Label2Angle marker2Length markers2Points2Parallel line markers2Construction diagram2Graphs4Number line4Linear & Bar Graph5Pie Charts5"
+    ],
+    "rows": [],
+    "images": [],
+    "links": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "location": "B16",
+    "kind": "p",
+    "text": [
+      "Diagram outline"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B17",
+    "kind": "p",
+    "text": [
+      "Solid line"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B18",
+    "kind": "p",
+    "text": [
+      "Dotted line"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B19",
+    "kind": "p",
+    "text": [
+      "Diagram"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B20",
+    "kind": "p",
+    "text": [
+      "Prime Symbol for Label"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B21",
+    "kind": "p",
+    "text": [
+      "Angle marker"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B22",
+    "kind": "p",
+    "text": [
+      "Length markers"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B23",
+    "kind": "p",
+    "text": [
+      "Refer 10th document for the above sections details."
+    ],
+    "rows": [],
+    "images": [],
+    "links": [
+      "https://docs.google.com/document/d/1Ar3yjyGwlhzydZ968RAGhRKCwYzL3SwZ4FWMlKMtdTo/edit#heading=h.tvg14feoprar"
+    ]
+  },
+  {
+    "location": "B27",
+    "kind": "p",
+    "text": [
+      "Points"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B28",
+    "kind": "p",
+    "text": [
+      "Parallel line markers"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B29",
+    "kind": "p",
+    "text": [
+      "Refer 9th document for points & Parallel line markers"
+    ],
+    "rows": [],
+    "images": [],
+    "links": [
+      "https://docs.google.com/document/d/1BDxYz17keSW4oG4RFORm_0M2EcEOmRQhpStuqle4Uag/edit#heading=h.jm4mirx2e87i"
+    ]
+  },
+  {
+    "location": "B32",
+    "kind": "p",
+    "text": [
+      "Construction diagram"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B35",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Element",
+      "Size",
+      "Color",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "1",
+      "Solid Line",
+      "2px",
+      "999999",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "2",
+      "Point",
+      "6px",
+      "000000",
+      "NA",
+      "NA",
+      "NA",
+      "3",
+      "Arc",
+      "2px",
+      "999999",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "4",
+      "Dotted line",
+      "2px",
+      "bbbbbb",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "5",
+      "Length marker",
+      "2px",
+      "cccccc",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "6",
+      "Angle marker",
+      "3px",
+      "666666",
+      "Butt cap",
+      "Miter join",
+      "Align stroke to center"
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Element",
+        "Size",
+        "Color",
+        "Cap",
+        "Corner",
+        "Align stroke"
+      ],
+      [
+        "1",
+        "Solid Line",
+        "2px",
+        "999999",
+        "Round cap",
+        "Round",
+        "Align stroke to center"
+      ],
+      [
+        "2",
+        "Point",
+        "6px",
+        "000000",
+        "NA",
+        "NA",
+        "NA"
+      ],
+      [
+        "3",
+        "Arc",
+        "2px",
+        "999999",
+        "Round cap",
+        "Round",
+        "Align stroke to center"
+      ],
+      [
+        "4",
+        "Dotted line",
+        "2px",
+        "bbbbbb",
+        "Round cap",
+        "Round",
+        "Align stroke to center"
+      ],
+      [
+        "5",
+        "Length marker",
+        "2px",
+        "cccccc",
+        "Round cap",
+        "Round",
+        "Align stroke to center"
+      ],
+      [
+        "6",
+        "Angle marker",
+        "3px",
+        "666666",
+        "Butt cap",
+        "Miter join",
+        "Align stroke to center"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B37",
+    "kind": "p",
+    "text": [
+      "Label"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B38",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Element",
+      "Font",
+      "size",
+      "color",
+      "Font style",
+      "7",
+      "Vertex Label",
+      "Latin Modern Roman CK12",
+      "18px",
+      "666666",
+      " 10 Bold Italic",
+      "8",
+      "Measurement ",
+      "label",
+      "Latin Modern Roman CK12",
+      "18px",
+      "999999",
+      "10 Bold & 10 Bold Italic "
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Element",
+        "Font",
+        "size",
+        "color",
+        "Font style"
+      ],
+      [
+        "7",
+        "Vertex Label",
+        "Latin Modern Roman CK12",
+        "18px",
+        "666666",
+        " 10 Bold Italic"
+      ],
+      [
+        "8",
+        "Measurement  / label",
+        "Latin Modern Roman CK12",
+        "18px",
+        "999999",
+        "10 Bold & 10 Bold Italic "
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B43",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image4.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B47",
+    "kind": "p",
+    "text": [
+      "Graphs"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B48",
+    "kind": "p",
+    "text": [
+      "Number line"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B49",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Element",
+      "Size",
+      "Color",
+      "Arrowhead",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "X & Y Value in property panel",
+      "1",
+      "Number line",
+      "2px",
+      "999999",
+      "Arrow 7 with 60% scale",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "X=xxx.5px",
+      "",
+      "Y=xxx.5px",
+      "2",
+      "Graph axis marker",
+      "2px",
+      "999999",
+      "NA",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "X=xxx.5px",
+      "",
+      "Y=xxx.5px",
+      "3",
+      "Point",
+      "6px",
+      "000000",
+      "NA",
+      "NA",
+      "NA",
+      "NA",
+      "NA",
+      "4",
+      "Denominator",
+      "2px",
+      "999999",
+      "NA",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "X=xxx.5px",
+      "",
+      "Y=xxx.5px"
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Element",
+        "Size",
+        "Color",
+        "Arrowhead",
+        "Cap",
+        "Corner",
+        "Align stroke",
+        "X & Y Value in property panel"
+      ],
+      [
+        "1",
+        "Number line",
+        "2px",
+        "999999",
+        "Arrow 7 with 60% scale",
+        "Round cap",
+        "Round",
+        "Align stroke to center",
+        "X=xxx.5px /  / Y=xxx.5px"
+      ],
+      [
+        "2",
+        "Graph axis marker",
+        "2px",
+        "999999",
+        "NA",
+        "Round cap",
+        "Round",
+        "Align stroke to center",
+        "X=xxx.5px /  / Y=xxx.5px"
+      ],
+      [
+        "3",
+        "Point",
+        "6px",
+        "000000",
+        "NA",
+        "NA",
+        "NA",
+        "NA",
+        "NA"
+      ],
+      [
+        "4",
+        "Denominator",
+        "2px",
+        "999999",
+        "NA",
+        "Round cap",
+        "Round",
+        "Align stroke to center",
+        "X=xxx.5px /  / Y=xxx.5px"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B51",
+    "kind": "p",
+    "text": [
+      "Font Family"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B53",
+    "kind": "tbl",
+    "text": [
+      "",
+      "Font",
+      "size",
+      "color",
+      "Font style",
+      "5",
+      "Latin Modern Roman CK12",
+      "14px",
+      "666666",
+      "10 Bold",
+      "6",
+      "Number line font",
+      "14px",
+      "999999",
+      "10 Bold Italic"
+    ],
+    "rows": [
+      [
+        "",
+        "Font",
+        "size",
+        "color",
+        "Font style"
+      ],
+      [
+        "5",
+        "Latin Modern Roman CK12",
+        "14px",
+        "666666",
+        "10 Bold"
+      ],
+      [
+        "6",
+        "Number line font",
+        "14px",
+        "999999",
+        "10 Bold Italic"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B56",
+    "kind": "p",
+    "text": [
+      "Reference Image:"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B58",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image2.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B60",
+    "kind": "p",
+    "text": [
+      "Note: minus(-) symbol should be a hyphen on number line"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B64",
+    "kind": "p",
+    "text": [
+      "Linear & Bar Graph"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B66",
+    "kind": "p",
+    "text": [
+      "Refer 10th document for other details & refer 9th document for the examples"
+    ],
+    "rows": [],
+    "images": [],
+    "links": [
+      "https://docs.google.com/document/d/1Ar3yjyGwlhzydZ968RAGhRKCwYzL3SwZ4FWMlKMtdTo/edit#heading=h.722n2ncu9wcn",
+      "https://docs.google.com/document/d/1BDxYz17keSW4oG4RFORm_0M2EcEOmRQhpStuqle4Uag/edit#heading=h.l0l21qccqg8z"
+    ]
+  },
+  {
+    "location": "B70",
+    "kind": "p",
+    "text": [
+      "Pie Charts"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B73",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Element",
+      "Size",
+      "Color",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "1",
+      "Stroke",
+      "2px",
+      "FFFFFF",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "2",
+      "Angle marker",
+      "3px",
+      "666666",
+      "Butt cap",
+      "Miter join",
+      "Align stroke to center"
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Element",
+        "Size",
+        "Color",
+        "Cap",
+        "Corner",
+        "Align stroke"
+      ],
+      [
+        "1",
+        "Stroke",
+        "2px",
+        "FFFFFF",
+        "Round cap",
+        "Round",
+        "Align stroke to center"
+      ],
+      [
+        "2",
+        "Angle marker",
+        "3px",
+        "666666",
+        "Butt cap",
+        "Miter join",
+        "Align stroke to center"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B77",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Element",
+      "Font",
+      "size",
+      "color",
+      "Font style",
+      "3",
+      "Descriptive labels",
+      "Proxima Nova",
+      "18px",
+      "000000",
+      "Bold",
+      "4",
+      "Measurement label",
+      "Latin Modern Roman CK12",
+      "18px",
+      "000000",
+      " 10 Bold",
+      "5",
+      "Label-heading",
+      "Proxima Nova",
+      "21px",
+      "000000",
+      "10 Bold "
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Element",
+        "Font",
+        "size",
+        "color",
+        "Font style"
+      ],
+      [
+        "3",
+        "Descriptive labels",
+        "Proxima Nova",
+        "18px",
+        "000000",
+        "Bold"
+      ],
+      [
+        "4",
+        "Measurement label",
+        "Latin Modern Roman CK12",
+        "18px",
+        "000000",
+        " 10 Bold"
+      ],
+      [
+        "5",
+        "Label-heading",
+        "Proxima Nova",
+        "21px",
+        "000000",
+        "10 Bold "
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B81",
+    "kind": "p",
+    "text": [
+      "When the data can fit inside the pie chart."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B82",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image5.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B84",
+    "kind": "p",
+    "text": [
+      "When the data cannot fit inside the pie chart."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B88",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Element",
+      "Size",
+      "Color",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "1",
+      "Stroke",
+      "2px",
+      "FFFFFF",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "2",
+      "Angle marker",
+      "3px",
+      "666666",
+      "Butt cap",
+      "Miter join",
+      "Align stroke to center",
+      "3",
+      "Label - line",
+      "1px",
+      "000000",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "4",
+      "point",
+      "6px",
+      "000000",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Element",
+        "Size",
+        "Color",
+        "Cap",
+        "Corner",
+        "Align stroke"
+      ],
+      [
+        "1",
+        "Stroke",
+        "2px",
+        "FFFFFF",
+        "Round cap",
+        "Round",
+        "Align stroke to center"
+      ],
+      [
+        "2",
+        "Angle marker",
+        "3px",
+        "666666",
+        "Butt cap",
+        "Miter join",
+        "Align stroke to center"
+      ],
+      [
+        "3",
+        "Label - line",
+        "1px",
+        "000000",
+        "Round cap",
+        "Round",
+        "Align stroke to center"
+      ],
+      [
+        "4",
+        "point",
+        "6px",
+        "000000",
+        "NA",
+        "NA",
+        "NA"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B92",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Element",
+      "Font",
+      "size",
+      "color",
+      "Font style",
+      "5",
+      "Measurement label- numeral",
+      "Latin Modern Roman CK12",
+      "18px",
+      "000000",
+      " 10 Bold",
+      "6",
+      "Descriptive labels",
+      "Proxima Nova",
+      "18px",
+      "4a4a4a",
+      "Regular",
+      "7",
+      "Measurement label - alphabets",
+      "Latin Modern Roman CK12",
+      "18px",
+      "000000",
+      " 10 Bold Italic",
+      "8",
+      "Label-heading",
+      "Proxima Nova",
+      "21px",
+      "000000",
+      "Bold "
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Element",
+        "Font",
+        "size",
+        "color",
+        "Font style"
+      ],
+      [
+        "5",
+        "Measurement label- numeral",
+        "Latin Modern Roman CK12",
+        "18px",
+        "000000",
+        " 10 Bold"
+      ],
+      [
+        "6",
+        "Descriptive labels",
+        "Proxima Nova",
+        "18px",
+        "4a4a4a",
+        "Regular"
+      ],
+      [
+        "7",
+        "Measurement label - alphabets",
+        "Latin Modern Roman CK12",
+        "18px",
+        "000000",
+        " 10 Bold Italic"
+      ],
+      [
+        "8",
+        "Label-heading",
+        "Proxima Nova",
+        "21px",
+        "000000",
+        "Bold "
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B97",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image3.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B104",
+    "kind": "p",
+    "text": [
+      "When the percentage or angle cannot fit inside the pie chart."
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B110",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Element",
+      "Size",
+      "Color",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "1",
+      "Stroke",
+      "2px",
+      "FFFFFF",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "2",
+      "Label - line",
+      "1px",
+      "000000",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "3",
+      "Point",
+      "6px",
+      "000000",
+      "NA",
+      "NA",
+      "NA"
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Element",
+        "Size",
+        "Color",
+        "Cap",
+        "Corner",
+        "Align stroke"
+      ],
+      [
+        "1",
+        "Stroke",
+        "2px",
+        "FFFFFF",
+        "Round cap",
+        "Round",
+        "Align stroke to center"
+      ],
+      [
+        "2",
+        "Label - line",
+        "1px",
+        "000000",
+        "Round cap",
+        "Round",
+        "Align stroke to center"
+      ],
+      [
+        "3",
+        "Point",
+        "6px",
+        "000000",
+        "NA",
+        "NA",
+        "NA"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B114",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Element",
+      "Font",
+      "size",
+      "color",
+      "Font style",
+      "4",
+      "Measurement label- numeral",
+      "Latin Modern Roman CK12",
+      "18px",
+      "4a4a4a",
+      " 10 Bold",
+      "5",
+      "Descriptive labels",
+      "Proxima Nova",
+      "18px",
+      "4a4a4a",
+      "Regular",
+      "6",
+      "Label-heading",
+      "Proxima Nova",
+      "21px",
+      "000000",
+      "Bold "
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Element",
+        "Font",
+        "size",
+        "color",
+        "Font style"
+      ],
+      [
+        "4",
+        "Measurement label- numeral",
+        "Latin Modern Roman CK12",
+        "18px",
+        "4a4a4a",
+        " 10 Bold"
+      ],
+      [
+        "5",
+        "Descriptive labels",
+        "Proxima Nova",
+        "18px",
+        "4a4a4a",
+        "Regular"
+      ],
+      [
+        "6",
+        "Label-heading",
+        "Proxima Nova",
+        "21px",
+        "000000",
+        "Bold "
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B116",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image1.png"
+    ],
+    "links": []
+  }
+]

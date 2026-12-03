@@ -1,0 +1,1352 @@
+{
+  "generated": "2026-12-03",
+  "counts": {
+    "categories": 12,
+    "cards": 32,
+    "propertyRows": 220,
+    "gradeComparisonRows": 43,
+    "sourceDocuments": 6,
+    "sourceFigurePlacements": 115,
+    "uniqueCardImagePaths": 81
+  },
+  "cards": [
+    {
+      "category": "Canvas & Padding",
+      "id": "canvas-size",
+      "label": "Canvas Size",
+      "properties": 4,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/2025/image10.png",
+        "source-images/math/2025/image12.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Lines",
+      "id": "solid-line",
+      "label": "Solid Line",
+      "properties": 6,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/2025/image31.png",
+        "source-images/math/2025/image33.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Lines",
+      "id": "dotted-line",
+      "label": "Dotted / Dash Line",
+      "properties": 7,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/2025/image13.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Points",
+      "id": "points-size",
+      "label": "Points — Size by Grade",
+      "properties": 1,
+      "gradeRows": 6,
+      "images": [
+        "source-images/math/2025/image15.png",
+        "source-images/math/2025/image25.png",
+        "source-images/math/grade-10/image10.png",
+        "source-images/math/grade-7/image14.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Diagram Labelling",
+      "id": "arrow-length-marker",
+      "label": "Arrow (Length Marker)",
+      "properties": 8,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/2025/image19.png",
+        "source-images/math/2025/image34.png",
+        "source-images/math/2025/image36.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Diagram Labelling",
+      "id": "vertex-label",
+      "label": "Vertex Label",
+      "properties": 5,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/2025/image14.png",
+        "source-images/math/2025/image41.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Diagram Labelling",
+      "id": "measurement-label",
+      "label": "Measurement Label",
+      "properties": 7,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/2025/image16.png",
+        "source-images/math/2025/image40.png",
+        "source-images/math/2025/image37.png",
+        "source-images/math/2025/image35.png",
+        "source-images/math/2025/image18.png",
+        "source-images/math/grade-7/image1.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Diagram Labelling",
+      "id": "math-symbol-label",
+      "label": "Math Symbols and Prime Glyphs",
+      "properties": 4,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/2025/image38.png",
+        "source-images/math/grade-10/image4.png",
+        "source-images/math/grade-10/image6.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Angle Markers",
+      "id": "angle-marker-spec",
+      "label": "Angle Marker",
+      "properties": 9,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/2025/image39.png",
+        "source-images/math/2025/image28.png",
+        "source-images/math/2025/image8.png",
+        "source-images/math/2025/image17.png",
+        "source-images/math/2025/image20.png",
+        "source-images/math/2025/image24.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Equal-Length Marks",
+      "id": "hatch-marker",
+      "label": "Equal-Length Tick Marks (Hatch Marks)",
+      "properties": 8,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/2025/image29.png",
+        "source-images/math/grade-10/image30.png",
+        "source-images/math/grade-10/image13.png",
+        "source-images/math/grade-7/image5.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Parallel Line Markers",
+      "id": "feathers",
+      "label": "Parallel Line Markers (Feathers)",
+      "properties": 7,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/2025/image3.png",
+        "source-images/math/grade-9/image10.png",
+        "source-images/math/grade-9/image1.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Vectors",
+      "id": "vector-spec",
+      "label": "Vector Specs",
+      "properties": 6,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/2025/image30.png",
+        "source-images/math/2025/image2.png",
+        "source-images/math/2025/image34.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Vectors",
+      "id": "vector-colors",
+      "label": "Vector Color Palette",
+      "properties": 5,
+      "gradeRows": 0,
+      "images": [],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Number Line",
+      "id": "number-line-spec",
+      "label": "Number Line",
+      "properties": 8,
+      "gradeRows": 0,
+      "images": [],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Number Line",
+      "id": "number-line-fonts",
+      "label": "Number Line — Labels",
+      "properties": 0,
+      "gradeRows": 8,
+      "images": [
+        "source-images/math/2025/image26.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Graphs",
+      "id": "graph-grid",
+      "label": "Graph Grid",
+      "properties": 5,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/2025/image1.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Graphs",
+      "id": "graph-axis",
+      "label": "Graph Axis",
+      "properties": 6,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/2025/image27.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Graphs",
+      "id": "linear-graph",
+      "label": "Linear graph",
+      "properties": 17,
+      "gradeRows": 1,
+      "images": [
+        "source-images/math/2025/image5.png",
+        "source-images/math/grade-10/image1.png",
+        "source-images/math/grade-10/image32.png",
+        "source-images/math/grade-10/image3.png",
+        "source-images/math/grade-10/image33.png",
+        "source-images/math/grade-10/image25.png",
+        "source-images/math/grade-10/image34.png"
+      ],
+      "reviewGaps": [
+        "Open endpoint dimensions and treatment remain unresolved."
+      ],
+      "sharedRules": [
+        "graph-axis"
+      ]
+    },
+    {
+      "category": "Graphs",
+      "id": "function-graph",
+      "label": "Function / Inequality Graphs",
+      "properties": 21,
+      "gradeRows": 1,
+      "images": [
+        "source-images/math/2025/image9.png"
+      ],
+      "reviewGaps": [
+        "Open endpoint dimensions and treatment remain unresolved.",
+        "Strict-inequality boundary notation is outside the supplied examples and remains unresolved; no dash dimensions have been approved."
+      ],
+      "sharedRules": []
+    },
+    {
+      "category": "Graphs",
+      "id": "multi-line-graph",
+      "label": "Multi-line Graph — Equation Line Colors",
+      "properties": 12,
+      "gradeRows": 1,
+      "images": [
+        "source-images/math/grade-10/image20.png"
+      ],
+      "reviewGaps": [
+        "Open endpoint dimensions and treatment remain unresolved."
+      ],
+      "sharedRules": []
+    },
+    {
+      "category": "Graphs",
+      "id": "bar-graph",
+      "label": "Bar graphs — shared rules",
+      "properties": 17,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/grade-10/image31.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": [
+        "graph-grid",
+        "graph-axis"
+      ]
+    },
+    {
+      "category": "Graphs",
+      "id": "vertical-bar-graph",
+      "label": "Vertical bar graph",
+      "properties": 1,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/2025/image23.png",
+        "source-images/math/2025/image32.png",
+        "source-images/math/grade-9/image8.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": [
+        "bar-graph",
+        "bar-colors"
+      ]
+    },
+    {
+      "category": "Graphs",
+      "id": "horizontal-bar-graph",
+      "label": "Horizontal bar graph",
+      "properties": 1,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/grade-9/image4.png"
+      ],
+      "reviewGaps": [
+        "An explicit spacing rule for category text beside horizontal bars is not supplied. The vertical-label rotation instruction must not be assumed to describe horizontal bar orientation."
+      ],
+      "sharedRules": [
+        "bar-graph",
+        "bar-colors"
+      ]
+    },
+    {
+      "category": "Graphs",
+      "id": "double-bar-graph",
+      "label": "Double bar graph",
+      "properties": 2,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/2025/image22.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": [
+        "bar-graph",
+        "bar-colors"
+      ]
+    },
+    {
+      "category": "Graphs",
+      "id": "grouped-bar-graph",
+      "label": "Grouped bar graph — three or more series",
+      "properties": 3,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/grade-9/image6.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": [
+        "bar-graph",
+        "bar-colors"
+      ]
+    },
+    {
+      "category": "Graphs",
+      "id": "histogram",
+      "label": "Histogram",
+      "properties": 3,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/grade-10/image21.png",
+        "source-images/math/grade-9/image2.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": [
+        "bar-graph",
+        "bar-colors",
+        "graph-axis",
+        "graph-grid"
+      ]
+    },
+    {
+      "category": "Graphs",
+      "id": "bar-colors",
+      "label": "Multicolor Bar Graph — Color Palette",
+      "properties": 8,
+      "gradeRows": 0,
+      "images": [],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Graphs",
+      "id": "pie-chart",
+      "label": "Pie Chart",
+      "properties": 11,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/grade-8/image5.png",
+        "source-images/math/grade-8/image3.png",
+        "source-images/math/grade-8/image1.png",
+        "source-images/math/2025/image4.png",
+        "source-images/math/2025/image6.png",
+        "source-images/math/2025/image11.png",
+        "source-images/math/2025/image7.png",
+        "source-images/math/2025/image21.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": [
+        "pie-colors"
+      ]
+    },
+    {
+      "category": "Graphs",
+      "id": "pie-colors",
+      "label": "Pie Chart Color Palette",
+      "properties": 8,
+      "gradeRows": 0,
+      "images": [],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Construction Diagrams",
+      "id": "construction-lines",
+      "label": "Construction — Lines",
+      "properties": 1,
+      "gradeRows": 13,
+      "images": [
+        "source-images/math/grade-7/image3.png",
+        "source-images/math/grade-8/image4.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": [
+        "dotted-line",
+        "hatch-marker",
+        "angle-marker-spec"
+      ]
+    },
+    {
+      "category": "Construction Diagrams",
+      "id": "construction-labels",
+      "label": "Construction — Labels",
+      "properties": 8,
+      "gradeRows": 0,
+      "images": [
+        "source-images/math/grade-10/image9.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    },
+    {
+      "category": "Sequence Diagrams",
+      "id": "sequence-spec",
+      "label": "Sequence Diagram",
+      "properties": 11,
+      "gradeRows": 13,
+      "images": [
+        "source-images/math/grade-10/image16.png",
+        "source-images/math/grade-10/image19.png",
+        "source-images/math/grade-6/image2.png",
+        "source-images/math/grade-6/image9.png",
+        "source-images/math/grade-6/image4.png",
+        "source-images/math/grade-6/image6.png",
+        "source-images/math/grade-6/image1.png",
+        "source-images/math/grade-6/image8.png",
+        "source-images/math/grade-6/image7.png",
+        "source-images/math/grade-6/image3.png",
+        "source-images/math/grade-6/image5.png"
+      ],
+      "reviewGaps": [],
+      "sharedRules": []
+    }
+  ],
+  "figures": [
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p19",
+      "location": "P19",
+      "path": "source-images/math/2025/image10.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p21",
+      "location": "P21",
+      "path": "source-images/math/2025/image12.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p28",
+      "location": "P28",
+      "path": "source-images/math/2025/image31.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p33",
+      "location": "P33",
+      "path": "source-images/math/2025/image33.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p45",
+      "location": "P45",
+      "path": "source-images/math/2025/image13.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p55",
+      "location": "P55",
+      "path": "source-images/math/2025/image15.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p65",
+      "location": "P65",
+      "path": "source-images/math/2025/image25.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p76",
+      "location": "P76",
+      "path": "source-images/math/2025/image14.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p105",
+      "location": "P105",
+      "path": "source-images/math/2025/image16.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p108",
+      "location": "P108",
+      "path": "source-images/math/2025/image40.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p111",
+      "location": "P111",
+      "path": "source-images/math/2025/image37.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p124",
+      "location": "P124",
+      "path": "source-images/math/2025/image35.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p128",
+      "location": "P128",
+      "path": "source-images/math/2025/image18.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p133",
+      "location": "P133",
+      "path": "source-images/math/2025/image19.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p135",
+      "location": "P135",
+      "path": "source-images/math/2025/image34.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p137",
+      "location": "P137",
+      "path": "source-images/math/2025/image36.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p145",
+      "location": "P145",
+      "path": "source-images/math/2025/image38.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p150",
+      "location": "P150",
+      "path": "source-images/math/2025/image41.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p164",
+      "location": "P164",
+      "path": "source-images/math/2025/image39.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p171",
+      "location": "P171",
+      "path": "source-images/math/2025/image28.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p182",
+      "location": "P182",
+      "path": "source-images/math/2025/image8.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p186",
+      "location": "P186",
+      "path": "source-images/math/2025/image17.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p188",
+      "location": "P188",
+      "path": "source-images/math/2025/image20.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p190",
+      "location": "P190",
+      "path": "source-images/math/2025/image24.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p202",
+      "location": "P202",
+      "path": "source-images/math/2025/image29.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p214",
+      "location": "P214",
+      "path": "source-images/math/2025/image3.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p224",
+      "location": "P224",
+      "path": "source-images/math/2025/image30.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p229",
+      "location": "P229",
+      "path": "source-images/math/2025/image2.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p230",
+      "location": "P230",
+      "path": "source-images/math/2025/image34.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p245",
+      "location": "P245",
+      "path": "source-images/math/2025/image26.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p261",
+      "location": "P261",
+      "path": "source-images/math/2025/image1.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p266",
+      "location": "P266",
+      "path": "source-images/math/2025/image27.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p274",
+      "location": "P274",
+      "path": "source-images/math/2025/image5.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p291",
+      "location": "P291",
+      "path": "source-images/math/2025/image9.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p313",
+      "location": "P313",
+      "path": "source-images/math/2025/image23.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p325",
+      "location": "P325",
+      "path": "source-images/math/2025/image32.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p326",
+      "location": "P326",
+      "path": "source-images/math/2025/image22.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p344",
+      "location": "P344",
+      "path": "source-images/math/2025/image4.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p346",
+      "location": "P346",
+      "path": "source-images/math/2025/image6.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p355",
+      "location": "P355",
+      "path": "source-images/math/2025/image11.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p358",
+      "location": "P358",
+      "path": "source-images/math/2025/image7.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Math Spec -2025 (1).docx",
+      "id": "math-2025-p364",
+      "location": "P364",
+      "path": "source-images/math/2025/image21.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 6th (1).docx",
+      "id": "math-grade-6-p29",
+      "location": "P29",
+      "path": "source-images/math/grade-6/image2.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 6th (1).docx",
+      "id": "math-grade-6-p38",
+      "location": "P38",
+      "path": "source-images/math/grade-6/image9.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 6th (1).docx",
+      "id": "math-grade-6-p47",
+      "location": "P47",
+      "path": "source-images/math/grade-6/image4.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 6th (1).docx",
+      "id": "math-grade-6-p55",
+      "location": "P55",
+      "path": "source-images/math/grade-6/image6.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 6th (1).docx",
+      "id": "math-grade-6-p63",
+      "location": "P63",
+      "path": "source-images/math/grade-6/image1.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 6th (1).docx",
+      "id": "math-grade-6-p69",
+      "location": "P69",
+      "path": "source-images/math/grade-6/image8.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 6th (1).docx",
+      "id": "math-grade-6-p75",
+      "location": "P75",
+      "path": "source-images/math/grade-6/image7.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 6th (1).docx",
+      "id": "math-grade-6-p81",
+      "location": "P81",
+      "path": "source-images/math/grade-6/image3.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 6th (1).docx",
+      "id": "math-grade-6-p88",
+      "location": "P88",
+      "path": "source-images/math/grade-6/image5.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 7th.docx",
+      "id": "math-grade-7-p22",
+      "location": "P22",
+      "path": "source-images/math/grade-7/image8.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 7th.docx",
+      "id": "math-grade-7-p34",
+      "location": "P34",
+      "path": "source-images/math/grade-7/image9.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 7th.docx",
+      "id": "math-grade-7-p50",
+      "location": "P50",
+      "path": "source-images/math/grade-7/image14.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 7th.docx",
+      "id": "math-grade-7-p55",
+      "location": "P55",
+      "path": "source-images/math/grade-7/image2.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 7th.docx",
+      "id": "math-grade-7-p66",
+      "location": "P66",
+      "path": "source-images/math/grade-7/image1.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 7th.docx",
+      "id": "math-grade-7-p79",
+      "location": "P79",
+      "path": "source-images/math/grade-7/image11.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 7th.docx",
+      "id": "math-grade-7-p90",
+      "location": "P90",
+      "path": "source-images/math/grade-7/image7.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 7th.docx",
+      "id": "math-grade-7-p97",
+      "location": "P97",
+      "path": "source-images/math/grade-7/image10.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 7th.docx",
+      "id": "math-grade-7-p99",
+      "location": "P99",
+      "path": "source-images/math/grade-7/image12.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 7th.docx",
+      "id": "math-grade-7-p104",
+      "location": "P104",
+      "path": "source-images/math/grade-7/image4.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 7th.docx",
+      "id": "math-grade-7-p117",
+      "location": "P117",
+      "path": "source-images/math/grade-7/image5.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 7th.docx",
+      "id": "math-grade-7-p129",
+      "location": "P129",
+      "path": "source-images/math/grade-7/image13.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 7th.docx",
+      "id": "math-grade-7-p139",
+      "location": "P139",
+      "path": "source-images/math/grade-7/image3.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 7th.docx",
+      "id": "math-grade-7-p151",
+      "location": "P151",
+      "path": "source-images/math/grade-7/image6.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of Math Spec - Class 8th.docx",
+      "id": "math-grade-8-p40",
+      "location": "P40",
+      "path": "source-images/math/grade-8/image4.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 8th.docx",
+      "id": "math-grade-8-p53",
+      "location": "P53",
+      "path": "source-images/math/grade-8/image2.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of Math Spec - Class 8th.docx",
+      "id": "math-grade-8-p75",
+      "location": "P75",
+      "path": "source-images/math/grade-8/image5.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 8th.docx",
+      "id": "math-grade-8-p88",
+      "location": "P88",
+      "path": "source-images/math/grade-8/image3.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 8th.docx",
+      "id": "math-grade-8-p105",
+      "location": "P105",
+      "path": "source-images/math/grade-8/image1.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 9th.docx",
+      "id": "math-grade-9-p30",
+      "location": "P30",
+      "path": "source-images/math/grade-9/image5.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of Math Spec - Class 9th.docx",
+      "id": "math-grade-9-p35",
+      "location": "P35",
+      "path": "source-images/math/grade-9/image7.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of Math Spec - Class 9th.docx",
+      "id": "math-grade-9-p42",
+      "location": "P42",
+      "path": "source-images/math/grade-9/image10.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 9th.docx",
+      "id": "math-grade-9-p44",
+      "location": "P44",
+      "path": "source-images/math/grade-9/image1.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 9th.docx",
+      "id": "math-grade-9-p58",
+      "location": "P58",
+      "path": "source-images/math/grade-9/image11.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of Math Spec - Class 9th.docx",
+      "id": "math-grade-9-p70",
+      "location": "P70",
+      "path": "source-images/math/grade-9/image9.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of Math Spec - Class 9th.docx",
+      "id": "math-grade-9-p81",
+      "location": "P81",
+      "path": "source-images/math/grade-9/image8.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 9th.docx",
+      "id": "math-grade-9-p84",
+      "location": "P84",
+      "path": "source-images/math/grade-9/image3.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of Math Spec - Class 9th.docx",
+      "id": "math-grade-9-p86",
+      "location": "P86",
+      "path": "source-images/math/grade-9/image4.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 9th.docx",
+      "id": "math-grade-9-p90",
+      "location": "P90",
+      "path": "source-images/math/grade-9/image6.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of Math Spec - Class 9th.docx",
+      "id": "math-grade-9-p94",
+      "location": "P94",
+      "path": "source-images/math/grade-9/image2.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p20",
+      "location": "P20",
+      "path": "source-images/math/grade-10/image23.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p24",
+      "location": "P24",
+      "path": "source-images/math/grade-10/image29.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p36",
+      "location": "P36",
+      "path": "source-images/math/grade-10/image22.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p55",
+      "location": "P55",
+      "path": "source-images/math/grade-10/image17.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p60",
+      "location": "P60",
+      "path": "source-images/math/grade-10/image10.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p75",
+      "location": "P75",
+      "path": "source-images/math/grade-10/image15.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p88",
+      "location": "P88",
+      "path": "source-images/math/grade-10/image24.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p91",
+      "location": "P91",
+      "path": "source-images/math/grade-10/image7.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p94",
+      "location": "P94",
+      "path": "source-images/math/grade-10/image18.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p100",
+      "location": "P100",
+      "path": "source-images/math/grade-10/image4.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p103",
+      "location": "P103",
+      "path": "source-images/math/grade-10/image6.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p114",
+      "location": "P114",
+      "path": "source-images/math/grade-10/image16.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p131",
+      "location": "P131",
+      "path": "source-images/math/grade-10/image19.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p150",
+      "location": "P150",
+      "path": "source-images/math/grade-10/image5.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p154",
+      "location": "P154",
+      "path": "source-images/math/grade-10/image2.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p156",
+      "location": "P156",
+      "path": "source-images/math/grade-10/image8.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p158",
+      "location": "P158",
+      "path": "source-images/math/grade-10/image27.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p173",
+      "location": "P173",
+      "path": "source-images/math/grade-10/image30.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p175",
+      "location": "P175",
+      "path": "source-images/math/grade-10/image13.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p185",
+      "location": "P185",
+      "path": "source-images/math/grade-10/image11.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p199",
+      "location": "P199",
+      "path": "source-images/math/grade-10/image9.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p214",
+      "location": "P214",
+      "path": "source-images/math/grade-10/image26.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p223",
+      "location": "P223",
+      "path": "source-images/math/grade-10/image28.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p229",
+      "location": "P229",
+      "path": "source-images/math/grade-10/image12.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p248",
+      "location": "P248",
+      "path": "source-images/math/grade-10/image1.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p250",
+      "location": "P250",
+      "path": "source-images/math/grade-10/image32.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p256",
+      "location": "P256",
+      "path": "source-images/math/grade-10/image3.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p261",
+      "location": "P261",
+      "path": "source-images/math/grade-10/image33.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p263",
+      "location": "P263",
+      "path": "source-images/math/grade-10/image25.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p265",
+      "location": "P265",
+      "path": "source-images/math/grade-10/image14.png",
+      "displayedOnCard": false
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p269",
+      "location": "P269",
+      "path": "source-images/math/grade-10/image34.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p281",
+      "location": "P281",
+      "path": "source-images/math/grade-10/image31.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p284",
+      "location": "P284",
+      "path": "source-images/math/grade-10/image21.png",
+      "displayedOnCard": true
+    },
+    {
+      "document": "Copy of  Math Spec - Class 10th.docx",
+      "id": "math-grade-10-p295",
+      "location": "P295",
+      "path": "source-images/math/grade-10/image20.png",
+      "displayedOnCard": true
+    }
+  ],
+  "issues": [],
+  "resources": {
+    "math": [
+      {
+        "label": "Math Symbol Sheet · source file",
+        "url": "https://drive.google.com/open?id=1apHXJKmDtaWwHqaDuy9yuW0fNPYFtOfo&usp=drive_fs",
+        "icon": "∑"
+      },
+      {
+        "label": "Grade 10 Diagram Labelling Reference",
+        "url": "https://drive.google.com/file/d/1aHU8yE5amOxZBTffCWvOftBQjr-PGioG/view?usp=sharing",
+        "icon": "📐"
+      },
+      {
+        "label": "Diagram Labelling .ai Files",
+        "url": "https://drive.google.com/open?id=1CN_AgUXP4Dc2roR0qbYdsArv28AY8N0f&usp=drive_fs",
+        "icon": "📐"
+      },
+      {
+        "label": "Guide to Place Point Labels (.ai)",
+        "url": "https://drive.google.com/open?id=1CQwbXSi8yEYCIywe2ti5cx3ay95RhSn8&usp=drive_fs",
+        "icon": "📍"
+      },
+      {
+        "label": "AP Image Guidelines (Graphs)",
+        "url": "https://docs.google.com/document/d/15O2UthiEJMu-_0EfefMBEcZs7Dd_mQ9emk4hqyPk0h4/edit?tab=t.0",
+        "icon": "📄"
+      },
+      {
+        "label": "Pie Chart Reference File",
+        "url": "https://drive.google.com/file/d/1egheyvUESNyesFVDy-P8KIOIFBttUEY9/view?usp=sharing",
+        "icon": "🥧"
+      }
+    ],
+    "shared": [
+      {
+        "label": "Graphic Style Library (.ai)",
+        "url": "https://drive.google.com/open?id=1VmF8CGY07QGTh0lMfwMVPqu0cYpcl_fh&usp=drive_fs",
+        "icon": "🎨"
+      },
+      {
+        "label": "Math & Science Symbol Sheet",
+        "url": "https://docs.google.com/spreadsheets/d/1ak97nLF4mzZe0QD2LtMQeDflA7jg1uqQ/edit?gid=14434770",
+        "icon": "📐"
+      }
+    ],
+    "fonts": [
+      {
+        "label": "Latin Modern Roman",
+        "url": "https://www.gust.org.pl/projects/e-foundry/latin-modern/download",
+        "icon": "🔤"
+      },
+      {
+        "label": "Latin Modern Math",
+        "url": "https://www.gust.org.pl/projects/e-foundry/lm-math/download",
+        "icon": "∑"
+      },
+      {
+        "label": "CMU Serif Roman",
+        "url": "https://drive.google.com/open?id=1wM5EEnnxLuiuwTp-aik9oHhLZNIDapLj&usp=drive_fs",
+        "icon": "Σ"
+      }
+    ]
+  }
+}

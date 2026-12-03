@@ -1,0 +1,809 @@
+[
+  {
+    "location": "B1",
+    "kind": "p",
+    "text": [
+      "Math Specifications - 9th Grade"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B4",
+    "kind": "sdt",
+    "text": [
+      "Diagram outline2Solid line2Dotted line2Diagram2Prime Symbol for Label2Angle marker2Length markers2Points2Parallel line markers3Construction diagram4Graphs6Number line6Linear & Bar Graph7"
+    ],
+    "rows": [],
+    "images": [],
+    "links": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "location": "B8",
+    "kind": "p",
+    "text": [
+      "Diagram outline"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B9",
+    "kind": "p",
+    "text": [
+      "Solid line"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B10",
+    "kind": "p",
+    "text": [
+      "Dotted line"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B11",
+    "kind": "p",
+    "text": [
+      "Diagram"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B12",
+    "kind": "p",
+    "text": [
+      "Prime Symbol for Label"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B13",
+    "kind": "p",
+    "text": [
+      "Angle marker"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B14",
+    "kind": "p",
+    "text": [
+      "Length markers"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B17",
+    "kind": "p",
+    "text": [
+      "Refer to 10th document for the above sections details."
+    ],
+    "rows": [],
+    "images": [],
+    "links": [
+      "https://docs.google.com/document/d/1Ar3yjyGwlhzydZ968RAGhRKCwYzL3SwZ4FWMlKMtdTo/edit#heading=h.tvg14feoprar"
+    ]
+  },
+  {
+    "location": "B25",
+    "kind": "p",
+    "text": [
+      "Points"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B27",
+    "kind": "tbl",
+    "text": [
+      "Name",
+      "Size",
+      "Color",
+      "Diagram",
+      "6px",
+      "000000",
+      "Construction",
+      "6px",
+      "000000",
+      "Number line",
+      "6px",
+      "000000"
+    ],
+    "rows": [
+      [
+        "Name",
+        "Size",
+        "Color"
+      ],
+      [
+        "Diagram",
+        "6px",
+        "000000"
+      ],
+      [
+        "Construction",
+        "6px",
+        "000000"
+      ],
+      [
+        "Number line",
+        "6px",
+        "000000"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B31",
+    "kind": "p",
+    "text": [
+      "Example for Diagram"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B32",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image5.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B35",
+    "kind": "p",
+    "text": [
+      "Example for construction"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B37",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image7.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B41",
+    "kind": "p",
+    "text": [
+      "Parallel line markers"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B43",
+    "kind": "tbl",
+    "text": [
+      "Name",
+      "Size",
+      "Color",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "Feathers",
+      "2px",
+      "cccccc",
+      "Round cap",
+      "Round",
+      "Align stroke to center"
+    ],
+    "rows": [
+      [
+        "Name",
+        "Size",
+        "Color",
+        "Cap",
+        "Corner",
+        "Align stroke"
+      ],
+      [
+        "Feathers",
+        "2px",
+        "cccccc",
+        "Round cap",
+        "Round",
+        "Align stroke to center"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B45",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image10.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B47",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image1.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B52",
+    "kind": "p",
+    "text": [
+      "Construction diagram"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B55",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Name",
+      "Size",
+      "Color",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "1",
+      "Solid Line",
+      "2px",
+      "999999",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "2",
+      "Point",
+      "6px",
+      "000000",
+      "NA",
+      "NA",
+      "NA",
+      "3",
+      "Arc",
+      "2px",
+      "999999",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "4",
+      "Dotted line",
+      "2px",
+      "bbbbbb",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "5",
+      "Length marker",
+      "2px",
+      "cccccc",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "6",
+      "Angle marker",
+      "3px",
+      "666666",
+      "Butt cap",
+      "Miter join",
+      "Align stroke to center"
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Name",
+        "Size",
+        "Color",
+        "Cap",
+        "Corner",
+        "Align stroke"
+      ],
+      [
+        "1",
+        "Solid Line",
+        "2px",
+        "999999",
+        "Round cap",
+        "Round",
+        "Align stroke to center"
+      ],
+      [
+        "2",
+        "Point",
+        "6px",
+        "000000",
+        "NA",
+        "NA",
+        "NA"
+      ],
+      [
+        "3",
+        "Arc",
+        "2px",
+        "999999",
+        "Round cap",
+        "Round",
+        "Align stroke to center"
+      ],
+      [
+        "4",
+        "Dotted line",
+        "2px",
+        "bbbbbb",
+        "Round cap",
+        "Round",
+        "Align stroke to center"
+      ],
+      [
+        "5",
+        "Length marker",
+        "2px",
+        "cccccc",
+        "Round cap",
+        "Round",
+        "Align stroke to center"
+      ],
+      [
+        "6",
+        "Angle marker",
+        "3px",
+        "666666",
+        "Butt cap",
+        "Miter join",
+        "Align stroke to center"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B57",
+    "kind": "p",
+    "text": [
+      "Label"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B58",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Name",
+      "Font",
+      "size",
+      "color",
+      "Font style",
+      "7",
+      "Vertex Label",
+      "Latin Modern Roman CK12",
+      "18px",
+      "666666",
+      " 10 Bold Italic",
+      "8",
+      "Measurement ",
+      "label",
+      "Latin Modern Roman CK12",
+      "18px",
+      "999999",
+      "10 Bold & 10 Bold Italic "
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Name",
+        "Font",
+        "size",
+        "color",
+        "Font style"
+      ],
+      [
+        "7",
+        "Vertex Label",
+        "Latin Modern Roman CK12",
+        "18px",
+        "666666",
+        " 10 Bold Italic"
+      ],
+      [
+        "8",
+        "Measurement  / label",
+        "Latin Modern Roman CK12",
+        "18px",
+        "999999",
+        "10 Bold & 10 Bold Italic "
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B63",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image11.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B65",
+    "kind": "p",
+    "text": [
+      "Graphs"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B66",
+    "kind": "p",
+    "text": [
+      "Number line"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B67",
+    "kind": "tbl",
+    "text": [
+      "Sl No.",
+      "Name",
+      "Size",
+      "Color",
+      "Arrowhead",
+      "Cap",
+      "Corner",
+      "Align stroke",
+      "X & Y Value in property panel",
+      "1",
+      "Number line",
+      "2px",
+      "999999",
+      "Arrow 7 with 60% scale",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "X=xxx.05px",
+      "",
+      "Y=xxx.05px",
+      "2",
+      "Graph axis marker",
+      "2px",
+      "999999",
+      "NA",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "X=xxx.05px",
+      "",
+      "Y=xxx.05px",
+      "3",
+      "Point",
+      "6px",
+      "000000",
+      "NA",
+      "NA",
+      "NA",
+      "NA",
+      "NA",
+      "4",
+      "Denominator",
+      "2px",
+      "999999",
+      "NA",
+      "Round cap",
+      "Round",
+      "Align stroke to center",
+      "X=xxx.05px",
+      "",
+      "Y=xxx.05px"
+    ],
+    "rows": [
+      [
+        "Sl No.",
+        "Name",
+        "Size",
+        "Color",
+        "Arrowhead",
+        "Cap",
+        "Corner",
+        "Align stroke",
+        "X & Y Value in property panel"
+      ],
+      [
+        "1",
+        "Number line",
+        "2px",
+        "999999",
+        "Arrow 7 with 60% scale",
+        "Round cap",
+        "Round",
+        "Align stroke to center",
+        "X=xxx.05px /  / Y=xxx.05px"
+      ],
+      [
+        "2",
+        "Graph axis marker",
+        "2px",
+        "999999",
+        "NA",
+        "Round cap",
+        "Round",
+        "Align stroke to center",
+        "X=xxx.05px /  / Y=xxx.05px"
+      ],
+      [
+        "3",
+        "Point",
+        "6px",
+        "000000",
+        "NA",
+        "NA",
+        "NA",
+        "NA",
+        "NA"
+      ],
+      [
+        "4",
+        "Denominator",
+        "2px",
+        "999999",
+        "NA",
+        "Round cap",
+        "Round",
+        "Align stroke to center",
+        "X=xxx.05px /  / Y=xxx.05px"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B70",
+    "kind": "p",
+    "text": [
+      "Font Family"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B72",
+    "kind": "tbl",
+    "text": [
+      "",
+      "Font",
+      "size",
+      "color",
+      "Font style",
+      "5",
+      "Latin Modern Roman CK12",
+      "18px",
+      "999999",
+      "10 Bold",
+      "6",
+      "Number line font",
+      "18px",
+      "999999",
+      "10 Bold"
+    ],
+    "rows": [
+      [
+        "",
+        "Font",
+        "size",
+        "color",
+        "Font style"
+      ],
+      [
+        "5",
+        "Latin Modern Roman CK12",
+        "18px",
+        "999999",
+        "10 Bold"
+      ],
+      [
+        "6",
+        "Number line font",
+        "18px",
+        "999999",
+        "10 Bold"
+      ]
+    ],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B75",
+    "kind": "p",
+    "text": [
+      "Reference Image:"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B77",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image9.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B79",
+    "kind": "p",
+    "text": [
+      "Note: minus(-) symbol should be a hyphen on number line"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B83",
+    "kind": "p",
+    "text": [
+      "Linear & Bar Graph"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B85",
+    "kind": "p",
+    "text": [
+      "Refer 10th document for other details"
+    ],
+    "rows": [],
+    "images": [],
+    "links": [
+      "https://docs.google.com/document/d/1Ar3yjyGwlhzydZ968RAGhRKCwYzL3SwZ4FWMlKMtdTo/edit#heading=h.722n2ncu9wcn"
+    ]
+  },
+  {
+    "location": "B88",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image8.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B90",
+    "kind": "p",
+    "text": [
+      "Few examples:"
+    ],
+    "rows": [],
+    "images": [],
+    "links": []
+  },
+  {
+    "location": "B91",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image3.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B93",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image4.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B97",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image6.png"
+    ],
+    "links": []
+  },
+  {
+    "location": "B101",
+    "kind": "p",
+    "text": [
+      ""
+    ],
+    "rows": [],
+    "images": [
+      "media/image2.png"
+    ],
+    "links": []
+  }
+]
