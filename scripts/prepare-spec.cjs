@@ -91,7 +91,7 @@ function pilot() {
   const palette=model.entries(data).find(e=>e.id==='pie-colors');
   const before=model.colors(palette);
   let next=0;while(before.includes('#'+next.toString(16).padStart(6,'0').toUpperCase()))next++;
-  const proposal={version:1,kind:'color',subject:'math',category:'graphs',target:palette.id,operation:'add',position:1,
+  const proposal={version:1,kind:'color',subject:'math',category:'pie-charts',target:palette.id,operation:'add',position:1,
     color:'#'+next.toString(16).padStart(6,'0'),before,scope:'Pilot only',role:'Review fixture',source:'Workflow verification fixture'};
   const color=model.validate(proposal,data,figures);model.apply(data,color);
   assert.deepEqual(Array.from(model.colors(palette)),Array.from(model.afterColors(color)));

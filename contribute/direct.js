@@ -22,6 +22,7 @@ $('subject').value=query.get('subject')||'math';if(!subject())$('subject').selec
 destinations(); if(subject().categories.some(c=>c.id===query.get('category'))) $('category').value=query.get('category');
 types();
 const target=query.get('target');
+if(target){const destination=subject().categories.find(c=>c.elements.some(e=>e.id===target));if(destination){$('category').value=destination.id;types();}}
 if(target && [...$('entry').options].some(o=>o.value===target)) $('entry').value=target;
 $('namebox').hidden=!!$('entry').value;
 $('subject').onchange=destinations;$('category').onchange=types;$('entry').onchange=()=>$('namebox').hidden=!!$('entry').value;

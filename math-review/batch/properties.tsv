@@ -231,25 +231,25 @@ Graphs	Multicolor Bar Graph — Color Palette	bar-colors	property	5th bar color	
 Graphs	Multicolor Bar Graph — Color Palette	bar-colors	property	6th bar color	As written	#ADBD00
 Graphs	Multicolor Bar Graph — Color Palette	bar-colors	property	7th bar color	As written	#A165EF
 Graphs	Multicolor Bar Graph — Color Palette	bar-colors	property	8th bar color	As written	#F29D38
-Graphs	Pie Chart	pie-chart	property	Segment stroke	As written	2px, #FFFFFF, Round cap
-Graphs	Pie Chart	pie-chart	property	Angle marker	As written	3px, #666666, Butt cap, Miter join
-Graphs	Pie Chart	pie-chart	property	Label line	As written	1px, #000000, Round
-Graphs	Pie Chart	pie-chart	property	Label points	As written	6px, #000000
-Graphs	Pie Chart	pie-chart	property	Numerals — inside chart	As written	Latin Modern Roman CK12, 18px, #000000, 10 Bold
-Graphs	Pie Chart	pie-chart	property	Descriptive labels — inside chart	As written	Proxima Nova, 18px, #000000, Bold
-Graphs	Pie Chart	pie-chart	property	Descriptive labels — outside chart	As written	Proxima Nova, 18px, #4a4a4a, Regular
-Graphs	Pie Chart	pie-chart	property	Measurement label numerals — outside percentages and angles	As written	Latin Modern Roman CK12, 18px, #000000, 10 Bold
-Graphs	Pie Chart	pie-chart	property	Measurement label alphabets — outside	As written	Latin Modern Roman CK12, 18px, #000000, 10 Bold Italic
-Graphs	Pie Chart	pie-chart	property	Legends	As written	Proxima Nova, 18px, #666666, Regular
-Graphs	Pie Chart	pie-chart	property	Title	As written	Proxima Nova, 21px, #000000, Bold
-Graphs	Pie Chart Color Palette	pie-colors	property	1st	As written	#80C0FF
-Graphs	Pie Chart Color Palette	pie-colors	property	2nd	As written	#F68DFF
-Graphs	Pie Chart Color Palette	pie-colors	property	3rd	As written	#FFA282
-Graphs	Pie Chart Color Palette	pie-colors	property	4th	As written	#94E67E
-Graphs	Pie Chart Color Palette	pie-colors	property	5th	As written	#EAD53B
-Graphs	Pie Chart Color Palette	pie-colors	property	6th	As written	#A3A0FF
-Graphs	Pie Chart Color Palette	pie-colors	property	7th	As written	#FF8C96
-Graphs	Pie Chart Color Palette	pie-colors	property	8th	As written	#7FA2CC
+Pie Charts	Pie Chart	pie-chart	property	Segment stroke	As written	2px, #FFFFFF, Round cap
+Pie Charts	Pie Chart	pie-chart	property	Angle marker	As written	3px, #666666, Butt cap, Miter join
+Pie Charts	Pie Chart	pie-chart	property	Label line	As written	1px, #000000, Round
+Pie Charts	Pie Chart	pie-chart	property	Label points	As written	6px, #000000
+Pie Charts	Pie Chart	pie-chart	property	Numerals — inside chart	As written	Latin Modern Roman CK12, 18px, #000000, 10 Bold
+Pie Charts	Pie Chart	pie-chart	property	Descriptive labels — inside chart	As written	Proxima Nova, 18px, #000000, Bold
+Pie Charts	Pie Chart	pie-chart	property	Descriptive labels — outside chart	As written	Proxima Nova, 18px, #4a4a4a, Regular
+Pie Charts	Pie Chart	pie-chart	property	Measurement label numerals — outside percentages and angles	As written	Latin Modern Roman CK12, 18px, #000000, 10 Bold
+Pie Charts	Pie Chart	pie-chart	property	Measurement label alphabets — outside	As written	Latin Modern Roman CK12, 18px, #000000, 10 Bold Italic
+Pie Charts	Pie Chart	pie-chart	property	Legends	As written	Proxima Nova, 18px, #666666, Regular
+Pie Charts	Pie Chart	pie-chart	property	Title	As written	Proxima Nova, 21px, #000000, Bold
+Pie Charts	Pie Chart Color Palette	pie-colors	property	1st	As written	#80C0FF
+Pie Charts	Pie Chart Color Palette	pie-colors	property	2nd	As written	#F68DFF
+Pie Charts	Pie Chart Color Palette	pie-colors	property	3rd	As written	#FFA282
+Pie Charts	Pie Chart Color Palette	pie-colors	property	4th	As written	#94E67E
+Pie Charts	Pie Chart Color Palette	pie-colors	property	5th	As written	#EAD53B
+Pie Charts	Pie Chart Color Palette	pie-colors	property	6th	As written	#A3A0FF
+Pie Charts	Pie Chart Color Palette	pie-colors	property	7th	As written	#FF8C96
+Pie Charts	Pie Chart Color Palette	pie-colors	property	8th	As written	#7FA2CC
 Construction Diagrams	Construction — Lines	construction-lines	property	Point color	As written	#000000
 Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Solid line color	Grade 6–7	#666666
 Construction Diagrams	Construction — Lines	construction-lines	grade comparison	Solid line color	Grade 8–9	#999999

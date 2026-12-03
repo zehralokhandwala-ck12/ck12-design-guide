@@ -76,4 +76,8 @@
   get('function-graph').reviewGaps=['Open endpoint dimensions and treatment remain unresolved.','Strict-inequality boundary notation is outside the supplied examples and remains unresolved; no dash dimensions have been approved.'];
   get('multi-line-graph').reviewGaps=['Open endpoint dimensions and treatment remain unresolved.'];
   get('pie-chart').sharedRules=['pie-colors'];
+  const math=DATA.subjects.find(s=>s.id==='math');
+  const pieElements=graphs.elements.filter(e=>['pie-chart','pie-colors'].includes(e.id));
+  graphs.elements=graphs.elements.filter(e=>!pieElements.includes(e));
+  math.categories.splice(math.categories.indexOf(graphs)+1,0,{id:'pie-charts',label:'Pie Charts',elements:pieElements});
 })();

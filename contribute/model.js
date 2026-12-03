@@ -91,6 +91,8 @@ const SpecChanges = (() => {
     });
   }
   function apply(data, record) {
+    // Preserve saved edits created before Pie Charts became a separate category.
+    if(record.subject==='math' && record.category==='graphs' && ['pie-chart','pie-colors'].includes(record.target||record.id) && category(data,'math','pie-charts'))record={...record,category:'pie-charts'};
     if (record.kind === 'card-edit') {
       const entry=category(data,record.subject,record.category)?.elements.find(e=>e.id===record.id);
       requireValue(entry,'Card unavailable.');

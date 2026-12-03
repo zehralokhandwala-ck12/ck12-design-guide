@@ -446,7 +446,28 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 .table-footnote{margin-top:9px;font-size:13px;color:var(--text-muted)}
 .shared-rule-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin:0 0 20px;font-size:15px}.shared-rule-links span{font-weight:600}.shared-rule-links a{color:var(--green-dark);text-underline-offset:3px}.graph-review{margin-bottom:20px;border:1px solid var(--border);border-radius:6px;padding:12px 16px;font-size:15px}.graph-review summary{cursor:pointer;font-weight:600}.graph-review table{margin-top:14px}.graph-review ul{padding-left:22px;margin-top:12px;line-height:1.7}
 .category-subnav a.nav-variant{padding-left:22px;font-size:13px}
-</style></head>
+</style><style>
+.spec-card,.category-section{scroll-margin-top:8px!important}
+/* Navigation hierarchy: primary actions, then contextual location. */
+.guide-menu a{font-size:17px;font-weight:700;min-height:44px}
+.sticky-bar{display:block;padding:0;background:var(--surface,#fff)}
+.sticky-bar .guide-menu{padding:10px 28px;border-bottom:1px solid var(--border);gap:28px;background:white}
+.location-row{padding:12px 28px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+.back-link{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;color:var(--green-dark);text-decoration:none}
+.breadcrumb{gap:10px;flex-wrap:wrap;line-height:1.6}
+.breadcrumb a{color:var(--text-muted);text-underline-offset:3px}
+.resource-page>.back-link{margin-bottom:20px}
+.subject-categories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.subject-categories a{padding:22px;border:1px solid var(--border);border-radius:8px;display:flex;justify-content:space-between;gap:16px;color:var(--text);text-decoration:none;background:white}
+.subject-categories a:hover{border-color:var(--green)}
+.subject-categories span{font-size:13px;color:var(--text-muted)}
+.nav-item:has(+ .category-toggle){padding-right:48px}
+.category-toggle{display:block;position:relative;float:right;margin-top:-44px;width:44px;height:44px;border:0;background:transparent;color:var(--green-dark);cursor:pointer;font-size:22px;border-radius:5px}
+.category-toggle:hover{background:var(--green-light)}
+.category-subnav[hidden]{display:none}
+@media(max-width:760px){.sticky-bar .guide-menu{padding:8px 18px;gap:12px 20px}.guide-menu a{font-size:16px}.location-row{padding:8px 18px;gap:4px}.breadcrumb{flex-basis:100%;font-size:13px}.subject-categories{grid-template-columns:1fr}.subject-categories a{flex-wrap:wrap}}
+</style>
+</head>
 <body>
 
 <!-- Skip link for keyboard users -->
@@ -739,7 +760,8 @@ function renderEl(el, accentColor, subjectBadge) {
     h += placementGuide(el, placements);
   }
   if (SpecChanges.palettes.includes(el.id)) {
-    h += `<p class="source-links"><a href="contribute/?subject=math&amp;category=graphs&amp;target=${el.id}">Add color</a> <a href="contribute/?subject=math&amp;category=graphs&amp;target=${el.id}&amp;operation=edit">Edit palette color</a></p>`;
+    const paletteCategory=DATA.subjects.find(s=>s.id===subjectBadge).categories.find(c=>c.elements.some(e=>e.id===el.id)).id;
+    h += `<p class="source-links"><a href="contribute/?subject=math&amp;category=${paletteCategory}&amp;target=${el.id}">Add color</a> <a href="contribute/?subject=math&amp;category=${paletteCategory}&amp;target=${el.id}&amp;operation=edit">Edit palette color</a></p>`;
   }
   const sourceReview = !el.contributed && (subjectBadge === 'chemistry' || subjectBadge === 'physics');
 
@@ -821,13 +843,12 @@ function renderPage(sid, cid, elementId, rowKey, selectedGrade) {
   const hasAnyGradeTable = cat.elements.some(e => e.gradeTable);
 
   let h = `<div class="sticky-bar">
-    <div class="breadcrumb" aria-label="Current location">
-      <span>${sub.label}</span>
-      <span style="color:var(--text-dim);font-size:10px" aria-hidden="true">›</span>
-      <span aria-current="page">${cat.label}</span>
-      ${elementId ? `<span aria-hidden="true">›</span><span>${cat.elements.find(el => el.id === elementId).label}</span>` : ''}
-    </div>
     ${guideMenu(sid, location.search)}
+    <div class="location-row"><a class="back-link" href="?subject=${sid}">← Back to ${sub.label}</a>
+    <nav class="breadcrumb" aria-label="Current location">
+      <a href="?subject=${sid}">${sub.label}</a><span aria-hidden="true">/</span>
+      ${elementId ? `<a href="${readerLink({subject:sid,category:cid})}">${cat.label}</a><span aria-hidden="true">/</span><span aria-current="page">${cat.elements.find(el=>el.id===elementId).label}</span>` : `<span aria-current="page">${cat.label}</span>`}
+    </nav></div>
   </div>
   <div class="content-area">`;
   if (si.value.trim()) {
@@ -843,7 +864,7 @@ function renderPage(sid, cid, elementId, rowKey, selectedGrade) {
   }
 
   const sectionSets={
-    graphs:[['Grid & axes',['graph-grid','graph-axis']],['Line & function graphs',['linear-graph','function-graph','multi-line-graph']],['Bar graphs',['bar-graph','vertical-bar-graph','horizontal-bar-graph','double-bar-graph','grouped-bar-graph','bar-colors']],['Histograms',['histogram']],['Pie charts',['pie-chart','pie-colors']]],
+    graphs:[['Graph grid and axis settings',['graph-grid','graph-axis']],['Line & function graphs',['linear-graph','function-graph','multi-line-graph']],['Bar graphs',['bar-graph','vertical-bar-graph','horizontal-bar-graph','double-bar-graph','grouped-bar-graph','bar-colors']],['Histograms',['histogram']]],
     'chem-molecular':[['Ball & stick models',['ball-stick-small','ball-stick-large']],['Crystal & space-filling models',['cubic-crystal','space-filling']],['Lewis dots',['lewis-dot-chem','lewis-dot-model']]],
     'chem-equations':[['Text & captions',['chem-equation-font','chem-names']],['Reaction & rotation arrows',['equation-arrows','reversible-reaction','rotation-arrows']]],
     'bio-cell-references':[['Cell structures',['cell-membrane','mitochondria','ribosome','membrane-proteins']],['DNA & chromosomes',['chromosome','dna-atgc','nucleus-dna']],['Cell types & enzymes',['plant-cell','bacteria-cell','enzymes']]]
@@ -863,6 +884,7 @@ function renderPage(sid, cid, elementId, rowKey, selectedGrade) {
 
   h += `</div>`;
   document.getElementById('content').innerHTML = h;
+  syncReadingOffset();
   updateCategoryNav(sid,cid,sections.length?sections.map(g=>({id:g.id,label:g.label,children:g.elements.filter(e=>['vertical-bar-graph','horizontal-bar-graph','double-bar-graph','grouped-bar-graph'].includes(e.id)).map(e=>({id:'spec-'+e.id,label:e.label}))})):cat.elements.map(el=>({id:'spec-'+el.id,label:el.label})));
   document.getElementById('main').scrollTop = 0;
   if (elementId) {
@@ -904,10 +926,13 @@ function renderPage(sid, cid, elementId, rowKey, selectedGrade) {
   }
 }
 
+function syncReadingOffset(){document.getElementById('main').style.scrollPaddingTop=((document.querySelector('.sticky-bar')?.offsetHeight||0)+12)+'px';}
+window.addEventListener('resize',syncReadingOffset);
+const collapsedCategories=new Set();
 function updateCategoryNav(sid,cid,items){
   const nav=document.getElementById('nav');
   const position=nav.scrollTop;
-  nav.querySelectorAll('.category-subnav').forEach(n=>n.remove());
+  nav.querySelectorAll('.category-subnav,.category-toggle').forEach(n=>n.remove());
   const parent=nav.querySelector('[data-key="'+sid+'__'+cid+'"]');
   if(parent && items.length>1){
     const list=document.createElement('div');list.className='category-subnav';
@@ -921,7 +946,13 @@ function updateCategoryNav(sid,cid,items){
       };
       list.append(link);
     }
-    parent.after(list);
+    const key=sid+'__'+cid;
+    list.id='subnav-'+key;list.hidden=collapsedCategories.has(key);
+    const toggle=document.createElement('button');toggle.type='button';toggle.className='category-toggle';
+    toggle.setAttribute('aria-controls',list.id);
+    const sync=()=>{toggle.setAttribute('aria-expanded',String(!list.hidden));toggle.setAttribute('aria-label',(list.hidden?'Expand ':'Collapse ')+parent.textContent.trim()+' subheadings');toggle.textContent=list.hidden?'＋':'−';};
+    toggle.onclick=()=>{list.hidden=!list.hidden;if(list.hidden)collapsedCategories.add(key);else collapsedCategories.delete(key);sync();};sync();
+    parent.after(toggle,list);
   }
   nav.scrollTop=position;
   requestAnimationFrame(updateSectionPosition);
@@ -935,7 +966,7 @@ function updateSectionPosition(){
 }
 document.getElementById('main').addEventListener('scroll',()=>requestAnimationFrame(updateSectionPosition),{passive:true});
 function clearNav() {
-  document.querySelectorAll('.category-subnav').forEach(n=>n.remove());
+  document.querySelectorAll('.category-subnav,.category-toggle').forEach(n=>n.remove());
   document.querySelectorAll('.nav-item').forEach(n => {
     n.classList.remove('active');
     n.setAttribute('aria-current', 'false');
@@ -986,12 +1017,20 @@ function buildNav() {
 
 function guideMenu(subject, returnTo) {
   const downloads = '?downloads=' + (subject || 'all') + (returnTo ? '&return=' + encodeURIComponent(returnTo) : '');
-  return `<nav class="guide-menu" aria-label="Guide navigation"><a href="?">Overview</a><a href="${downloads}" ${subject ? 'data-download-pane="'+subject+'"' : ''}>${subject ? DATA.subjects.find(s=>s.id===subject).label+' downloads' : 'Downloads'}</a><a href="contribute/${subject ? '?subject='+subject : ''}">Add spec</a></nav>`;
+  return `<nav class="guide-menu" aria-label="Guide navigation"><a href="?">Overview</a><a href="${downloads}" ${subject ? 'data-download-pane="'+subject+'" aria-label="'+DATA.subjects.find(s=>s.id===subject).label+' downloads"' : ''}>Downloads</a><a href="contribute/${subject ? '?subject='+subject : ''}">Add spec</a></nav>`;
+}
+function renderSubject(subject){
+  closeResDropdown();
+  document.getElementById('main').style.scrollPaddingTop='0px';
+  const group=document.getElementById('ng-'+subject.id);group.classList.add('open');group.querySelector('.nav-group-btn').setAttribute('aria-expanded','true');
+  document.getElementById('content').innerHTML=guideMenu(subject.id,location.search)+`<div class="resource-page"><a class="back-link" href="?">← Back to overview</a><header class="page-intro"><h1>${subject.label}</h1><p>Choose a category to find its specifications and reference images.</p></header><nav class="subject-categories" aria-label="${subject.label} categories">${subject.categories.map(c=>`<a href="${readerLink({subject:subject.id,category:c.id})}"><strong>${c.label}</strong><span>${c.elements.length} ${c.elements.length===1?'specification':'specifications'} →</span></a>`).join('')}</nav></div>`;
+  document.getElementById('main').scrollTop=0;
 }
 function resourceRows(resources) {
   return resources.map(resource => `<a class="resource-row" href="${resource.url}" ${resource.download ? 'download' : 'target="_blank" rel="noopener"'}><span><strong>${resource.label}</strong><small>${resource.download ? 'Illustrator file · Direct download' : /docs.google.com/.test(resource.url) ? 'Reference document · Google Workspace' : /drive.google.com/.test(resource.url) ? 'Reference file · Google Drive' : 'Font resource'}</small></span><span aria-hidden="true">${resource.download ? '↓' : '↗'}</span></a>`).join('');
 }
 function renderDownloads(selected, returnTo) {
+  document.getElementById("main").style.scrollPaddingTop="0px";
   closeResDropdown();
   const allowed=['all','shared','fonts',...DATA.subjects.map(s=>s.id)];
   if(!allowed.includes(selected)) selected='all';
@@ -1003,8 +1042,9 @@ function renderDownloads(selected, returnTo) {
   document.getElementById('main').scrollTop=0;
 }
 function renderWelcome() {
+  document.getElementById("main").style.scrollPaddingTop="0px";
   closeResDropdown();
-  const subjects=DATA.subjects.map(subject=>`<article class="subject-entry"><div><h2><a href="${readerLink({subject:subject.id,category:subject.categories[0].id})}">${subject.label}<span aria-hidden="true"> ↗</span></a></h2><p>${subject.categories.slice(0,4).map(c=>c.label).join(' · ')}</p></div><a class="subject-download" href="?downloads=${subject.id}">${subject.label} downloads →</a></article>`).join('');
+  const subjects=DATA.subjects.map(subject=>`<article class="subject-entry"><div><h2><a href="${readerLink({subject:subject.id})}">${subject.label}<span aria-hidden="true"> ↗</span></a></h2><p>${subject.categories.slice(0,4).map(c=>c.label).join(' · ')}</p></div><a class="subject-download" href="?downloads=${subject.id}">${subject.label} downloads →</a></article>`).join('');
   document.getElementById('content').innerHTML=guideMenu()+`<div class="landing"><header class="page-intro"><p class="eyebrow">CK-12 DESIGN GUIDELINES</p><h1>Every diagram.<br>A shared standard.</h1><p>Find the right colors, typography, and illustration specifications for your subject.</p><form id="landing-search" role="search"><label class="visually-hidden" for="landing-query">Search design specifications</label><input id="landing-query" type="search" placeholder="Search a diagram, property, or hex code" required><button>Search</button></form></header><section class="subject-directory" aria-label="Browse subjects">${subjects}</section><section class="download-intro"><div><h2>Start with the right files.</h2><p>Keep the symbol libraries, reference artwork, and typefaces close at hand.</p></div><a href="?downloads=all">Browse downloads →</a></section><p class="reader-hint">Click a color to copy its hex code. Click a reference image to enlarge it.</p></div>`;
   document.getElementById('landing-search').onsubmit=event=>{
     event.preventDefault();
@@ -1209,6 +1249,8 @@ function restoreReader() {
     document.getElementById('sclear').classList.toggle('vis', Boolean(si.value));
     const grade = Number(params.get('grade'));
     renderPage(subject.id, category.id, spec, params.get('row'), Number.isSafeInteger(grade) && grade > 0 ? grade : null);
+  } else if(subject && !si.value){
+    renderSubject(subject);
   } else {
     doSearch(si.value);
   }
@@ -1233,6 +1275,7 @@ document.getElementById('sclear').addEventListener('click', () => {
 document.addEventListener('click', event => {
   const link = event.target.closest('a');
   if (!link || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || link.target || link.hasAttribute('download')) return;
+  if(link.matches('.nav-item.active') && link.nextElementSibling?.matches('.category-toggle')){event.preventDefault();link.nextElementSibling.click();return;}
   const destination = new URL(link.href, location.href);
   if (destination.origin !== location.origin || destination.pathname !== location.pathname || destination.hash) return;
   const nav = document.getElementById('nav');
