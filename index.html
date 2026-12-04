@@ -469,6 +469,12 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 .nav-source-group{padding:22px 16px 8px 44px;font-size:13px;font-weight:700;color:var(--text-muted);line-height:1.5}
 .subject-source-heading{grid-column:1/-1;margin:16px 0 0;font-size:20px}
 .inline-files{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 20px}.spec-table .inline-files{margin:10px 0 0}.inline-file-link{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 13px;min-height:44px;box-sizing:border-box;border:1px solid var(--border2);border-radius:6px;font-size:14px;font-weight:600;color:var(--green-dark);background:white;text-decoration:none}.inline-file-link:hover{background:var(--green-light)}.file-location{font-size:12px;font-weight:400;color:var(--text-muted)}
+.instruction-packs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
+.instruction-pack{border:1px solid var(--border2);border-radius:8px;padding:24px;background:white;min-width:0}
+.instruction-pack h3{font-size:21px;margin-bottom:12px}.instruction-pack .inline-files{display:grid;margin-bottom:16px}.instruction-pack p{margin:0 0 16px}.instruction-pack>a{color:var(--green-dark);font-size:14px;text-underline-offset:3px}
+.starter-request{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.7 var(--sans);padding:20px;background:#eef2f4;border-radius:6px}
+.artwork-page ol{padding-left:24px}
+@media(max-width:760px){.instruction-packs{grid-template-columns:1fr}.instruction-pack{padding:20px}}
 /* Navigation hierarchy: primary actions, then contextual location. */
 .guide-menu a{font-size:17px;font-weight:700;min-height:44px}
 .sticky-bar{display:block;padding:0;background:var(--surface,#fff)}
@@ -534,7 +540,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 <script src="specs.js?v=drive-audit2"></script><script src="math-review/graph-variants.js?v=points-approved1"></script>
 <script src="contribute/model.js?v=inline-files1"></script>
 <script src="contribute/save.js?v=access-errors1"></script><script src="contribute/resources.js"></script><script src="contribute/property-picker.js"></script><script src="contribute/property-groups.js?v=appearance-approved1"></script><script src="contribute/editor-session.js?v=drafts1"></script><script src="contribute/property-values.js?v=tables2"></script><script defer src="contribute/card-editor.js?v=access-errors1"></script><script src="contribute/published.js?v=f209a3fac474"></script>
-<script src="artwork.js?v=chatgpt-instructions2"></script>
+<script src="artwork.js?v=source-packs3"></script>
 <script src="math-review/guide-links.js?v=graphpilot1"></script>
 <script>
 /* ── HELPERS ── */
@@ -1075,7 +1081,7 @@ function buildNav() {
 
 function guideMenu(subject, returnTo) {
   const downloads = '?downloads=' + (subject || 'all') + (returnTo ? '&return=' + encodeURIComponent(returnTo) : '');
-  return `<nav class="guide-menu" aria-label="Guide navigation"><a href="?">Overview</a><a href="${downloads}" ${subject ? 'data-download-pane="'+subject+'" aria-label="'+DATA.subjects.find(s=>s.id===subject).label+' downloads"' : ''}>Downloads</a><a href="?artwork=${subject||'biology'}">Generate artwork</a><a href="contribute/${subject ? '?subject='+subject : ''}">Add spec</a></nav>`;
+  return `<nav class="guide-menu" aria-label="Guide navigation"><a href="?">Overview</a><a href="${downloads}" ${subject ? 'data-download-pane="'+subject+'" aria-label="'+DATA.subjects.find(s=>s.id===subject).label+' downloads"' : ''}>Downloads</a><a href="?artwork=${subject||'biology'}">AI instructions</a><a href="contribute/${subject ? '?subject='+subject : ''}">Add spec</a></nav>`;
 }
 function renderSubject(subject){
   closeResDropdown();

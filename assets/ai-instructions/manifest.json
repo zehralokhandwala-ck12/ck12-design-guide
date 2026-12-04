@@ -1,0 +1,670 @@
+{
+  "version": "2.0",
+  "date": "2026-12-04",
+  "subjects": [
+    {
+      "id": "math",
+      "name": "Mathematics",
+      "file": "mathematics.md",
+      "zip": "mathematics-pack.zip",
+      "cards": 32,
+      "references": [
+        {
+          "source": "source-images/math/2025/image10.png",
+          "target": "references/math/2025/image10.png"
+        },
+        {
+          "source": "source-images/math/2025/image12.png",
+          "target": "references/math/2025/image12.png"
+        },
+        {
+          "source": "source-images/math/2025/image31.png",
+          "target": "references/math/2025/image31.png"
+        },
+        {
+          "source": "source-images/math/2025/image33.png",
+          "target": "references/math/2025/image33.png"
+        },
+        {
+          "source": "source-images/math/2025/image13.png",
+          "target": "references/math/2025/image13.png"
+        },
+        {
+          "source": "source-images/math/2025/image15.png",
+          "target": "references/math/2025/image15.png"
+        },
+        {
+          "source": "source-images/math/2025/image25.png",
+          "target": "references/math/2025/image25.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image10.png",
+          "target": "references/math/grade-10/image10.png"
+        },
+        {
+          "source": "source-images/math/grade-7/image14.png",
+          "target": "references/math/grade-7/image14.png"
+        },
+        {
+          "source": "source-images/math/2025/image19.png",
+          "target": "references/math/2025/image19.png"
+        },
+        {
+          "source": "source-images/math/2025/image34.png",
+          "target": "references/math/2025/image34.png"
+        },
+        {
+          "source": "source-images/math/2025/image36.png",
+          "target": "references/math/2025/image36.png"
+        },
+        {
+          "source": "source-images/math/2025/image14.png",
+          "target": "references/math/2025/image14.png"
+        },
+        {
+          "source": "source-images/math/2025/image41.png",
+          "target": "references/math/2025/image41.png"
+        },
+        {
+          "source": "source-images/math/2025/image16.png",
+          "target": "references/math/2025/image16.png"
+        },
+        {
+          "source": "source-images/math/2025/image40.png",
+          "target": "references/math/2025/image40.png"
+        },
+        {
+          "source": "source-images/math/2025/image37.png",
+          "target": "references/math/2025/image37.png"
+        },
+        {
+          "source": "source-images/math/2025/image35.png",
+          "target": "references/math/2025/image35.png"
+        },
+        {
+          "source": "source-images/math/2025/image18.png",
+          "target": "references/math/2025/image18.png"
+        },
+        {
+          "source": "source-images/math/grade-7/image1.png",
+          "target": "references/math/grade-7/image1.png"
+        },
+        {
+          "source": "source-images/math/2025/image38.png",
+          "target": "references/math/2025/image38.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image4.png",
+          "target": "references/math/grade-10/image4.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image6.png",
+          "target": "references/math/grade-10/image6.png"
+        },
+        {
+          "source": "source-images/math/2025/image39.png",
+          "target": "references/math/2025/image39.png"
+        },
+        {
+          "source": "source-images/math/2025/image28.png",
+          "target": "references/math/2025/image28.png"
+        },
+        {
+          "source": "source-images/math/2025/image8.png",
+          "target": "references/math/2025/image8.png"
+        },
+        {
+          "source": "source-images/math/2025/image17.png",
+          "target": "references/math/2025/image17.png"
+        },
+        {
+          "source": "source-images/math/2025/image20.png",
+          "target": "references/math/2025/image20.png"
+        },
+        {
+          "source": "source-images/math/2025/image24.png",
+          "target": "references/math/2025/image24.png"
+        },
+        {
+          "source": "source-images/math/2025/image29.png",
+          "target": "references/math/2025/image29.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image30.png",
+          "target": "references/math/grade-10/image30.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image13.png",
+          "target": "references/math/grade-10/image13.png"
+        },
+        {
+          "source": "source-images/math/grade-7/image5.png",
+          "target": "references/math/grade-7/image5.png"
+        },
+        {
+          "source": "source-images/math/2025/image3.png",
+          "target": "references/math/2025/image3.png"
+        },
+        {
+          "source": "source-images/math/grade-9/image10.png",
+          "target": "references/math/grade-9/image10.png"
+        },
+        {
+          "source": "source-images/math/grade-9/image1.png",
+          "target": "references/math/grade-9/image1.png"
+        },
+        {
+          "source": "source-images/math/2025/image30.png",
+          "target": "references/math/2025/image30.png"
+        },
+        {
+          "source": "source-images/math/2025/image2.png",
+          "target": "references/math/2025/image2.png"
+        },
+        {
+          "source": "source-images/math/2025/image26.png",
+          "target": "references/math/2025/image26.png"
+        },
+        {
+          "source": "source-images/math/2025/image1.png",
+          "target": "references/math/2025/image1.png"
+        },
+        {
+          "source": "source-images/math/2025/image27.png",
+          "target": "references/math/2025/image27.png"
+        },
+        {
+          "source": "source-images/math/2025/image5.png",
+          "target": "references/math/2025/image5.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image1.png",
+          "target": "references/math/grade-10/image1.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image32.png",
+          "target": "references/math/grade-10/image32.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image3.png",
+          "target": "references/math/grade-10/image3.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image33.png",
+          "target": "references/math/grade-10/image33.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image25.png",
+          "target": "references/math/grade-10/image25.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image34.png",
+          "target": "references/math/grade-10/image34.png"
+        },
+        {
+          "source": "source-images/math/2025/image9.png",
+          "target": "references/math/2025/image9.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image20.png",
+          "target": "references/math/grade-10/image20.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image31.png",
+          "target": "references/math/grade-10/image31.png"
+        },
+        {
+          "source": "source-images/math/2025/image23.png",
+          "target": "references/math/2025/image23.png"
+        },
+        {
+          "source": "source-images/math/2025/image32.png",
+          "target": "references/math/2025/image32.png"
+        },
+        {
+          "source": "source-images/math/grade-9/image8.png",
+          "target": "references/math/grade-9/image8.png"
+        },
+        {
+          "source": "source-images/math/grade-9/image4.png",
+          "target": "references/math/grade-9/image4.png"
+        },
+        {
+          "source": "source-images/math/2025/image22.png",
+          "target": "references/math/2025/image22.png"
+        },
+        {
+          "source": "source-images/math/grade-9/image6.png",
+          "target": "references/math/grade-9/image6.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image21.png",
+          "target": "references/math/grade-10/image21.png"
+        },
+        {
+          "source": "source-images/math/grade-9/image2.png",
+          "target": "references/math/grade-9/image2.png"
+        },
+        {
+          "source": "source-images/math/grade-8/image5.png",
+          "target": "references/math/grade-8/image5.png"
+        },
+        {
+          "source": "source-images/math/grade-8/image3.png",
+          "target": "references/math/grade-8/image3.png"
+        },
+        {
+          "source": "source-images/math/grade-8/image1.png",
+          "target": "references/math/grade-8/image1.png"
+        },
+        {
+          "source": "source-images/math/2025/image4.png",
+          "target": "references/math/2025/image4.png"
+        },
+        {
+          "source": "source-images/math/2025/image6.png",
+          "target": "references/math/2025/image6.png"
+        },
+        {
+          "source": "source-images/math/2025/image11.png",
+          "target": "references/math/2025/image11.png"
+        },
+        {
+          "source": "source-images/math/2025/image7.png",
+          "target": "references/math/2025/image7.png"
+        },
+        {
+          "source": "source-images/math/2025/image21.png",
+          "target": "references/math/2025/image21.png"
+        },
+        {
+          "source": "source-images/math/grade-7/image3.png",
+          "target": "references/math/grade-7/image3.png"
+        },
+        {
+          "source": "source-images/math/grade-8/image4.png",
+          "target": "references/math/grade-8/image4.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image9.png",
+          "target": "references/math/grade-10/image9.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image16.png",
+          "target": "references/math/grade-10/image16.png"
+        },
+        {
+          "source": "source-images/math/grade-10/image19.png",
+          "target": "references/math/grade-10/image19.png"
+        },
+        {
+          "source": "source-images/math/grade-6/image2.png",
+          "target": "references/math/grade-6/image2.png"
+        },
+        {
+          "source": "source-images/math/grade-6/image9.png",
+          "target": "references/math/grade-6/image9.png"
+        },
+        {
+          "source": "source-images/math/grade-6/image4.png",
+          "target": "references/math/grade-6/image4.png"
+        },
+        {
+          "source": "source-images/math/grade-6/image6.png",
+          "target": "references/math/grade-6/image6.png"
+        },
+        {
+          "source": "source-images/math/grade-6/image1.png",
+          "target": "references/math/grade-6/image1.png"
+        },
+        {
+          "source": "source-images/math/grade-6/image8.png",
+          "target": "references/math/grade-6/image8.png"
+        },
+        {
+          "source": "source-images/math/grade-6/image7.png",
+          "target": "references/math/grade-6/image7.png"
+        },
+        {
+          "source": "source-images/math/grade-6/image3.png",
+          "target": "references/math/grade-6/image3.png"
+        },
+        {
+          "source": "source-images/math/grade-6/image5.png",
+          "target": "references/math/grade-6/image5.png"
+        }
+      ]
+    },
+    {
+      "id": "biology",
+      "name": "Biology",
+      "file": "biology.md",
+      "zip": "biology-pack.zip",
+      "cards": 18,
+      "references": [
+        {
+          "source": "source-images/biology/updated/image23.png",
+          "target": "references/biology/updated/image23.png"
+        },
+        {
+          "source": "source-images/biology/updated/image7.png",
+          "target": "references/biology/updated/image7.png"
+        },
+        {
+          "source": "source-images/biology/updated/image22.png",
+          "target": "references/biology/updated/image22.png"
+        },
+        {
+          "source": "source-images/biology/updated/image8.jpg",
+          "target": "references/biology/updated/image8.jpg"
+        },
+        {
+          "source": "source-images/biology/updated/image6.jpg",
+          "target": "references/biology/updated/image6.jpg"
+        },
+        {
+          "source": "source-images/biology/updated/image3.jpg",
+          "target": "references/biology/updated/image3.jpg"
+        },
+        {
+          "source": "source-images/biology/updated/image12.jpg",
+          "target": "references/biology/updated/image12.jpg"
+        },
+        {
+          "source": "source-images/biology/updated/image20.jpg",
+          "target": "references/biology/updated/image20.jpg"
+        },
+        {
+          "source": "source-images/biology/updated/image1.jpg",
+          "target": "references/biology/updated/image1.jpg"
+        },
+        {
+          "source": "source-images/biology/updated/image9.jpg",
+          "target": "references/biology/updated/image9.jpg"
+        },
+        {
+          "source": "source-images/biology/updated/image2.png",
+          "target": "references/biology/updated/image2.png"
+        },
+        {
+          "source": "source-images/biology/updated/image21.png",
+          "target": "references/biology/updated/image21.png"
+        },
+        {
+          "source": "source-images/biology/updated/image4.png",
+          "target": "references/biology/updated/image4.png"
+        },
+        {
+          "source": "source-images/biology/updated/image17.png",
+          "target": "references/biology/updated/image17.png"
+        },
+        {
+          "source": "source-images/biology/updated/image15.png",
+          "target": "references/biology/updated/image15.png"
+        },
+        {
+          "source": "source-images/biology/updated/image16.png",
+          "target": "references/biology/updated/image16.png"
+        },
+        {
+          "source": "source-images/biology/updated/image14.png",
+          "target": "references/biology/updated/image14.png"
+        },
+        {
+          "source": "source-images/biology/updated/image11.png",
+          "target": "references/biology/updated/image11.png"
+        },
+        {
+          "source": "source-images/biology/updated/image10.png",
+          "target": "references/biology/updated/image10.png"
+        },
+        {
+          "source": "source-images/biology/updated/image13.png",
+          "target": "references/biology/updated/image13.png"
+        },
+        {
+          "source": "source-images/biology/updated/image5.png",
+          "target": "references/biology/updated/image5.png"
+        },
+        {
+          "source": "source-images/biology/updated/image18.png",
+          "target": "references/biology/updated/image18.png"
+        },
+        {
+          "source": "source-images/biology/updated/image19.png",
+          "target": "references/biology/updated/image19.png"
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "name": "Physics",
+      "file": "physics.md",
+      "zip": "physics-pack.zip",
+      "cards": 15,
+      "references": [
+        {
+          "source": "source-images/physics/2025/image13.png",
+          "target": "references/physics/2025/image13.png"
+        },
+        {
+          "source": "source-images/physics/2025/image7.png",
+          "target": "references/physics/2025/image7.png"
+        },
+        {
+          "source": "source-images/physics/2025/image3.png",
+          "target": "references/physics/2025/image3.png"
+        },
+        {
+          "source": "source-images/physics/2025/image6.png",
+          "target": "references/physics/2025/image6.png"
+        },
+        {
+          "source": "source-images/physics/2025/image4.png",
+          "target": "references/physics/2025/image4.png"
+        },
+        {
+          "source": "source-images/physics/2025/image22.png",
+          "target": "references/physics/2025/image22.png"
+        },
+        {
+          "source": "source-images/physics/2025/image12.png",
+          "target": "references/physics/2025/image12.png"
+        },
+        {
+          "source": "source-images/physics/2025/image19.png",
+          "target": "references/physics/2025/image19.png"
+        },
+        {
+          "source": "source-images/physics/2025/image17.png",
+          "target": "references/physics/2025/image17.png"
+        },
+        {
+          "source": "source-images/physics/2025/image8.png",
+          "target": "references/physics/2025/image8.png"
+        },
+        {
+          "source": "source-images/physics/2025/image10.png",
+          "target": "references/physics/2025/image10.png"
+        },
+        {
+          "source": "source-images/physics/2025/image1.png",
+          "target": "references/physics/2025/image1.png"
+        },
+        {
+          "source": "source-images/physics/2025/image2.png",
+          "target": "references/physics/2025/image2.png"
+        },
+        {
+          "source": "source-images/physics/2025/image9.png",
+          "target": "references/physics/2025/image9.png"
+        },
+        {
+          "source": "source-images/physics/2025/image14.png",
+          "target": "references/physics/2025/image14.png"
+        },
+        {
+          "source": "source-images/physics/2025/image15.png",
+          "target": "references/physics/2025/image15.png"
+        },
+        {
+          "source": "source-images/physics/2025/image11.png",
+          "target": "references/physics/2025/image11.png"
+        },
+        {
+          "source": "source-images/physics/2025/image18.png",
+          "target": "references/physics/2025/image18.png"
+        },
+        {
+          "source": "source-images/physics/2025/image21.png",
+          "target": "references/physics/2025/image21.png"
+        },
+        {
+          "source": "source-images/physics/2025/image16.png",
+          "target": "references/physics/2025/image16.png"
+        }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "file": "chemistry.md",
+      "zip": "chemistry-pack.zip",
+      "cards": 24,
+      "references": [
+        {
+          "source": "source-images/chemistry/figures/image9.png",
+          "target": "references/chemistry/figures/image9.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image13.png",
+          "target": "references/chemistry/figures/image13.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image7.png",
+          "target": "references/chemistry/figures/image7.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image20.png",
+          "target": "references/chemistry/figures/image20.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image8.png",
+          "target": "references/chemistry/figures/image8.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image10.png",
+          "target": "references/chemistry/figures/image10.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image4.png",
+          "target": "references/chemistry/figures/image4.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image2.png",
+          "target": "references/chemistry/figures/image2.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image15.png",
+          "target": "references/chemistry/figures/image15.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image1.png",
+          "target": "references/chemistry/figures/image1.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image6.png",
+          "target": "references/chemistry/figures/image6.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image19.png",
+          "target": "references/chemistry/figures/image19.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image3.png",
+          "target": "references/chemistry/figures/image3.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image17.png",
+          "target": "references/chemistry/figures/image17.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image12.png",
+          "target": "references/chemistry/figures/image12.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image16.png",
+          "target": "references/chemistry/figures/image16.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image14.png",
+          "target": "references/chemistry/figures/image14.png"
+        },
+        {
+          "source": "source-images/chemistry/figures/image18.png",
+          "target": "references/chemistry/figures/image18.png"
+        },
+        {
+          "source": "assets/chemistry/periodic-table-simplified.ai",
+          "target": "references/assets/chemistry/periodic-table-simplified.ai"
+        },
+        {
+          "source": "source-images/chemistry/master/image15.png",
+          "target": "references/chemistry/master/image15.png"
+        },
+        {
+          "source": "source-images/chemistry/master/image4.png",
+          "target": "references/chemistry/master/image4.png"
+        },
+        {
+          "source": "source-images/chemistry/master/image11.png",
+          "target": "references/chemistry/master/image11.png"
+        },
+        {
+          "source": "source-images/chemistry/master/image3.png",
+          "target": "references/chemistry/master/image3.png"
+        },
+        {
+          "source": "source-images/chemistry/master/image12.png",
+          "target": "references/chemistry/master/image12.png"
+        },
+        {
+          "source": "source-images/chemistry/master/image17.png",
+          "target": "references/chemistry/master/image17.png"
+        },
+        {
+          "source": "source-images/chemistry/master/image19.png",
+          "target": "references/chemistry/master/image19.png"
+        },
+        {
+          "source": "source-images/chemistry/master/image14.png",
+          "target": "references/chemistry/master/image14.png"
+        },
+        {
+          "source": "source-images/chemistry/master/image8.png",
+          "target": "references/chemistry/master/image8.png"
+        },
+        {
+          "source": "source-images/chemistry/master/image18.png",
+          "target": "references/chemistry/master/image18.png"
+        },
+        {
+          "source": "source-images/chemistry/master/image7.png",
+          "target": "references/chemistry/master/image7.png"
+        },
+        {
+          "source": "source-images/chemistry/master/image5.png",
+          "target": "references/chemistry/master/image5.png"
+        },
+        {
+          "source": "source-images/chemistry/master/image13.png",
+          "target": "references/chemistry/master/image13.png"
+        },
+        {
+          "source": "source-images/chemistry/master/image1.png",
+          "target": "references/chemistry/master/image1.png"
+        }
+      ]
+    }
+  ]
+}

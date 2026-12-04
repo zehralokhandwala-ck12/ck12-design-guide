@@ -1,0 +1,13 @@
+# Physics artwork instructions
+
+Use with general-art-style.md and the specification appendix. Match the physical setup and the requested representation: real-life apparatus, charge/field diagram, ray diagram, vectors, circuits or graphs.
+
+Preserve scientifically meaningful geometry, direction, polarity, connections, quantities, levels and experimental state. A scene illustration may use general flat styling; a vector, circuit, field or optical diagram follows its explicit technical rules even when they require black outlines, special arrowheads or specific symbols.
+
+Use approved circuit, optical and texture assets where supplied. Keep field lines, equipotential lines, object outlines and plotted axes distinct. Do not invent circuit symbols or texture codes from appearance. The Texture Library provides visual references, not printed numeric swatch values.
+
+Respect the approved 40 px large point charge and 25 px small charge. Continuous-charge labels use the two documented sizes, 18 and 22 px, during manual finishing. Equipotential lines and surface outlines use the approved 2 pt stroke and 6 pt dash in that context. Do not generalize these values to every Physics line.
+
+Add all labels, signs, units, equations and notation manually. Use the appendix's Physics-specific axis and label rules alongside the relevant shared Math rules when applicable. Keep generated artwork text-free and preserve space for finishing.
+
+For exact graphs, fields, ray paths and vectors, use editable controlled geometry or manual finishing rather than trusting a raster approximation. Check physical meaning and direction independently of aesthetic quality. Keep object outlines, line styles and palette roles consistent across stages.
