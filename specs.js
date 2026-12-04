@@ -1428,7 +1428,7 @@ const DATA = { subjects: [
   attach(['circuit-symbols'],[file('physics','Circuit Symbol Library (.ai)')]);
   attach(['optics-spec'],[file('physics','Optical Instruments (.ai)')]);
   const texture=file('physics','Texture Library (.ai)');
-  card('texture-library').specs.forEach(row=>{row.fileResources=[texture];});
+  attach(['texture-library'],[texture]);
   attach(['chem-image-size'],[file('chemistry','Structure sizing reference (.ai)')]);
   attach(['chem-charge'],[file('chemistry','Charges (.ai file)')]);
   attach(['chem-equation-font','chem-names'],[file('fonts','CMU Serif Roman')]);

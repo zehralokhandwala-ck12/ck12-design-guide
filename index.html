@@ -795,7 +795,9 @@ function renderEl(el, accentColor, subjectBadge) {
     </div>
     <div class="card-body">`;
 
-  if(el.fileResources?.length)h+=inlineFileLinks(el.fileResources);
+  const fileResources=[...(el.fileResources||[]),...(el.specs||[]).flatMap(row=>row.fileResources||[])];
+  const uniqueFiles=fileResources.filter((file,i)=>fileResources.findIndex(other=>other.url===file.url)===i);
+  if(uniqueFiles.length)h+=inlineFileLinks(uniqueFiles);
   if(el.sharedRules?.length){
     const entries=SpecChanges.entries(DATA);
     h+='<div class="shared-rule-links"><span>Shared rules</span>'+el.sharedRules.map(id=>{const rule=entries.find(e=>e.id===id);return rule?'<a href="?spec='+id+'">'+rule.label+'</a>':''}).join('')+'</div>';
@@ -841,7 +843,7 @@ function renderEl(el, accentColor, subjectBadge) {
     function rowLinks(row){
       const examples=placements.filter(item=>item.fields.includes(row.id));
       const note=row.contributionNote?'<div class="source-links">'+row.contributionNote+'</div>':'';
-      return note+(row.fileResources?.length?inlineFileLinks(row.fileResources):'')+(examples.length?'<div class="source-links">'+examples.map(item=>'<a href="'+readerLink({spec:el.id,row:'case-'+item.id,grade:8,q:si.value})+'">Grade 8 example · '+item.title+'</a>').join('')+'</div>':'');
+      return note+(examples.length?'<div class="source-links">'+examples.map(item=>'<a href="'+readerLink({spec:el.id,row:'case-'+item.id,grade:8,q:si.value})+'">Grade 8 example · '+item.title+'</a>').join('')+'</div>':'');
     }
     if(typography.length){
       h+='<section class="spec-table-section"><h4>Typography</h4><div class="spec-table-scroll" tabindex="0" role="region" aria-label="Typography for '+escapeAttribute(el.label)+'"><table class="type-spec-table"><thead><tr><th scope="col">Element</th><th scope="col">Font family</th><th scope="col">Style</th><th scope="col">Size</th><th scope="col">Color</th></tr></thead><tbody>';
