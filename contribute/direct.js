@@ -31,6 +31,7 @@ $('add').remove();
 const resourceHost=document.createElement('div');$('editor').insertBefore(resourceHost,$('editor').querySelector('details'));
 const readResources=resourceEditor(resourceHost);
 const previewButton=document.createElement('button');previewButton.type='submit';previewButton.dataset.preview='true';previewButton.textContent='Preview spec';previewButton.className='plain';$('submit').before(previewButton);
+addEditorAccessCheck($('key').closest('details'),$('key'));
 const draftSession=editorSession($('editor'),'new-spec');
 $('editor').onsubmit=async event=>{
   event.preventDefault();const preview=event.submitter?.dataset.preview==='true';$('submit').disabled=true;$('status').textContent='Saving…';

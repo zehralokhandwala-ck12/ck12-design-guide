@@ -67,7 +67,7 @@ document.addEventListener('click', event => {
   const readResources=resourceEditor(form,entry.resources||[]);
   const access=append(form,'details');append(access,'summary','Editor access');
   const token=input(access,'GitHub editor token');token.type='password';token.autocomplete='off';
-  const help=append(access,'a','Editor access setup');help.href='contribute/';help.target='_blank';help.rel='noopener';
+  addEditorAccessCheck(access,token);
   const actions=append(form,'div'),save=append(actions,'button','Save changes');save.type='submit';
   const previewButton=append(actions,'button','Preview changes');previewButton.type='submit';previewButton.dataset.preview='true';
   function cancel(){form.remove();body.hidden=false;trigger.hidden=false;trigger.focus()}
