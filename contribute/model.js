@@ -93,6 +93,11 @@ const SpecChanges = (() => {
   function apply(data, record) {
     // Preserve saved edits created before Pie Charts became a separate category.
     if(record.subject==='math' && record.category==='graphs' && ['pie-chart','pie-colors'].includes(record.target||record.id) && category(data,'math','pie-charts'))record={...record,category:'pie-charts'};
+    // Existing Chemistry cards retain their history when regrouped by source document.
+    if(record.subject==='chemistry'){
+      const destination=data.subjects.find(s=>s.id==='chemistry')?.categories.find(c=>c.elements.some(e=>e.id===(record.target||record.id)));
+      if(destination)record={...record,category:destination.id};
+    }
     if (record.kind === 'card-edit') {
       const entry=category(data,record.subject,record.category)?.elements.find(e=>e.id===record.id);
       requireValue(entry,'Card unavailable.');

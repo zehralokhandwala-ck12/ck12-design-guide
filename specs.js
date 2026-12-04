@@ -1052,7 +1052,7 @@ const DATA = { subjects: [
   description:"Atoms, bonds, molecular models, equations",
   downloads:"chemistry",
   categories:[
-    { id:"chem-fig-guidelines", label:"Chemistry Figure Guidelines", elements:[
+    { id:"chem-fig-guidelines", label:"Chemistry Figure Guidelines", sourceGroup:"Chemistry Figure Guidelines", elements:[
       {
         id:"chem-fig-doc",
         label:"Chemistry Figure Guidelines",
@@ -1062,9 +1062,7 @@ const DATA = { subjects: [
         ],
         banners:[
         ]
-      }
-    ]},
-    { id:"chem-general", label:"General Guidelines", elements:[
+      },
       {
         id:"chem-image-size",
         label:"Image Size & Scaling",
@@ -1072,9 +1070,196 @@ const DATA = { subjects: [
           {label:"Canvas", value:"Enlarge the canvas to make room for new elements. Retain the original size of the supplied SVG structure and benzene ring."},
           {label:"Structure scaling", value:"Scale uniformly if a size change is necessary. Review the change with the team before applying it across multiple figures."},
         ]
+      },
+      {
+        id:"chem-equation-font",
+        label:"Equation Heading / Caption",
+        specs:[
+          {label:"Default typeface", value:"CMU Serif Roman"},
+          {label:"Default caption size", value:"16 pt"},
+          {label:"SME-requested variant", value:"Proxima Nova Regular, 16 pt, #000000", figure:"chemistry-figures-p14"},
+          {label:"Caption clearance", value:"20–25 px below the structure in the illustrated example", figure:"chemistry-figures-p14"},
+        ],
+        images:[
+          {src:"source-images/chemistry/figures/image9.png", caption:"Figure guidelines P14 · Equation caption and spacing"},
+        ],
+        banners:[
+          {type:"note", text:"Apply the Proxima Nova variant when requested by the subject-matter expert. Set the caption manually."},
+        ]
+      },
+      {
+        id:"chem-names",
+        label:"Chemical Names & Reaction Conditions",
+        specs:[
+          {label:"Typeface", value:"CMU Serif Roman (LaTeX style)"},
+          {label:"Chemical name below structure", value:"14 pt", figure:"chemistry-figures-p35"},
+          {label:"Conditions above or below arrow", value:"14 pt", figure:"chemistry-figures-p35"},
+        ],
+        images:[
+          {src:"source-images/chemistry/figures/image13.png", caption:"Figure guidelines P35 · Chemical names and conditions around reaction arrows"},
+          {src:"source-images/chemistry/figures/image7.png", caption:"Figure guidelines P40 · Long chemical equation"},
+        ]
+      },
+      {
+        id:"equation-arrows",
+        label:"Equation Arrows",
+        specs:[
+          {label:"Arrow form", value:"Match the supplied reaction artwork. The reference shows a one-way arrow and a double-ended arrow.", figure:"chemistry-figures-p45"},
+        ],
+        images:[
+          {src:"source-images/chemistry/figures/image20.png", caption:"Figure guidelines P45 · One-way and two-sided equation arrows"},
+        ],
+        banners:[
+          {type:"note", text:"Keep arrow direction and chemical meaning consistent with the supplied equation."},
+        ]
+      },
+      {
+        id:"reversible-reaction",
+        label:"Reversible Reaction Arrows",
+        specs:[
+          {label:"Typeface", value:"Latin Modern Roman CK12"},
+          {label:"Glyph size", value:"22 px", figure:"chemistry-figures-p52"},
+          {label:"Color", value:"#000000", type:"color"},
+        ],
+        images:[
+          {src:"source-images/chemistry/figures/image8.png", caption:"Figure guidelines P52 · Reversible reaction arrow"},
+        ]
+      },
+      {
+        id:"rotation-arrows",
+        label:"Single / Double Rotation Arrows",
+        specs:[
+          {label:"Stroke", value:"1 px"},
+          {label:"Arrowhead", value:"Arrow 7"},
+          {label:"Arrowhead scale", value:"50%"},
+        ],
+        images:[
+          {src:"source-images/chemistry/figures/image10.png", caption:"Figure guidelines P58 · Rotation arrow"},
+        ]
+      },
+      {
+        id:"lewis-dot-chem",
+        label:"Lewis Dots — Structural Formula",
+        specs:[
+          {label:"Dot diameter", value:"4 px", figure:"chemistry-figures-p65"},
+          {label:"Gap between paired dots", value:"3 px", figure:"chemistry-figures-p65"},
+          {label:"Dot color", value:"#000000", type:"color"},
+        ],
+        images:[
+          {src:"source-images/chemistry/figures/image4.png", caption:"Figure guidelines P65 · Lewis dot spacing in a structural formula"},
+        ],
+        banners:[
+          {type:"note", text:"Use this rule for dots alongside element letters in a structural formula. <a href=\"?spec=lewis-dot-model\">See Lewis dots on a rendered molecular model</a>."},
+        ]
+      },
+      {
+        id:"chem-charge",
+        label:"Positive & Negative Charge Symbols",
+        specs:[
+          {label:"Charge circle diameter", value:"8 px", figure:"chemistry-figures-p78"},
+          {label:"Charge circle stroke", value:"1 px", figure:"chemistry-figures-p78"},
+          {label:"Plus or minus sign size", value:"10 pt", figure:"chemistry-figures-p78"},
+        ],
+        images:[
+          {src:"source-images/chemistry/figures/image2.png", caption:"Figure guidelines P78 · Positive and negative charge glyphs"},
+          {src:"source-images/chemistry/figures/image15.png", caption:"Figure guidelines P82 · Charge glyph on a structure"},
+        ],
+        banners:[
+          {type:"note", text:"Use the charge glyphs from the CK-12 Charges file in Resources."},
+        ]
+      },
+      {
+        id:"long-brackets",
+        label:"Long Brackets",
+        specs:[
+          {label:"Bracket height", value:"Adjust to the height of the structure."},
+          {label:"Horizontal arm width", value:"10 px", figure:"chemistry-figures-p72"},
+          {label:"Stroke", value:"1 px", figure:"chemistry-figures-p72"},
+        ],
+        images:[
+          {src:"source-images/chemistry/figures/image1.png", caption:"Figure guidelines P72 · Long bracket width and stroke"},
+        ]
+      },
+      {
+        id:"benzene-ring",
+        label:"Benzene Ring Locants",
+        specs:[
+          {label:"Typeface", value:"Proxima Nova Regular"},
+          {label:"Size", value:"12 pt", figure:"chemistry-figures-p101"},
+          {label:"Color", value:"#000000", type:"color"},
+          {label:"Placement", value:"Offset the numbers 1.5 px from the ring at the carbon positions.", figure:"chemistry-figures-p100"},
+          {label:"Multiple locants", value:"Center-align related numbers horizontally and vertically.", figure:"chemistry-figures-p100"},
+        ],
+        images:[
+          {src:"source-images/chemistry/figures/image6.png", caption:"Figure guidelines P100 · Benzene ring numbering offset"},
+          {src:"source-images/chemistry/figures/image19.png", caption:"Figure guidelines P101 · Benzene ring locants on a substituted ring"},
+        ]
+      },
+      {
+        id:"locants",
+        label:"Locants",
+        specs:[
+          {label:"Typeface", value:"Proxima Nova Regular"},
+          {label:"Size", value:"12 pt", figure:"chemistry-figures-p91"},
+          {label:"Color", value:"#000000", type:"color"},
+        ],
+        images:[
+          {src:"source-images/chemistry/figures/image3.png", caption:"Figure guidelines P91 · Locant number placement"},
+        ]
+      },
+      {
+        id:"intramolecular",
+        label:"Dashed Intramolecular Bond",
+        specs:[
+          {label:"Dashed stroke weight", value:"1 pt", figure:"chemistry-figures-p107"},
+          {label:"Stroke color", value:"#000000", type:"color"},
+          {label:"Dash length", value:"6 pt", figure:"chemistry-figures-p107"},
+          {label:"Cap and corner", value:"Round", figure:"chemistry-figures-p107"},
+          {label:"Stroke alignment", value:"Center", figure:"chemistry-figures-p107"},
+        ],
+        images:[
+          {src:"source-images/chemistry/figures/image17.png", caption:"Figure guidelines P110 · Bond placement example. The working stroke weight is 1 pt."},
+        ],
+        archivalImages:[
+          {src:"source-images/chemistry/figures/image11.png", caption:"Figure guidelines P107 · Intramolecular bond Illustrator settings"},
+        ]
+      },
+      {
+        id:"carbon-chain",
+        label:"Carbon Chain — Dashed Enclosure",
+        specs:[
+          {label:"Dashed stroke weight", value:"1 pt", figure:"chemistry-figures-p115"},
+          {label:"Stroke color", value:"#000000", type:"color"},
+          {label:"Dash length", value:"4 pt", figure:"chemistry-figures-p115"},
+          {label:"Clearance between structure and enclosure", value:"5 px", figure:"chemistry-figures-p116"},
+          {label:"Cap and corner", value:"Round", figure:"chemistry-figures-p115"},
+          {label:"Stroke alignment", value:"Center", figure:"chemistry-figures-p115"},
+        ],
+        images:[
+          {src:"source-images/chemistry/figures/image12.png", caption:"Figure guidelines P116 · Carbon chain dashed enclosure clearance"},
+          {src:"source-images/chemistry/figures/image16.png", caption:"Figure guidelines P118 · Carbon chain enclosure example"},
+        ],
+        archivalImages:[
+          {src:"source-images/chemistry/figures/image5.png", caption:"Figure guidelines P115 · Carbon chain Illustrator settings"},
+        ]
+      },
+      {
+        id:"wedge-bond",
+        label:"Wedge / Stereochemical Bond",
+        specs:[
+          {label:"Solid wedge color", value:"#000000", type:"color"},
+          {label:"Solid and dashed wedge length", value:"20 px", figure:"chemistry-figures-p124"},
+          {label:"Narrow tip width", value:"1 px", figure:"chemistry-figures-p124"},
+          {label:"Wide base width", value:"7 px", figure:"chemistry-figures-p124"},
+          {label:"Dash stroke", value:"1 px", figure:"chemistry-figures-p124"},
+        ],
+        images:[
+          {src:"source-images/chemistry/figures/image14.png", caption:"Figure guidelines P124 · Solid and dashed wedge dimensions"},
+          {src:"source-images/chemistry/figures/image18.png", caption:"Figure guidelines P126 · Stereochemical bonds in a structure"},
+        ]
       }
     ]},
-    { id:"chem-atoms", label:"Atom Sizing", elements:[
+    { id:"chem-atoms", label:"Atom Sizing", sourceGroup:"Chemistry Figure Master", elements:[
       {
         id:"atom-base",
         label:"Rendered Atoms — Size, Outline and Lighting",
@@ -1148,7 +1333,7 @@ const DATA = { subjects: [
         ]
       }
     ]},
-    { id:"chem-molecular", label:"Molecular Representations", elements:[
+    { id:"chem-molecular", label:"Molecular Representations", sourceGroup:"Chemistry Figure Master", elements:[
       {
         id:"ball-stick-small",
         label:"Ball & Stick — 20 px Atoms",
@@ -1210,21 +1395,6 @@ const DATA = { subjects: [
         ]
       },
       {
-        id:"lewis-dot-chem",
-        label:"Lewis Dots — Structural Formula",
-        specs:[
-          {label:"Dot diameter", value:"4 px", figure:"chemistry-figures-p65"},
-          {label:"Gap between paired dots", value:"3 px", figure:"chemistry-figures-p65"},
-          {label:"Dot color", value:"#000000", type:"color"},
-        ],
-        images:[
-          {src:"source-images/chemistry/figures/image4.png", caption:"Figure guidelines P65 · Lewis dot spacing in a structural formula"},
-        ],
-        banners:[
-          {type:"note", text:"Use this rule for dots alongside element letters in a structural formula. <a href=\"?spec=lewis-dot-model\">See Lewis dots on a rendered molecular model</a>."},
-        ]
-      },
-      {
         id:"lewis-dot-model",
         label:"Lewis Dots — Rendered Molecular Model",
         specs:[
@@ -1235,186 +1405,6 @@ const DATA = { subjects: [
         ],
         images:[
           {src:"source-images/chemistry/master/image1.png", caption:"Master P165 · Lewis dot spacing on a molecular model"},
-        ]
-      }
-    ]},
-    { id:"chem-bonds", label:"Bonds", elements:[
-      {
-        id:"wedge-bond",
-        label:"Wedge / Stereochemical Bond",
-        specs:[
-          {label:"Solid wedge color", value:"#000000", type:"color"},
-          {label:"Solid and dashed wedge length", value:"20 px", figure:"chemistry-figures-p124"},
-          {label:"Narrow tip width", value:"1 px", figure:"chemistry-figures-p124"},
-          {label:"Wide base width", value:"7 px", figure:"chemistry-figures-p124"},
-          {label:"Dash stroke", value:"1 px", figure:"chemistry-figures-p124"},
-        ],
-        images:[
-          {src:"source-images/chemistry/figures/image14.png", caption:"Figure guidelines P124 · Solid and dashed wedge dimensions"},
-          {src:"source-images/chemistry/figures/image18.png", caption:"Figure guidelines P126 · Stereochemical bonds in a structure"},
-        ]
-      },
-      {
-        id:"intramolecular",
-        label:"Dashed Intramolecular Bond",
-        specs:[
-          {label:"Dashed stroke weight", value:"1 pt", figure:"chemistry-figures-p107"},
-          {label:"Stroke color", value:"#000000", type:"color"},
-          {label:"Dash length", value:"6 pt", figure:"chemistry-figures-p107"},
-          {label:"Cap and corner", value:"Round", figure:"chemistry-figures-p107"},
-          {label:"Stroke alignment", value:"Center", figure:"chemistry-figures-p107"},
-        ],
-        images:[
-          {src:"source-images/chemistry/figures/image17.png", caption:"Figure guidelines P110 · Bond placement example. The working stroke weight is 1 pt."},
-        ],
-        archivalImages:[
-          {src:"source-images/chemistry/figures/image11.png", caption:"Figure guidelines P107 · Intramolecular bond Illustrator settings"},
-        ]
-      },
-      {
-        id:"carbon-chain",
-        label:"Carbon Chain — Dashed Enclosure",
-        specs:[
-          {label:"Dashed stroke weight", value:"1 pt", figure:"chemistry-figures-p115"},
-          {label:"Stroke color", value:"#000000", type:"color"},
-          {label:"Dash length", value:"4 pt", figure:"chemistry-figures-p115"},
-          {label:"Clearance between structure and enclosure", value:"5 px", figure:"chemistry-figures-p116"},
-          {label:"Cap and corner", value:"Round", figure:"chemistry-figures-p115"},
-          {label:"Stroke alignment", value:"Center", figure:"chemistry-figures-p115"},
-        ],
-        images:[
-          {src:"source-images/chemistry/figures/image12.png", caption:"Figure guidelines P116 · Carbon chain dashed enclosure clearance"},
-          {src:"source-images/chemistry/figures/image16.png", caption:"Figure guidelines P118 · Carbon chain enclosure example"},
-        ],
-        archivalImages:[
-          {src:"source-images/chemistry/figures/image5.png", caption:"Figure guidelines P115 · Carbon chain Illustrator settings"},
-        ]
-      }
-    ]},
-    { id:"chem-equations", label:"Equations & Arrows", elements:[
-      {
-        id:"chem-equation-font",
-        label:"Equation Heading / Caption",
-        specs:[
-          {label:"Default typeface", value:"CMU Serif Roman"},
-          {label:"Default caption size", value:"16 pt"},
-          {label:"SME-requested variant", value:"Proxima Nova Regular, 16 pt, #000000", figure:"chemistry-figures-p14"},
-          {label:"Caption clearance", value:"20–25 px below the structure in the illustrated example", figure:"chemistry-figures-p14"},
-        ],
-        images:[
-          {src:"source-images/chemistry/figures/image9.png", caption:"Figure guidelines P14 · Equation caption and spacing"},
-        ],
-        banners:[
-          {type:"note", text:"Apply the Proxima Nova variant when requested by the subject-matter expert. Set the caption manually."},
-        ]
-      },
-      {
-        id:"chem-names",
-        label:"Chemical Names & Reaction Conditions",
-        specs:[
-          {label:"Typeface", value:"CMU Serif Roman (LaTeX style)"},
-          {label:"Chemical name below structure", value:"14 pt", figure:"chemistry-figures-p35"},
-          {label:"Conditions above or below arrow", value:"14 pt", figure:"chemistry-figures-p35"},
-        ],
-        images:[
-          {src:"source-images/chemistry/figures/image13.png", caption:"Figure guidelines P35 · Chemical names and conditions around reaction arrows"},
-          {src:"source-images/chemistry/figures/image7.png", caption:"Figure guidelines P40 · Long chemical equation"},
-        ]
-      },
-      {
-        id:"equation-arrows",
-        label:"Equation Arrows",
-        specs:[
-          {label:"Arrow form", value:"Match the supplied reaction artwork. The reference shows a one-way arrow and a double-ended arrow.", figure:"chemistry-figures-p45"},
-        ],
-        images:[
-          {src:"source-images/chemistry/figures/image20.png", caption:"Figure guidelines P45 · One-way and two-sided equation arrows"},
-        ],
-        banners:[
-          {type:"note", text:"Keep arrow direction and chemical meaning consistent with the supplied equation."},
-        ]
-      },
-      {
-        id:"reversible-reaction",
-        label:"Reversible Reaction Arrows",
-        specs:[
-          {label:"Typeface", value:"Latin Modern Roman CK12"},
-          {label:"Glyph size", value:"22 px", figure:"chemistry-figures-p52"},
-          {label:"Color", value:"#000000", type:"color"},
-        ],
-        images:[
-          {src:"source-images/chemistry/figures/image8.png", caption:"Figure guidelines P52 · Reversible reaction arrow"},
-        ]
-      },
-      {
-        id:"rotation-arrows",
-        label:"Single / Double Rotation Arrows",
-        specs:[
-          {label:"Stroke", value:"1 px"},
-          {label:"Arrowhead", value:"Arrow 7"},
-          {label:"Arrowhead scale", value:"50%"},
-        ],
-        images:[
-          {src:"source-images/chemistry/figures/image10.png", caption:"Figure guidelines P58 · Rotation arrow"},
-        ]
-      }
-    ]},
-    { id:"chem-charges", label:"Charges & Symbols", elements:[
-      {
-        id:"chem-charge",
-        label:"Positive & Negative Charge Symbols",
-        specs:[
-          {label:"Charge circle diameter", value:"8 px", figure:"chemistry-figures-p78"},
-          {label:"Charge circle stroke", value:"1 px", figure:"chemistry-figures-p78"},
-          {label:"Plus or minus sign size", value:"10 pt", figure:"chemistry-figures-p78"},
-        ],
-        images:[
-          {src:"source-images/chemistry/figures/image2.png", caption:"Figure guidelines P78 · Positive and negative charge glyphs"},
-          {src:"source-images/chemistry/figures/image15.png", caption:"Figure guidelines P82 · Charge glyph on a structure"},
-        ],
-        banners:[
-          {type:"note", text:"Use the charge glyphs from the CK-12 Charges file in Resources."},
-        ]
-      },
-      {
-        id:"long-brackets",
-        label:"Long Brackets",
-        specs:[
-          {label:"Bracket height", value:"Adjust to the height of the structure."},
-          {label:"Horizontal arm width", value:"10 px", figure:"chemistry-figures-p72"},
-          {label:"Stroke", value:"1 px", figure:"chemistry-figures-p72"},
-        ],
-        images:[
-          {src:"source-images/chemistry/figures/image1.png", caption:"Figure guidelines P72 · Long bracket width and stroke"},
-        ]
-      }
-    ]},
-    { id:"chem-misc", label:"Other Elements", elements:[
-      {
-        id:"benzene-ring",
-        label:"Benzene Ring Locants",
-        specs:[
-          {label:"Typeface", value:"Proxima Nova Regular"},
-          {label:"Size", value:"12 pt", figure:"chemistry-figures-p101"},
-          {label:"Color", value:"#000000", type:"color"},
-          {label:"Placement", value:"Offset the numbers 1.5 px from the ring at the carbon positions.", figure:"chemistry-figures-p100"},
-          {label:"Multiple locants", value:"Center-align related numbers horizontally and vertically.", figure:"chemistry-figures-p100"},
-        ],
-        images:[
-          {src:"source-images/chemistry/figures/image6.png", caption:"Figure guidelines P100 · Benzene ring numbering offset"},
-          {src:"source-images/chemistry/figures/image19.png", caption:"Figure guidelines P101 · Benzene ring locants on a substituted ring"},
-        ]
-      },
-      {
-        id:"locants",
-        label:"Locants",
-        specs:[
-          {label:"Typeface", value:"Proxima Nova Regular"},
-          {label:"Size", value:"12 pt", figure:"chemistry-figures-p91"},
-          {label:"Color", value:"#000000", type:"color"},
-        ],
-        images:[
-          {src:"source-images/chemistry/figures/image3.png", caption:"Figure guidelines P91 · Locant number placement"},
         ]
       }
     ]}

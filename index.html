@@ -466,6 +466,8 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 .artwork-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0}.artwork-actions button{min-height:44px;border:1px solid var(--green);border-radius:6px;padding:10px 16px;font:600 15px var(--sans);background:white;color:var(--green-dark);cursor:pointer}
 .artwork-actions button:first-child{background:var(--green);color:white}.artwork-builder summary{cursor:pointer;min-height:44px;font-weight:600}.artwork-builder pre{white-space:pre-wrap;font:14px/1.7 var(--sans);padding:18px;background:var(--bg)}
 @media(max-width:760px){.artwork-page{padding:20px 18px 48px}}
+.nav-source-group{padding:22px 16px 8px 44px;font-size:13px;font-weight:700;color:var(--text-muted);line-height:1.5}
+.subject-source-heading{grid-column:1/-1;margin:16px 0 0;font-size:20px}
 /* Navigation hierarchy: primary actions, then contextual location. */
 .guide-menu a{font-size:17px;font-weight:700;min-height:44px}
 .sticky-bar{display:block;padding:0;background:var(--surface,#fff)}
@@ -912,7 +914,7 @@ function renderPage(sid, cid, elementId, rowKey, selectedGrade) {
 
   const sectionSets={
     graphs:[['Graph grid and axis settings',['graph-grid','graph-axis']],['Line & function graphs',['linear-graph','function-graph','multi-line-graph']],['Bar graphs',['bar-graph','vertical-bar-graph','horizontal-bar-graph','double-bar-graph','grouped-bar-graph','bar-colors']],['Histograms',['histogram']]],
-    'chem-molecular':[['Ball & stick models',['ball-stick-small','ball-stick-large']],['Crystal & space-filling models',['cubic-crystal','space-filling']],['Lewis dots',['lewis-dot-chem','lewis-dot-model']]],
+    'chem-molecular':[['Ball & stick models',['ball-stick-small','ball-stick-large']],['Crystal & space-filling models',['cubic-crystal','space-filling']],['Model Lewis dots',['lewis-dot-model']]],
     'chem-equations':[['Text & captions',['chem-equation-font','chem-names']],['Reaction & rotation arrows',['equation-arrows','reversible-reaction','rotation-arrows']]],
     'bio-cell-references':[['Cell structures',['cell-membrane','mitochondria','ribosome','membrane-proteins']],['DNA & chromosomes',['chromosome','dna-atgc','nucleus-dna']],['Cell types & enzymes',['plant-cell','bacteria-cell','enzymes']]]
   };
@@ -1046,7 +1048,9 @@ function buildNav() {
         <span class="nav-chevron" aria-hidden="true">›</span>
       </button>
       <div class="nav-items" id="ni-${s.id}">`;
+    let lastSourceGroup;
     s.categories.forEach(c => {
+      if(c.sourceGroup && c.sourceGroup!==lastSourceGroup){if(c.sourceGroup!==c.label)h+=`<div class="nav-source-group">${c.sourceGroup}</div>`;lastSourceGroup=c.sourceGroup;}
       const hasWarn = c.elements.some(e => e.banners && e.banners.some(b => b.type === 'warn'));
       h += `<a class="nav-item"
         data-key="${s.id}__${c.id}"
@@ -1070,7 +1074,7 @@ function renderSubject(subject){
   closeResDropdown();
   document.getElementById('main').style.scrollPaddingTop='0px';
   const group=document.getElementById('ng-'+subject.id);group.classList.add('open');group.querySelector('.nav-group-btn').setAttribute('aria-expanded','true');
-  document.getElementById('content').innerHTML=guideMenu(subject.id,location.search)+`<div class="resource-page"><a class="back-link" href="?">← Back to overview</a><header class="page-intro"><h1>${subject.label}</h1><p>Choose a category to find its specifications and reference images.</p></header><nav class="subject-categories" aria-label="${subject.label} categories">${subject.categories.map(c=>`<a href="${readerLink({subject:subject.id,category:c.id})}"><strong>${c.label}</strong><span>${c.elements.length} ${c.elements.length===1?'specification':'specifications'} →</span></a>`).join('')}</nav></div>`;
+  document.getElementById('content').innerHTML=guideMenu(subject.id,location.search)+`<div class="resource-page"><a class="back-link" href="?">← Back to overview</a><header class="page-intro"><h1>${subject.label}</h1><p>Choose a category to find its specifications and reference images.</p></header><nav class="subject-categories" aria-label="${subject.label} categories">${subject.categories.map((c,i)=>`${c.sourceGroup&&c.sourceGroup!==subject.categories[i-1]?.sourceGroup?`<h2 class="subject-source-heading">${c.sourceGroup}</h2>`:''}<a href="${readerLink({subject:subject.id,category:c.id})}"><strong>${c.label}</strong><span>${c.elements.length} ${c.elements.length===1?'specification':'specifications'} →</span></a>`).join('')}</nav></div>`;
   document.getElementById('main').scrollTop=0;
 }
 function resourceRows(resources) {
@@ -1291,8 +1295,10 @@ function restoreReader() {
   const subject = spec
     ? DATA.subjects.find(s => s.categories.some(c => c.elements.some(e => e.id === spec)))
     : DATA.subjects.find(s => s.id === params.get('subject'));
+  const categoryAliases=subject?.id==='chemistry'?{'chem-general':'chem-fig-guidelines','chem-bonds':'chem-fig-guidelines','chem-equations':'chem-fig-guidelines','chem-charges':'chem-fig-guidelines','chem-misc':'chem-fig-guidelines'}:{};
+  const categoryId=categoryAliases[params.get('category')]||params.get('category');
   const category = subject?.categories.find(c => spec
-    ? c.elements.some(e => e.id === spec) : c.id === params.get('category'));
+    ? c.elements.some(e => e.id === spec) : c.id === categoryId);
   if (category) {
     document.getElementById('sclear').classList.toggle('vis', Boolean(si.value));
     const grade = Number(params.get('grade'));
