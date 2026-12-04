@@ -468,6 +468,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 @media(max-width:760px){.artwork-page{padding:20px 18px 48px}}
 .nav-source-group{padding:22px 16px 8px 44px;font-size:13px;font-weight:700;color:var(--text-muted);line-height:1.5}
 .subject-source-heading{grid-column:1/-1;margin:16px 0 0;font-size:20px}
+.inline-files{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 20px}.spec-table .inline-files{margin:10px 0 0}.inline-file-link{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 13px;min-height:44px;box-sizing:border-box;border:1px solid var(--border2);border-radius:6px;font-size:14px;font-weight:600;color:var(--green-dark);background:white;text-decoration:none}.inline-file-link:hover{background:var(--green-light)}.file-location{font-size:12px;font-weight:400;color:var(--text-muted)}
 /* Navigation hierarchy: primary actions, then contextual location. */
 .guide-menu a{font-size:17px;font-weight:700;min-height:44px}
 .sticky-bar{display:block;padding:0;background:var(--surface,#fff)}
@@ -531,7 +532,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 <div id="res-dropdown" class="res-dropdown" role="region" aria-label="Downloads and resources"></div>
 
 <script src="specs.js?v=drive-audit2"></script><script src="math-review/graph-variants.js?v=points-approved1"></script>
-<script src="contribute/model.js?v=4"></script>
+<script src="contribute/model.js?v=inline-files1"></script>
 <script src="contribute/save.js?v=access-errors1"></script><script src="contribute/resources.js"></script><script src="contribute/property-picker.js"></script><script src="contribute/property-groups.js?v=appearance-approved1"></script><script src="contribute/editor-session.js?v=drafts1"></script><script src="contribute/property-values.js?v=tables2"></script><script defer src="contribute/card-editor.js?v=access-errors1"></script><script src="contribute/published.js?v=f209a3fac474"></script>
 <script src="artwork.js"></script>
 <script src="math-review/guide-links.js?v=graphpilot1"></script>
@@ -685,6 +686,9 @@ function imgGallery(images) {
   ).join('')}</div>`;
 }
 
+function inlineFileLinks(resources){
+  return '<div class="inline-files">'+resources.map(r=>'<a class="inline-file-link" href="'+escapeAttribute(r.url)+'" '+(r.download?'download':'target="_blank" rel="noopener"')+'><span aria-hidden="true">'+(r.download?'↓':'↗')+'</span> '+(r.download?'Download ':'Open ')+escapeSearchText(r.label)+(r.download?'':' <span class="file-location">'+(/drive.google.com/.test(r.url)?'Google Drive':'Reference')+'</span>')+'</a>').join('')+'</div>';
+}
 /* ── DOWNLOAD BUTTON ── */
 function dlBtn(r) {
   const action = r.download ? 'download' : 'target="_blank" rel="noopener"';
@@ -791,6 +795,7 @@ function renderEl(el, accentColor, subjectBadge) {
     </div>
     <div class="card-body">`;
 
+  if(el.fileResources?.length)h+=inlineFileLinks(el.fileResources);
   if(el.sharedRules?.length){
     const entries=SpecChanges.entries(DATA);
     h+='<div class="shared-rule-links"><span>Shared rules</span>'+el.sharedRules.map(id=>{const rule=entries.find(e=>e.id===id);return rule?'<a href="?spec='+id+'">'+rule.label+'</a>':''}).join('')+'</div>';
@@ -836,7 +841,7 @@ function renderEl(el, accentColor, subjectBadge) {
     function rowLinks(row){
       const examples=placements.filter(item=>item.fields.includes(row.id));
       const note=row.contributionNote?'<div class="source-links">'+row.contributionNote+'</div>':'';
-      return note+(examples.length?'<div class="source-links">'+examples.map(item=>'<a href="'+readerLink({spec:el.id,row:'case-'+item.id,grade:8,q:si.value})+'">Grade 8 example · '+item.title+'</a>').join('')+'</div>':'');
+      return note+(row.fileResources?.length?inlineFileLinks(row.fileResources):'')+(examples.length?'<div class="source-links">'+examples.map(item=>'<a href="'+readerLink({spec:el.id,row:'case-'+item.id,grade:8,q:si.value})+'">Grade 8 example · '+item.title+'</a>').join('')+'</div>':'');
     }
     if(typography.length){
       h+='<section class="spec-table-section"><h4>Typography</h4><div class="spec-table-scroll" tabindex="0" role="region" aria-label="Typography for '+escapeAttribute(el.label)+'"><table class="type-spec-table"><thead><tr><th scope="col">Element</th><th scope="col">Font family</th><th scope="col">Style</th><th scope="col">Size</th><th scope="col">Color</th></tr></thead><tbody>';
@@ -1050,7 +1055,7 @@ function buildNav() {
       <div class="nav-items" id="ni-${s.id}">`;
     let lastSourceGroup;
     s.categories.forEach(c => {
-      if(c.sourceGroup && c.sourceGroup!==lastSourceGroup){if(c.sourceGroup!==c.label)h+=`<div class="nav-source-group">${c.sourceGroup}</div>`;lastSourceGroup=c.sourceGroup;}
+      if(c.sourceGroup && c.sourceGroup!==lastSourceGroup)lastSourceGroup=c.sourceGroup;
       const hasWarn = c.elements.some(e => e.banners && e.banners.some(b => b.type === 'warn'));
       h += `<a class="nav-item"
         data-key="${s.id}__${c.id}"
@@ -1143,7 +1148,7 @@ function searchSpecs(query) {
         consider(e.label);
         (e.specs || []).forEach(sp => {
           if (grade !== null && !gradeApplies(sp.label, grade)) return;
-          consider([sp.label, sp.value, sp.contributionNote].filter(Boolean).join(' · '), propertyKey('spec', sp), grade !== null && /grades?\s*\d/i.test(sp.label));
+          consider([sp.label, sp.value, sp.contributionNote,...(sp.fileResources||[]).map(r=>r.label)].filter(Boolean).join(' · '), propertyKey('spec', sp), grade !== null && /grades?\s*\d/i.test(sp.label));
         });
         (e.gradeTable?.rows || []).forEach(row => {
           row.values.forEach((v, j) => {
@@ -1154,6 +1159,7 @@ function searchSpecs(query) {
         });
         for(const img of [...(e.images||[]),...(e.archivalImages||[]),...(mathReviewLinks[e.id]?.images||[])])if(img.caption)consider(img.caption);
         for(const resource of e.resources||[])consider(resource.name);
+        for(const resource of e.fileResources||[])consider(resource.label);
         for (const b of e.banners || []) consider(b.text.replace(/<[^>]+>/g, ''));
         if (best) results.push(best);
       }

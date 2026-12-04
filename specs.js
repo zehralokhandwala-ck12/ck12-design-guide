@@ -1412,3 +1412,27 @@ const DATA = { subjects: [
 }
 
 ]}; /* end DATA */
+
+/* Files are linked beside the specifications that use them as well as in Downloads. */
+(() => {
+  const cards=DATA.subjects.flatMap(s=>s.categories.flatMap(c=>c.elements));
+  const card=id=>cards.find(e=>e.id===id);
+  const file=(group,label)=>{const r=RES[group].find(r=>r.label===label);if(!r)throw Error('Unknown reference file: '+label);return r;};
+  const attach=(ids,resources)=>ids.forEach(id=>{card(id).fileResources=resources;});
+  attach(['arrow-length-marker','measurement-label'],[file('math','Diagram Labelling .ai Files')]);
+  attach(['vertex-label'],[file('math','Diagram Labelling .ai Files'),file('math','Guide to Place Point Labels (.ai)')]);
+  attach(['math-symbol-label'],[file('math','Math Symbol Sheet · source file')]);
+  attach(['pie-chart'],[file('math','Pie Chart Reference File')]);
+  attach(['bio-general-labels'],[file('biology','Artwork Creation Guide')]);
+  attach(['phys-illus'],[file('physics','Artwork Creation Guide')]);
+  attach(['circuit-symbols'],[file('physics','Circuit Symbol Library (.ai)')]);
+  attach(['optics-spec'],[file('physics','Optical Instruments (.ai)')]);
+  const texture=file('physics','Texture Library (.ai)');
+  card('texture-library').specs.forEach(row=>{row.fileResources=[texture];});
+  attach(['chem-image-size'],[file('chemistry','Structure sizing reference (.ai)')]);
+  attach(['chem-charge'],[file('chemistry','Charges (.ai file)')]);
+  attach(['chem-equation-font','chem-names'],[file('fonts','CMU Serif Roman')]);
+  attach(['atom-base'],[file('chemistry','Periodic Table · Element Colors (.ai)')]);
+  card('atom-base').banners=card('atom-base').banners.filter(b=>!b.text.includes('Download periodic-table'));
+  attach(['atom-scaling','atom-size-examples'],[file('chemistry','Atomic Radius Sheet')]);
+})();
