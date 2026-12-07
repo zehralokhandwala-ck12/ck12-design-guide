@@ -1,5 +1,10 @@
 # Mathematics artwork instructions
 
+## Mandatory canvas and final-size lettering
+
+Apply the general-art-style.md canvas restrictions in this subject: small/simple diagrams use 350–380 px canvases; large graphs have a 500 px maximum canvas size; concept illustrations have a maximum width of 500 px, with a larger width only for an explicitly agreed rare corner case. Preserve aspect ratio. Verify the actual final export size before manual lettering. The 18 px manual label size is relative to these canvases; retain any specifically approved role-based font-size exception.
+
+
 Use with general-art-style.md and the specification appendix. Select the grade and diagram type before applying numerical rules. Generate conceptual scene artwork in the general style; construct exact mathematical diagrams using controlled geometry or editable vectors whenever possible.
 
 ## Accuracy first
@@ -21,3 +26,8 @@ Open-endpoint styling, strict-inequality notation and a single-line default colo
 For markers, use the approved context-specific dimensions: 40 px starting arc radius and 10 px gap, with smaller arcs when complexity requires; equal-length tick marks 15 px high (10 px for smaller diagrams) with 5 px spacing; parallel marker 10 px (7 px for limited space). These are different markers, not interchangeable dimensions.
 
 Use only relevant sections of the appendix. The background, artwork shading and natural proportions of conceptual scenes must not override exact line-diagram specifications. Check counts, positions and chart data independently before delivery.
+
+
+## AI arrow geometry at final size
+
+Math arrows: 2 px shaft stroke with a solid triangular head approximately 10 px in size. Vectors: 3 px shaft stroke with a solid triangular head approximately 15 px in size. Align the triangle with the shaft and connect it cleanly. Preserve direction, required arrow ends and assigned color. Do not interpret the triangle size as an exact width-and-height pair, or convert the historical Illustrator 3 pt stroke into 3 px. The explicit AI geometry is the applicable generation rule; other arrow types retain their own meaning and settings.

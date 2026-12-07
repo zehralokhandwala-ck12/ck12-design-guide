@@ -76,9 +76,9 @@ const DATA = { subjects: [
     { id:"canvas", label:"Canvas & Padding", elements:[{
       id:"canvas-size", label:"Canvas Size", images:[],
       specs:[
-        {label:"Standard", value:"320–350px"},
-        {label:"Complex graphs", value:"400–450px"},
-        {label:"Space-demanding diagrams", value:"500 px; heights above 500 px are not advised"},
+        {label:"Standard", value:"350–380 px for small diagrams and simple shapes"},
+        {label:"Complex graphs", value:"Maximum canvas size 500 px"},
+        {label:"Concept illustrations", value:"Maximum width 500 px; larger only for an explicitly agreed rare corner case"},
         {label:"Padding (max)", value:"10–15px"},
       ],
       banners:[
@@ -137,6 +137,7 @@ const DATA = { subjects: [
         specs:[
           {label:"Arrow to diagram line", value:"10 px"},
           {label:"Arrowhead scale", value:"60% standard, 40% when labels are crowded"},
+          {label:"AI arrowhead for a 2 px stroke", value:"Solid triangle, approximately 10 px"},
           {label:"Size", value:"2px"},
           {label:"Color (Grade 8+)", value:"#999999", type:"color"},
           {label:"Color (Grade 6–7)", value:"#666666", type:"color"},
@@ -240,7 +241,9 @@ const DATA = { subjects: [
     { id:"vectors", label:"Vectors", elements:[
       { id:"vector-spec", label:"Vector Specs", images:[],
         specs:[
-          {label:"Illustrator stroke weight", value:"3 pt"},
+          {label:"Illustrator reference stroke weight", value:"3 pt"},
+          {label:"AI vector stroke width", value:"3 px"},
+          {label:"AI vector arrowhead", value:"Solid triangle, approximately 15 px"},
           {label:"End arrow scale", value:"50%"},
           {label:"Stroke profile", value:"Uniform"},
           {label:"Arrow type", value:"Arrow 7 (Illustrator)"},
@@ -275,6 +278,7 @@ const DATA = { subjects: [
           {label:"Color (Grade 8+)", value:"#999999", type:"color"},
           {label:"Color (Grade 6–7)", value:"#666666", type:"color"},
           {label:"Arrowhead", value:"Arrow 7, 60% scale"},
+          {label:"AI arrowhead for a 2 px stroke", value:"Solid triangle, approximately 10 px"},
           {label:"Cap / Corner", value:"Round"},
         ],
         banners:[
@@ -311,6 +315,7 @@ const DATA = { subjects: [
           {label:"Size", value:"2px"},
           {label:"Color", value:"#999999", type:"color"},
           {label:"Arrowhead", value:"Arrow 7, 60% scale"},
+          {label:"AI arrowhead for a 2 px stroke", value:"Solid triangle, approximately 10 px"},
           {label:"Cap / Corner", value:"Round"},
           {label:"Align Stroke", value:"Center"},
           {label:"Axis marker height/width", value:"10px"},

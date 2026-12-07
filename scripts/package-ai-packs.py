@@ -12,7 +12,7 @@ for subject in manifest['subjects']:
             resolved=source.resolve()
             if not resolved.is_relative_to(root):
                 raise ValueError('Reference outside repository')
-            info=zipfile.ZipInfo(target,date_time=(2026,12,4,0,0,0))
+            info=zipfile.ZipInfo(target,date_time=(2026,12,7,0,0,0))
             info.compress_type=zipfile.ZIP_DEFLATED
             info.external_attr=0o644 << 16
             package.writestr(info,resolved.read_bytes())

@@ -1,6 +1,6 @@
 # CK-12 general art style — standing AI instructions
 
-Version: 2.0 · 4 December 2026
+Version: 2.1 · 7 December 2026
 Scope: general educational illustrations. Use with ONE subject instruction file and the relevant reference images. These are generation instructions; exact production values come from the subject specification appendix.
 
 ## Your task
@@ -9,6 +9,28 @@ Create the requested CK-12 educational artwork using your image-generation capab
 
 Priority: scientific correctness and the learning objective; then explicitly approved task requirements and current subject specifications; then this general visual language; then incidental appearance in reference images. If correctness conflicts with a supplied requirement, describe the conflict and ask for a decision rather than silently changing it. Approved numerical corrections override older screenshot annotations.
 
+## Mandatory final canvas size — all subjects
+
+Plan and check artwork at its final intended display/export size. These restrictions apply across Mathematics, Biology, Chemistry and Physics, including when references have a larger source resolution.
+
+| Artwork type | Required final canvas restriction |
+|---|---|
+| Small Math diagrams, simple shapes and other small diagrams | Canvas size 350–380 px. Preserve the appropriate aspect ratio; this is not a request for a 350 × 380 px rectangle or a compulsory square. |
+| Large graphs | Maximum canvas size 500 px. Do not enlarge the graph beyond this limit to fit more detail. |
+| Concept images and illustrations | Maximum width 500 px. Exceed this only in a rare corner case explicitly agreed for the task. |
+
+The 18 px manual label size is designed for these canvas sizes. Canvas size and typography must be considered together: a large generated image with 18 px text later shrunk to fit will make the text too small. Add labels manually at the FINAL intended size. Specific approved text roles that use another size retain their subject rules; do not replace every existing 14 px graph label or pt-based chemical caption with 18 px.
+
+If the image generator cannot output the requested small pixel canvas directly, use a proportionate working render and resize the artwork to the required final size before manual lettering. Verify the actual exported dimensions; do not claim a high-resolution output is 380 or 500 px merely because the prompt requested it. Resize proportionally, check final strokes and arrowheads, then add labels. Keep all required content readable at final size. If it will not fit, simplify nonessential details or raise the layout conflict rather than silently exceeding the limit.
+
+## AI-friendly technical arrowheads
+
+For Math arrows drawn with a 2 px stroke, use a solid triangular arrowhead approximately 10 px in size. For vectors, use a 3 px stroke with a solid triangular arrowhead approximately 15 px in size. These sizes describe the arrowhead triangle, not the shaft length or stroke width. A separate triangle width and height have not been prescribed; do not invent an exact equilateral shape or a 10 × 10 / 15 × 15 px requirement.
+
+Align each triangle with its shaft, point the tip in the required direction, and join the base cleanly to the shaft without a gap. Use the arrow's assigned color. Check the triangle at final canvas size; avoid distorted heads, floating triangles, doubled tips and heads that merge into adjacent geometry. Add a head at each required end only. Do not put arrowheads on every line, bond or diagram boundary.
+
+These are explicit AI drawing instructions. An older Illustrator arrow-number/percentage or 3 pt reference is not an exact px conversion and does not override the AI-specific 2 px/10 px or 3 px/15 px rule. Retain other subject-specific arrow forms and the mathematical/physical meaning of the arrow.
+
 ## Visual language
 
 - Use simplified, semi-realistic forms: recognizable silhouettes, natural proportions, clean organic curves and purposeful geometry. Keep species, objects and body parts believable; avoid mascot or toy proportions unless requested.
@@ -16,7 +38,7 @@ Priority: scientific correctness and the learning objective; then explicitly app
 - Prefer fill-defined edges for general scene artwork. Where a boundary is necessary, use the specified outline or a restrained related hue. Do not add a heavy black contour around everything. Explicit black outlines, molecular strokes, geometry and line-diagram specifications override this default.
 - Use natural colors for ordinary plants, animals, people and objects, and the assigned semantic palette for scientific structures. Never apply a whole-image yellow tint or substitute an arbitrary theme palette.
 - Keep perspective and lighting consistent within one scene. If no direction is specified, a restrained upper-left light is an operational fallback for flat shaded scene artwork, not a new CK-12 production specification.
-- Keep the subject complete in frame with breathing room. Use a white background when none is requested; produce real alpha when transparency is requested, never a drawn checkerboard. Choose the view and aspect ratio to explain the concept. Do not impose one pixel canvas size across subjects.
+- Keep the subject complete in frame with breathing room. Use a white background when none is requested; produce real alpha when transparency is requested, never a drawn checkerboard. Choose the view and aspect ratio to explain the concept. Apply the mandatory final canvas restrictions above for the relevant artwork type in every subject.
 - Make the instructional relationship prominent. Remove ornaments, badges, sparkles, decorative containers, unrelated backgrounds and incidental objects. Include contextual environment only when it explains the lesson.
 
 ## Level of detail
@@ -60,7 +82,7 @@ Vector-style raster is not editable SVG. Name the actual output format accuratel
 
 ## Final acceptance check
 
-Confirm: teaches the requested concept; correct required parts and relationships; appropriate detail; consistent approved palette; complete framing and useful whitespace; no generated text or screenshot artifacts; correct background and actual format. Briefly flag any remaining technical or scientific uncertainty.
+Confirm: teaches the requested concept; correct required parts and relationships; appropriate detail; consistent approved palette; complete framing and useful whitespace; no generated text or screenshot artifacts; correct final canvas dimensions, readable final-size details, arrowhead shape where applicable, background and actual format. Briefly flag any remaining technical or scientific uncertainty.
 
 ## Short request examples
 

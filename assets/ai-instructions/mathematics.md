@@ -1,5 +1,10 @@
 # Mathematics artwork instructions
 
+## Mandatory canvas and final-size lettering
+
+Apply the general-art-style.md canvas restrictions in this subject: small/simple diagrams use 350–380 px canvases; large graphs have a 500 px maximum canvas size; concept illustrations have a maximum width of 500 px, with a larger width only for an explicitly agreed rare corner case. Preserve aspect ratio. Verify the actual final export size before manual lettering. The 18 px manual label size is relative to these canvases; retain any specifically approved role-based font-size exception.
+
+
 Use with general-art-style.md and the specification appendix. Select the grade and diagram type before applying numerical rules. Generate conceptual scene artwork in the general style; construct exact mathematical diagrams using controlled geometry or editable vectors whenever possible.
 
 ## Accuracy first
@@ -23,11 +28,16 @@ For markers, use the approved context-specific dimensions: 40 px starting arc ra
 Use only relevant sections of the appendix. The background, artwork shading and natural proportions of conceptual scenes must not override exact line-diagram specifications. Check counts, positions and chart data independently before delivery.
 
 
+## AI arrow geometry at final size
+
+Math arrows: 2 px shaft stroke with a solid triangular head approximately 10 px in size. Vectors: 3 px shaft stroke with a solid triangular head approximately 15 px in size. Align the triangle with the shaft and connect it cleanly. Preserve direction, required arrow ends and assigned color. Do not interpret the triangle size as an exact width-and-height pair, or convert the historical Illustrator 3 pt stroke into 3 px. The explicit AI geometry is the applicable generation rule; other arrow types retain their own meaning and settings.
+
+
 ---
 
 # Current specification appendix
 
-Snapshot: 4 December 2026. Includes published website edits at build time. Use relevant sections only. Artwork generation and manual typography are separate stages. Exact hex values are targets to check in an editor; generated raster pixels may differ.
+Snapshot: 7 December 2026. Includes published website edits at build time. Use relevant sections only. Artwork generation and manual typography are separate stages. Exact hex values are targets to check in an editor; generated raster pixels may differ.
 
 
 ## Canvas & Padding
@@ -38,9 +48,9 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=canvas-
 
 | Property | Specification |
 |---|---|
-| Standard | 320–350px |
-| Complex graphs | 400–450px |
-| Space-demanding diagrams | 500 px; heights above 500 px are not advised |
+| Standard | 350–380 px for small diagrams and simple shapes |
+| Complex graphs | Maximum canvas size 500 px |
+| Concept illustrations | Maximum width 500 px; larger only for an explicitly agreed rare corner case |
 | Padding (max) | 10–15px |
 
 Context / exception: Number lines get more than 10px vertical padding to balance the image.
@@ -127,6 +137,7 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=arrow-l
 |---|---|
 | Arrow to diagram line | 10 px |
 | Arrowhead scale | 60% standard, 40% when labels are crowded |
+| AI arrowhead for a 2 px stroke | Solid triangle, approximately 10 px |
 | Size | 2px |
 | Color (Grade 8+) | #999999 |
 | Color (Grade 6–7) | #666666 |
@@ -321,7 +332,9 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=vector-
 
 | Property | Specification |
 |---|---|
-| Illustrator stroke weight | 3 pt |
+| Illustrator reference stroke weight | 3 pt |
+| AI vector stroke width | 3 px |
+| AI vector arrowhead | Solid triangle, approximately 15 px |
 | End arrow scale | 50% |
 | Stroke profile | Uniform |
 | Arrow type | Arrow 7 (Illustrator) |
@@ -367,6 +380,7 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=number-
 | Color (Grade 8+) | #999999 |
 | Color (Grade 6–7) | #666666 |
 | Arrowhead | Arrow 7, 60% scale |
+| AI arrowhead for a 2 px stroke | Solid triangle, approximately 10 px |
 | Cap / Corner | Round |
 
 Context / exception: Font size rule: Use 14px when number line is part of a graph. Use 18px when it is a standalone image.
@@ -418,6 +432,7 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=graph-a
 | Size | 2px |
 | Color | #999999 |
 | Arrowhead | Arrow 7, 60% scale |
+| AI arrowhead for a 2 px stroke | Solid triangle, approximately 10 px |
 | Cap / Corner | Round |
 | Align Stroke | Center |
 | Axis marker height/width | 10px |
@@ -449,6 +464,7 @@ Shared rules: graph-axis (see matching sections in this appendix or the website)
 | Plotted line cap | Round |
 | Plotted line join | Round |
 | Plotted line arrowhead | Arrow 7, 60% scale |
+| AI arrowhead for a 2 px plotted stroke | Solid triangle, approximately 10 px |
 | Plotted line pattern | Solid |
 
 | Property | Grade 6–7 | Grade 8–9 | Grade 10+ |
@@ -506,6 +522,7 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=functio
 | Plotted line cap | Round |
 | Plotted line join | Round |
 | Plotted line arrowhead | Arrow 7, 60% scale |
+| AI arrowhead for a 2 px plotted stroke | Solid triangle, approximately 10 px |
 | Boundary pattern — documented inclusive examples | Solid |
 
 | Property | Grade 6–7 | Grade 8–9 | Grade 10+ |
@@ -538,6 +555,7 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=multi-l
 | Plotted line cap | Round |
 | Plotted line join | Round |
 | Plotted line arrowhead | Arrow 7, 60% scale |
+| AI arrowhead for a 2 px plotted stroke | Solid triangle, approximately 10 px |
 | Plotted line pattern | Solid |
 
 | Property | Grade 6–7 | Grade 8–9 | Grade 10+ |

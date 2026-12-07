@@ -1,5 +1,10 @@
 # Physics artwork instructions
 
+## Mandatory canvas and final-size lettering
+
+Apply the general-art-style.md canvas restrictions in this subject: small/simple diagrams use 350–380 px canvases; large graphs have a 500 px maximum canvas size; concept illustrations have a maximum width of 500 px, with a larger width only for an explicitly agreed rare corner case. Preserve aspect ratio. Verify the actual final export size before manual lettering. The 18 px manual label size is relative to these canvases; retain any specifically approved role-based font-size exception.
+
+
 Use with general-art-style.md and the specification appendix. Match the physical setup and the requested representation: real-life apparatus, charge/field diagram, ray diagram, vectors, circuits or graphs.
 
 Preserve scientifically meaningful geometry, direction, polarity, connections, quantities, levels and experimental state. A scene illustration may use general flat styling; a vector, circuit, field or optical diagram follows its explicit technical rules even when they require black outlines, special arrowheads or specific symbols.
@@ -11,3 +16,8 @@ Respect the approved 40 px large point charge and 25 px small charge. Continuous
 Add all labels, signs, units, equations and notation manually. Use the appendix's Physics-specific axis and label rules alongside the relevant shared Math rules when applicable. Keep generated artwork text-free and preserve space for finishing.
 
 For exact graphs, fields, ray paths and vectors, use editable controlled geometry or manual finishing rather than trusting a raster approximation. Check physical meaning and direction independently of aesthetic quality. Keep object outlines, line styles and palette roles consistent across stages.
+
+
+## AI arrow geometry at final size
+
+Math arrows: 2 px shaft stroke with a solid triangular head approximately 10 px in size. Vectors: 3 px shaft stroke with a solid triangular head approximately 15 px in size. Align the triangle with the shaft and connect it cleanly. Preserve direction, required arrow ends and assigned color. Do not interpret the triangle size as an exact width-and-height pair, or convert the historical Illustrator 3 pt stroke into 3 px. The explicit AI geometry is the applicable generation rule; other arrow types retain their own meaning and settings.

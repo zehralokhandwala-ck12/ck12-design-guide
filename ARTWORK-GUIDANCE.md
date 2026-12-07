@@ -30,3 +30,12 @@ The website spec panel's table styling is unrelated to the draft's educational i
 ## Verification and limits
 
 All ZIPs opened without errors; embedded Markdown matches the downloadable versions, every bundled reference matches the source bytes, and all card sections are present. Mocked page rendering for four routes confirms every download exists and there are no form inputs. Source/inline script syntax and whitespace checks pass. Browser rendering was unavailable in the current automation session. No generated-artwork comparison has established output reliability; evaluate a representative Biology and Chemistry task next.
+
+
+## Version 2.1 — canvas and AI arrowheads, 7 December 2026
+
+Owner-specified restrictions now lead the shared guide and are repeated in all four subject files: 350–380 px canvas for small/simple diagrams, maximum 500 px canvas for large graphs, and maximum 500 px width for concept illustrations except rare explicitly agreed cases. The files distinguish final-size artwork from a larger working render and require manual lettering after resizing; 18 px is interpreted at final canvas size, with existing text-role exceptions retained.
+
+Math 2 px arrows use an approximately 10 px solid triangular head. AI vectors use a 3 px stroke and an approximately 15 px solid triangular head. No exact triangle width/height pair has been invented. Historical Illustrator 3 pt and arrow-number/percentage values remain identified as application references, not px conversions or overrides of the explicit AI geometry. Math canvas values and AI arrowhead rows on the website are updated accordingly.
+
+Rebuilt all Markdown snapshots and ZIPs, updated the local source-pack copies and versioned download URLs. All four ZIPs passed byte/reference integrity checks and the expected-rule assertions. Math effective data, inline syntax and proposal pilot checks passed. No image-generation trial is claimed by these tests.

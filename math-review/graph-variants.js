@@ -59,7 +59,8 @@
       {label:'Plotted line stroke width',value:'2 px'},
       {label:'Plotted line cap',value:'Round'},
       {label:'Plotted line join',value:'Round'},
-      {label:'Plotted line arrowhead',value:'Arrow 7, 60% scale'}
+      {label:'Plotted line arrowhead',value:'Arrow 7, 60% scale'},
+      {label:'AI arrowhead for a 2 px plotted stroke',value:'Solid triangle, approximately 10 px'}
     );
   }
   get('linear-graph').specs.push({label:'Plotted line pattern',value:'Solid'});

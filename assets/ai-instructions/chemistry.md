@@ -1,5 +1,10 @@
 # Chemistry artwork instructions
 
+## Mandatory canvas and final-size lettering
+
+Apply the general-art-style.md canvas restrictions in this subject: small/simple diagrams use 350–380 px canvases; large graphs have a 500 px maximum canvas size; concept illustrations have a maximum width of 500 px, with a larger width only for an explicitly agreed rare corner case. Preserve aspect ratio. Verify the actual final export size before manual lettering. The 18 px manual label size is relative to these canvases; retain any specifically approved role-based font-size exception.
+
+
 Use with general-art-style.md and the current specification appendix below. Select the representation before generating: structural formula, rendered ball-and-stick, space-filling, crystal model or a specified alternative.
 
 ## Chemistry takes priority over generic scene styling
@@ -37,7 +42,7 @@ The appendix separates Chemistry Figure Guidelines from Figure Master material. 
 
 # Current specification appendix
 
-Snapshot: 4 December 2026. Includes published website edits at build time. Use relevant sections only. Artwork generation and manual typography are separate stages. Exact hex values are targets to check in an editor; generated raster pixels may differ.
+Snapshot: 7 December 2026. Includes published website edits at build time. Use relevant sections only. Artwork generation and manual typography are separate stages. Exact hex values are targets to check in an editor; generated raster pixels may differ.
 
 
 ## Chemistry Figure Guidelines
