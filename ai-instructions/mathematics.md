@@ -13,6 +13,12 @@ Read math-shape-styles.md, included in this pack, before coloring ordinary Math 
 
 The library preview is a reference sheet, not an image to reproduce. Preserve current grade-specific stroke rules and the owner-approved Math, vector, bar and pie decisions when older source styles differ.
 
+## Current grid and highlighted-stroke overrides
+
+Use one Math graph grid only: light grey #E6E6E6 with a 1 px stroke. Ignore colored grid variants in the older Illustrator source, and replace the earlier low-opacity black function-graph grid with this same light grey. Grid color does not change approved axes, plotted-line palettes or inequality region fills.
+
+Use 2 px strokes for diagram highlights and all legacy library styles that used a 5 px stroke. Apply this replacement to stroke width only. Keep 5 px vector-point diameter, marker spacing and other non-stroke dimensions unchanged; vectors still use the specifically approved 3 px AI stroke.
+
 ## Accuracy first
 
 Preserve coordinates, values, counts, proportions, intersections, labels' reserved positions and the meaning of arrows. Verify a graph or construction mathematically; visual resemblance is insufficient. Keep text, numerals, equations and legends for manual typesetting.

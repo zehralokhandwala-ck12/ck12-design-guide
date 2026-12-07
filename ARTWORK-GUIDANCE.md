@@ -53,3 +53,10 @@ Validation: original-file and ZIP byte checks passed; all six source fill colors
 
 
 UI exclusion: the Math source reference omits UI components, action buttons, interface-status styles and typography/interface helpers. The original Illustrator file remains byte-identical as a downloadable source asset; its unrelated built-in styles are not copied into the AI palette inventory or palette preview.
+
+
+## Version 2.3 — grid and stroke simplification, 7 December 2026
+
+Owner decision: keep one Math grid, #E6E6E6 at 1 px, and replace legacy 5 px strokes with 2 px, including diagram highlights. Four colored graph_grid variants are excluded from the effective style inventory; it now contains 84 Math styles. Affected source stroke lists are replaced with currentStrokeWidthPx: 2 and an explicit override note, rather than presenting the old width as an active option. Other source widths, 5 px point diameters and spacing are preserved. The Math function-grid rule is updated from low-opacity black to the same light-grey grid. Axes, plotted-line/region colors, vectors and angle-marker exceptions remain context-specific.
+
+The SVG preview shows only that grey grid and 2 px highlighted strokes. The original .ai remains unmodified and is labelled as a legacy reference; its stored old appearance does not override the effective instruction guide.

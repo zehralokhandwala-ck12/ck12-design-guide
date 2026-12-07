@@ -26,7 +26,7 @@
 /* ── DOWNLOADS & RESOURCES ── */
 const RES = {
   shared: [
-    { label:"Graphic Style Library (.ai)", url:"assets/math/graphic-style-library/content-ux-graphic-styles.ai", download:true, icon:"🎨" },
+    { label:"Original Graphic Style Library (.ai) · legacy reference", url:"assets/math/graphic-style-library/content-ux-graphic-styles.ai", download:true, icon:"🎨" },
     { label:"Math & Science Symbol Sheet", url:"https://docs.google.com/spreadsheets/d/1ak97nLF4mzZe0QD2LtMQeDflA7jg1uqQ/edit?gid=14434770", icon:"📐" },
   ],
   fonts: [
@@ -354,7 +354,7 @@ const DATA = { subjects: [
           {label:"Axis labels (x, y)", value:"Latin Modern Roman CK12, 14px, #666666, 10 Bold Italic"},
           {label:"Graph equation color", value:"#999999", type:"color"},
           {label:"Equation color on low-contrast fills", value:"#666666", type:"color"},
-          {label:"Grid color", value:"#000000 @ 10% opacity, 1px"},
+          {label:"Grid color", value:"#E6E6E6, 1 px"},
           {label:"Solution region", value:"#4D80F5 @ 40% opacity", type:"color-inline", colorValue:"#4D80F5"},
           {label:"Region shade 1", value:"#EE706B at 20% opacity", type:"color-inline", colorValue:"#EE706B"},
           {label:"Region shade 2", value:"#5BC9CA at 20% opacity", type:"color-inline", colorValue:"#5BC9CA"},

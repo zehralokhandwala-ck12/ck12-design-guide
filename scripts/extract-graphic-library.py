@@ -35,6 +35,13 @@ for chunk in re.split(r'/KnownStyle\s*:\s*\r?\n',s)[1:]:
     rows.append({'name':match[1],'colors':colors,'blendOpacityValues':[float(v) for v in re.findall(r'/BlendStyle\s*:\s*0\s+([\d.]+)\s+',body)],'strokeWidthsInSource':[float(v) for v in re.findall(r'([\d.]+) w\b',body)]})
 total=len(rows)
 rows=[row for row in rows if row['name'].startswith(('diagram_','graph_','point'))]
-result={'excludedNonMathStyles':total-len(rows),'source':source.name,'sourceSHA256':hashlib.sha256(b).hexdigest(),'sourceDate':'2020-04-22','extractedDate':'2026-12-07','method':'Named KnownStyle records from embedded Illustrator private stream; stored RGB -> nearest 8-bit hex. Embedded PDF uses sRGB IEC61966-2.1. No screenshot sampling.','limitations':'Nested blend values and width lists preserve source tokens; they are not a resolved Illustrator appearance stack. Use the reviewed shape guide for role-specific opacity and current site specs for grade rules, widths, graph palettes and AI arrows. Non-Math/UI styles have been excluded from this inventory.','styles':rows}
+excluded_colored_grids=[row['name'] for row in rows if row['name'].startswith('graph_grid_')]
+rows=[row for row in rows if row['name'] not in excluded_colored_grids]
+for row in rows:
+    if 5.0 in row['strokeWidthsInSource']:
+        row.pop('strokeWidthsInSource')
+        row['currentStrokeWidthPx']=2
+        row['ownerOverride']='Use the current 2 px stroke; the legacy thick-stroke appearance is superseded.'
+result={'excludedColoredGridStyles':len(excluded_colored_grids),'excludedNonMathStyles':total-len(rows)-len(excluded_colored_grids),'source':source.name,'sourceSHA256':hashlib.sha256(b).hexdigest(),'sourceDate':'2020-04-22','extractedDate':'2026-12-07','method':'Named KnownStyle records from embedded Illustrator private stream; stored RGB -> nearest 8-bit hex. Embedded PDF uses sRGB IEC61966-2.1. No screenshot sampling.','limitations':'Nested blend values and width lists preserve source tokens; they are not a resolved Illustrator appearance stack. Use the reviewed shape guide for role-specific opacity and current site specs for grade rules, widths, graph palettes and AI arrows. Non-Math/UI and colored graph-grid styles are excluded. Legacy thick strokes are replaced by the explicit owner-approved current 2 px override; point diameter and other dimensions are unchanged.','styles':rows}
 (root/'assets/math/graphic-style-library/styles-extracted.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
 print(f'Extracted {len(rows)} named styles; source SHA-256 {result["sourceSHA256"]}')

@@ -1,6 +1,6 @@
 # CK-12 AI artwork source pack
 
-Version 2.2 · 7 December 2026
+Version 2.3 · 7 December 2026
 
 1. Keep general-art-style.md together with the subject .md file and references folder.
 2. Add the two Markdown files as sources for your artwork task. Include the reference images relevant to the requested diagram; a ZIP or Drive link alone should not be assumed to make its images visible to the model.

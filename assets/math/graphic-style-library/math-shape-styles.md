@@ -1,6 +1,6 @@
 # Math shape styles — extracted Graphic Style Library
 
-Version 2.2 · 7 December 2026
+Version 2.3 · 7 December 2026
 Source: content-ux-graphic-styles.ai, Illustrator file dated 22 April 2020.
 Extraction: named styles in embedded Illustrator data, using stored RGB values; not colors sampled from the rendered page. The PDF preview has an embedded sRGB IEC61966-2.1 profile.
 
@@ -39,7 +39,7 @@ Opacity belongs to the fill. Keep the outline separate; do not reduce the whole 
 | Quaternary emphasis | diagram_highlighted_quaternary | #0DC9BB | 30% |
 | Correctness | diagram_highlighted_correct | #5EBF43 | 30% |
 
-Do not infer point diameter or outline width from the 50-unit sample rectangles. Source highlighted strokes are different from ordinary geometry; the current task's reviewed stroke rules determine width. Use correctness green only when correctness is actually being communicated. Use the exact assigned point color only when a highlighted point is required; ordinary solid diagram points remain #000000.
+Do not infer point diameter or outline width from the 50-unit sample rectangles. Use 2 px strokes for highlighted diagram styles. Wherever the legacy library has a 5 px stroke, use 2 px instead. This replacement applies only to stroke width, not point diameters, gaps or other dimensions. Explicit 3 px vector strokes and angle-marker rules remain separate. Use correctness green only when correctness is actually being communicated. Use the exact assigned point color only when a highlighted point is required; ordinary solid diagram points remain #000000.
 
 ## Neutral styles and distinct variants
 
@@ -55,6 +55,10 @@ Do not infer point diameter or outline width from the 50-unit sample rectangles.
 
 The 3D variant is only for an explicitly requested relevant diagram; it is not a reason to add depth to all Math figures. diagram_bg is #EFEFEF in the source library, but it is not a mandatory page/canvas background. Use the current white background rule unless the brief explicitly selects another approved background.
 
+## One graph-grid style
+
+Use graph_grid only: 1 px stroke, #E6E6E6 light grey. Do not use blue, purple, green, teal or other colored-grid variants. Use this same light-grey grid for Math function/inequality graphs; the previous black-at-low-opacity grid is superseded. Keep axes, plotted lines and intentional region fills separate from grid lines.
+
 ## Graphs, charts and UI are different families
 
 The source contains older graph_plot_line_1...4 colors (#5BC9CA, #EE706B, #F29D38, #CDCA52). UI component, action-button and interface-status styles are excluded from the extracted AI reference. These are NOT a replacement for the current approved multiline ordering, bar palette or pie palette. Use those current lists in mathematics.md for those chart types. Do not apply UI hover/down/correct/incorrect styles as diagram decoration.
@@ -63,6 +67,6 @@ The source contains older graph_plot_line_1...4 colors (#5BC9CA, #EE706B, #F29D3
 
 - math-shape-palette.svg: Math-only object and highlight palette; base colors and fill opacity are shown separately. The preview excludes all UI styles.
 - content-ux-graphic-styles.ai: original editable library, unchanged.
-- styles-extracted.json: filtered inventory of named Math diagram, graph and point styles. It preserves raw blend-opacity and stroke-width token lists for audit. Those lists are not a fully resolved appearance stack; do not treat every token as a top-level style value.
+- styles-extracted.json: filtered inventory of named Math diagram, graph and point styles. It preserves blend-opacity and non-superseded stroke-width token lists; affected legacy thick strokes instead carry an explicit currentStrokeWidthPx of 2. Those lists are not a fully resolved appearance stack; do not treat every token as a top-level style value.
 
 Use the reviewed tables above for the AI color instructions and the current subject rules for geometry. Verify exported colors and opacity in an editor if exactness is required.

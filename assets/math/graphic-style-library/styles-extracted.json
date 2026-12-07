@@ -1,11 +1,12 @@
 {
+  "excludedColoredGridStyles": 4,
   "excludedNonMathStyles": 22,
   "source": "content-ux-graphic-styles.ai",
   "sourceSHA256": "6d91d4a2ed435110ea28817f8b3afec543eb46e8ff724357b2ba907333cc7101",
   "sourceDate": "2020-04-22",
   "extractedDate": "2026-12-07",
   "method": "Named KnownStyle records from embedded Illustrator private stream; stored RGB -> nearest 8-bit hex. Embedded PDF uses sRGB IEC61966-2.1. No screenshot sampling.",
-  "limitations": "Nested blend values and width lists preserve source tokens; they are not a resolved Illustrator appearance stack. Use the reviewed shape guide for role-specific opacity and current site specs for grade rules, widths, graph palettes and AI arrows. Non-Math/UI styles have been excluded from this inventory.",
+  "limitations": "Nested blend values and width lists preserve source tokens; they are not a resolved Illustrator appearance stack. Use the reviewed shape guide for role-specific opacity and current site specs for grade rules, widths, graph palettes and AI arrows. Non-Math/UI and colored graph-grid styles are excluded. Legacy thick strokes are replaced by the explicit owner-approved current 2 px override; point diameter and other dimensions are unchanged.",
   "styles": [
     {
       "name": "diagram_3D_obj",
@@ -74,9 +75,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_angle_marker_highlighted_primary",
@@ -92,9 +92,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_angle_marker_highlighted_secondary",
@@ -110,9 +109,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_angle_marker_highlighted_tertiary",
@@ -128,9 +126,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_arrowline_dashed",
@@ -192,11 +189,8 @@
       "blendOpacityValues": [
         1.0
       ],
-      "strokeWidthsInSource": [
-        5.0,
-        1.0,
-        1.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_arrowline_dashed_highlighted_incorrect",
@@ -214,11 +208,8 @@
       "blendOpacityValues": [
         1.0
       ],
-      "strokeWidthsInSource": [
-        5.0,
-        1.0,
-        1.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_arrowline_dashed_highlighted_primary",
@@ -236,11 +227,8 @@
       "blendOpacityValues": [
         1.0
       ],
-      "strokeWidthsInSource": [
-        5.0,
-        1.0,
-        1.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_arrowline_dashed_highlighted_tertiary",
@@ -258,11 +246,8 @@
       "blendOpacityValues": [
         1.0
       ],
-      "strokeWidthsInSource": [
-        5.0,
-        1.0,
-        1.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_arrowline_highlighted_secondary",
@@ -280,11 +265,8 @@
       "blendOpacityValues": [
         1.0
       ],
-      "strokeWidthsInSource": [
-        5.0,
-        1.0,
-        1.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_bg",
@@ -509,12 +491,8 @@
         0.3,
         1.0
       ],
-      "strokeWidthsInSource": [
-        5.0,
-        1.0,
-        1.0,
-        1.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_highlighted_primary",
@@ -542,12 +520,8 @@
         0.3,
         1.0
       ],
-      "strokeWidthsInSource": [
-        5.0,
-        1.0,
-        1.0,
-        1.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_highlighted_quaternary",
@@ -575,12 +549,8 @@
         0.3,
         1.0
       ],
-      "strokeWidthsInSource": [
-        5.0,
-        1.0,
-        1.0,
-        1.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_highlighted_secondary",
@@ -608,12 +578,8 @@
         0.3,
         1.0
       ],
-      "strokeWidthsInSource": [
-        5.0,
-        1.0,
-        1.0,
-        1.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_highlighted_tertiary",
@@ -641,12 +607,8 @@
         0.3,
         1.0
       ],
-      "strokeWidthsInSource": [
-        5.0,
-        1.0,
-        1.0,
-        1.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_length_marker_line",
@@ -805,9 +767,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_outline_dashed_highlighted_incorrect",
@@ -823,9 +784,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_outline_dashed_highlighted_primary",
@@ -841,9 +801,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_outline_dashed_highlighted_quaternary",
@@ -859,9 +818,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_outline_dashed_highlighted_secondary",
@@ -877,9 +835,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_outline_dashed_highlighted_tertiary",
@@ -895,9 +852,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_outline_emphasized",
@@ -931,9 +887,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_outline_highlighted_primary",
@@ -949,9 +904,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_outline_highlighted_quaternary",
@@ -970,12 +924,8 @@
         0.3,
         1.0
       ],
-      "strokeWidthsInSource": [
-        5.0,
-        1.0,
-        1.0,
-        1.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_outline_highlighted_secondary",
@@ -994,12 +944,8 @@
         0.3,
         1.0
       ],
-      "strokeWidthsInSource": [
-        5.0,
-        1.0,
-        1.0,
-        1.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_outline_highlighted_tertiary",
@@ -1018,12 +964,8 @@
         0.3,
         1.0
       ],
-      "strokeWidthsInSource": [
-        5.0,
-        1.0,
-        1.0,
-        1.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "diagram_outline_with_fill_obj_1",
@@ -1437,9 +1379,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "graph_axis_with_arrow",
@@ -1500,78 +1441,6 @@
       ]
     },
     {
-      "name": "graph_grid_primary",
-      "colors": [
-        {
-          "role": "stroke",
-          "hex": "#3399FF",
-          "storedRGB": [
-            0.2,
-            0.6,
-            1.0
-          ]
-        }
-      ],
-      "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        1.0
-      ]
-    },
-    {
-      "name": "graph_grid_quaternary",
-      "colors": [
-        {
-          "role": "stroke",
-          "hex": "#0DC9BB",
-          "storedRGB": [
-            0.050980392156863,
-            0.788235294117647,
-            0.733333333333333
-          ]
-        }
-      ],
-      "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        1.0
-      ]
-    },
-    {
-      "name": "graph_grid_secondary",
-      "colors": [
-        {
-          "role": "stroke",
-          "hex": "#B755B7",
-          "storedRGB": [
-            0.717647058823529,
-            0.333333333333333,
-            0.717647058823529
-          ]
-        }
-      ],
-      "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        1.0
-      ]
-    },
-    {
-      "name": "graph_grid_tertiary",
-      "colors": [
-        {
-          "role": "stroke",
-          "hex": "#ADBD00",
-          "storedRGB": [
-            0.67843137254902,
-            0.741176470588235,
-            0.0
-          ]
-        }
-      ],
-      "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        1.0
-      ]
-    },
-    {
       "name": "graph_plot_line_1",
       "colors": [
         {
@@ -1603,9 +1472,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "graph_plot_line_1_with_arrows",
@@ -1661,9 +1529,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "graph_plot_line_2_with_arrows",
@@ -1719,9 +1586,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "graph_plot_line_3_with_arrows",
@@ -1777,9 +1643,8 @@
         }
       ],
       "blendOpacityValues": [],
-      "strokeWidthsInSource": [
-        5.0
-      ]
+      "currentStrokeWidthPx": 2,
+      "ownerOverride": "Use the current 2 px stroke; the legacy thick-stroke appearance is superseded."
     },
     {
       "name": "graph_plot_line_4_with_arrows",
