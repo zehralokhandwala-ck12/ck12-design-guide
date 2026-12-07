@@ -39,3 +39,17 @@ Owner-specified restrictions now lead the shared guide and are repeated in all f
 Math 2 px arrows use an approximately 10 px solid triangular head. AI vectors use a 3 px stroke and an approximately 15 px solid triangular head. No exact triangle width/height pair has been invented. Historical Illustrator 3 pt and arrow-number/percentage values remain identified as application references, not px conversions or overrides of the explicit AI geometry. Math canvas values and AI arrowhead rows on the website are updated accordingly.
 
 Rebuilt all Markdown snapshots and ZIPs, updated the local source-pack copies and versioned download URLs. All four ZIPs passed byte/reference integrity checks and the expected-rule assertions. Math effective data, inline syntax and proposal pilot checks passed. No image-generation trial is claimed by these tests.
+
+
+## Version 2.2 — source graphic styles, 7 December 2026
+
+Inspected the newly supplied word doc/math/content-ux-graphic-styles.ai. It is a PDF-compatible Illustrator file dated 22 April 2020, with an sRGB preview and a Zstandard-compressed Illustrator private stream. scripts/extract-graphic-library.py decodes the embedded source and recovers 110 named style records and exports only the 88 Math diagram, graph and point styles (22 non-Math/UI styles excluded). It reads stored RGB fields rather than sampling preview colors. Nested opacity/width token lists in the JSON are audit data, not claimed as a fully resolved appearance engine.
+
+The reviewed math-shape-styles.md file distinguishes six object fills (gray, teal, purple, ochre, red and white), their 30/40% fill opacity, outlined variants, neutral styles and intentional highlight roles. White fill-only at 40% is distinct from the opaque white outlined variant. It keeps current grade overrides, chart palettes and AI arrow geometry ahead of older library settings. No source stroke-width list is treated as a default for every shape.
+
+The Math ZIP now contains the shape guide, original .ai, Math-only SVG palette preview and filtered extracted JSON. Other subjects do not acquire Math shape defaults. The Graphic Style Library resource now downloads the supplied original locally rather than requiring Drive access. The original .ai bytes are unchanged.
+
+Validation: original-file and ZIP byte checks passed; all six source fill colors and opacities agree with extracted records; 110 named records recovered; current first multiline/pie palette colors preserved; proposal pilot and syntax checks pass. Original artboard rendered with Poppler and visually inspected. No image-generation test has yet measured whether a model follows these color constraints.
+
+
+UI exclusion: the Math source reference omits UI components, action buttons, interface-status styles and typography/interface helpers. The original Illustrator file remains byte-identical as a downloadable source asset; its unrelated built-in styles are not copied into the AI palette inventory or palette preview.

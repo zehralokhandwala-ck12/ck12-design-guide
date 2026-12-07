@@ -7,6 +7,12 @@ Apply the general-art-style.md canvas restrictions in this subject: small/simple
 
 Use with general-art-style.md and the specification appendix. Select the grade and diagram type before applying numerical rules. Generate conceptual scene artwork in the general style; construct exact mathematical diagrams using controlled geometry or editable vectors whenever possible.
 
+## Required Math shape palette source
+
+Read math-shape-styles.md, included in this pack, before coloring ordinary Math shapes. It contains named fills extracted from content-ux-graphic-styles.ai, with separate base colors and fill opacity. Match the requested style role; do not invent new colors or apply graph/chart/UI palettes to geometry. Ordinary unfilled geometry stays neutral. Keep outline opacity separate from fill opacity.
+
+The library preview is a reference sheet, not an image to reproduce. Preserve current grade-specific stroke rules and the owner-approved Math, vector, bar and pie decisions when older source styles differ.
+
 ## Accuracy first
 
 Preserve coordinates, values, counts, proportions, intersections, labels' reserved positions and the meaning of arrows. Verify a graph or construction mathematically; visual resemblance is insufficient. Keep text, numerals, equations and legends for manual typesetting.

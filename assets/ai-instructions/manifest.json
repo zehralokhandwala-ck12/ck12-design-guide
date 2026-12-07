@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "date": "2026-12-07",
   "subjects": [
     {
@@ -9,6 +9,22 @@
       "zip": "mathematics-pack.zip",
       "cards": 32,
       "references": [
+        {
+          "source": "assets/math/graphic-style-library/math-shape-styles.md",
+          "target": "math-shape-styles.md"
+        },
+        {
+          "source": "assets/math/graphic-style-library/math-shape-palette.svg",
+          "target": "references/graphic-style-library/math-shape-palette.svg"
+        },
+        {
+          "source": "assets/math/graphic-style-library/content-ux-graphic-styles.ai",
+          "target": "references/graphic-style-library/content-ux-graphic-styles.ai"
+        },
+        {
+          "source": "assets/math/graphic-style-library/styles-extracted.json",
+          "target": "references/graphic-style-library/styles-extracted.json"
+        },
         {
           "source": "source-images/math/2025/image10.png",
           "target": "references/math/2025/image10.png"

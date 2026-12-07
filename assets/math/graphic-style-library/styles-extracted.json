@@ -1,0 +1,1937 @@
+{
+  "excludedNonMathStyles": 22,
+  "source": "content-ux-graphic-styles.ai",
+  "sourceSHA256": "6d91d4a2ed435110ea28817f8b3afec543eb46e8ff724357b2ba907333cc7101",
+  "sourceDate": "2020-04-22",
+  "extractedDate": "2026-12-07",
+  "method": "Named KnownStyle records from embedded Illustrator private stream; stored RGB -> nearest 8-bit hex. Embedded PDF uses sRGB IEC61966-2.1. No screenshot sampling.",
+  "limitations": "Nested blend values and width lists preserve source tokens; they are not a resolved Illustrator appearance stack. Use the reviewed shape guide for role-specific opacity and current site specs for grade rules, widths, graph palettes and AI arrows. Non-Math/UI styles have been excluded from this inventory.",
+  "styles": [
+    {
+      "name": "diagram_3D_obj",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#999999",
+          "storedRGB": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        },
+        {
+          "role": "fill",
+          "hex": "#CCCCCC",
+          "storedRGB": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0,
+        0.7,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_angle_marker",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#666666",
+          "storedRGB": [
+            0.4,
+            0.4,
+            0.4
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        3.0
+      ]
+    },
+    {
+      "name": "diagram_angle_marker_highlighted_correct",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#5EBF43",
+          "storedRGB": [
+            0.368627450980392,
+            0.749019607843137,
+            0.262745098039216
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "diagram_angle_marker_highlighted_primary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#3399FF",
+          "storedRGB": [
+            0.2,
+            0.6,
+            1.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "diagram_angle_marker_highlighted_secondary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#DA51E5",
+          "storedRGB": [
+            0.854901960784314,
+            0.317647058823529,
+            0.898039215686275
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "diagram_angle_marker_highlighted_tertiary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#ADBD00",
+          "storedRGB": [
+            0.67843137254902,
+            0.741176470588235,
+            0.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "diagram_arrowline_dashed",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#BBBBBB",
+          "storedRGB": [
+            0.733333333333333,
+            0.733333333333333,
+            0.733333333333333
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_arrowline_dashed_emphasized",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#000000",
+          "storedRGB": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_arrowline_dashed_highlighted_correct",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#5EBF43",
+          "storedRGB": [
+            0.368627450980392,
+            0.749019607843137,
+            0.262745098039216
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        5.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_arrowline_dashed_highlighted_incorrect",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#E32929",
+          "storedRGB": [
+            0.890196078431373,
+            0.16078431372549,
+            0.16078431372549
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        5.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_arrowline_dashed_highlighted_primary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#3399FF",
+          "storedRGB": [
+            0.2,
+            0.6,
+            1.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        5.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_arrowline_dashed_highlighted_tertiary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#ADBD00",
+          "storedRGB": [
+            0.67843137254902,
+            0.741176470588235,
+            0.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        5.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_arrowline_highlighted_secondary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#DA51E5",
+          "storedRGB": [
+            0.854901960784314,
+            0.317647058823529,
+            0.898039215686275
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        5.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_bg",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#EFEFEF",
+          "storedRGB": [
+            0.937254901960784,
+            0.937254901960784,
+            0.937254901960784
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_fill_obj_1",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#CCCCCC",
+          "storedRGB": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_fill_obj_2",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#19ABAC",
+          "storedRGB": [
+            0.098039215686275,
+            0.670588235294118,
+            0.674509803921569
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_fill_obj_3",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#7B36CC",
+          "storedRGB": [
+            0.482352941176471,
+            0.211764705882353,
+            0.8
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_fill_obj_4",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#9E6500",
+          "storedRGB": [
+            0.619607843137255,
+            0.396078431372549,
+            0.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.4,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_fill_obj_5",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#FF6666",
+          "storedRGB": [
+            1.0,
+            0.4,
+            0.4
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.4,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_fill_obj_6",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#FFFFFF",
+          "storedRGB": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.4,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_filled_with_outline_primary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#999999",
+          "storedRGB": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        },
+        {
+          "role": "fill",
+          "hex": "#3399FF",
+          "storedRGB": [
+            0.2,
+            0.6,
+            1.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0,
+        0.2,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_highlighted_correct",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#5EBF43",
+          "storedRGB": [
+            0.368627450980392,
+            0.749019607843137,
+            0.262745098039216
+          ]
+        },
+        {
+          "role": "fill",
+          "hex": "#5EBF43",
+          "storedRGB": [
+            0.368627450980392,
+            0.749019607843137,
+            0.262745098039216
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        5.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_highlighted_primary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#3399FF",
+          "storedRGB": [
+            0.2,
+            0.6,
+            1.0
+          ]
+        },
+        {
+          "role": "fill",
+          "hex": "#3399FF",
+          "storedRGB": [
+            0.2,
+            0.6,
+            1.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        5.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_highlighted_quaternary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#0DC9BB",
+          "storedRGB": [
+            0.050980392156863,
+            0.788235294117647,
+            0.733333333333333
+          ]
+        },
+        {
+          "role": "fill",
+          "hex": "#0DC9BB",
+          "storedRGB": [
+            0.050980392156863,
+            0.788235294117647,
+            0.733333333333333
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        5.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_highlighted_secondary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#DA51E5",
+          "storedRGB": [
+            0.854901960784314,
+            0.317647058823529,
+            0.898039215686275
+          ]
+        },
+        {
+          "role": "fill",
+          "hex": "#DA51E5",
+          "storedRGB": [
+            0.854901960784314,
+            0.317647058823529,
+            0.898039215686275
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        5.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_highlighted_tertiary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#ADBD00",
+          "storedRGB": [
+            0.67843137254902,
+            0.741176470588235,
+            0.0
+          ]
+        },
+        {
+          "role": "fill",
+          "hex": "#ADBD00",
+          "storedRGB": [
+            0.67843137254902,
+            0.741176470588235,
+            0.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        5.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_length_marker_line",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#999999",
+          "storedRGB": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_length_parallel_marker",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#CCCCCC",
+          "storedRGB": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        2.0
+      ]
+    },
+    {
+      "name": "diagram_line_with_arrow",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#999999",
+          "storedRGB": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_outline",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#999999",
+          "storedRGB": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        2.0
+      ]
+    },
+    {
+      "name": "diagram_outline_and_grey_fill",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#E6E6E6",
+          "storedRGB": [
+            0.901960784313726,
+            0.901960784313726,
+            0.901960784313726
+          ]
+        },
+        {
+          "role": "stroke",
+          "hex": "#999999",
+          "storedRGB": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        2.0
+      ]
+    },
+    {
+      "name": "diagram_outline_dashed",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#BBBBBB",
+          "storedRGB": [
+            0.733333333333333,
+            0.733333333333333,
+            0.733333333333333
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        2.0
+      ]
+    },
+    {
+      "name": "diagram_outline_dashed_emphasized",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#000000",
+          "storedRGB": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        2.0
+      ]
+    },
+    {
+      "name": "diagram_outline_dashed_highlighted_correct",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#5EBF43",
+          "storedRGB": [
+            0.368627450980392,
+            0.749019607843137,
+            0.262745098039216
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "diagram_outline_dashed_highlighted_incorrect",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#E32929",
+          "storedRGB": [
+            0.890196078431373,
+            0.16078431372549,
+            0.16078431372549
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "diagram_outline_dashed_highlighted_primary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#3399FF",
+          "storedRGB": [
+            0.2,
+            0.6,
+            1.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "diagram_outline_dashed_highlighted_quaternary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#0DC9BB",
+          "storedRGB": [
+            0.050980392156863,
+            0.788235294117647,
+            0.733333333333333
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "diagram_outline_dashed_highlighted_secondary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#DA51E5",
+          "storedRGB": [
+            0.854901960784314,
+            0.317647058823529,
+            0.898039215686275
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "diagram_outline_dashed_highlighted_tertiary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#ADBD00",
+          "storedRGB": [
+            0.67843137254902,
+            0.741176470588235,
+            0.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "diagram_outline_emphasized",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#666666",
+          "storedRGB": [
+            0.4,
+            0.4,
+            0.4
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        3.0
+      ]
+    },
+    {
+      "name": "diagram_outline_highlighted_correct",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#5EBF43",
+          "storedRGB": [
+            0.368627450980392,
+            0.749019607843137,
+            0.262745098039216
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "diagram_outline_highlighted_primary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#3399FF",
+          "storedRGB": [
+            0.2,
+            0.6,
+            1.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "diagram_outline_highlighted_quaternary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#0DC9BB",
+          "storedRGB": [
+            0.050980392156863,
+            0.788235294117647,
+            0.733333333333333
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        5.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_outline_highlighted_secondary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#DA51E5",
+          "storedRGB": [
+            0.854901960784314,
+            0.317647058823529,
+            0.898039215686275
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        5.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_outline_highlighted_tertiary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#ADBD00",
+          "storedRGB": [
+            0.67843137254902,
+            0.741176470588235,
+            0.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        5.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_outline_with_fill_obj_1",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#999999",
+          "storedRGB": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        },
+        {
+          "role": "fill",
+          "hex": "#CCCCCC",
+          "storedRGB": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_outline_with_fill_obj_2",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#999999",
+          "storedRGB": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        },
+        {
+          "role": "fill",
+          "hex": "#19ABAC",
+          "storedRGB": [
+            0.098039215686275,
+            0.670588235294118,
+            0.674509803921569
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_outline_with_fill_obj_3",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#999999",
+          "storedRGB": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        },
+        {
+          "role": "fill",
+          "hex": "#7B36CC",
+          "storedRGB": [
+            0.482352941176471,
+            0.211764705882353,
+            0.8
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_outline_with_fill_obj_4",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#999999",
+          "storedRGB": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        },
+        {
+          "role": "fill",
+          "hex": "#9E6500",
+          "storedRGB": [
+            0.619607843137255,
+            0.396078431372549,
+            0.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.4,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_outline_with_fill_obj_5",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#999999",
+          "storedRGB": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        },
+        {
+          "role": "fill",
+          "hex": "#FF6666",
+          "storedRGB": [
+            1.0,
+            0.4,
+            0.4
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.4,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_outline_with_fill_obj_6",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#FFFFFF",
+          "storedRGB": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "role": "stroke",
+          "hex": "#999999",
+          "storedRGB": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        2.0
+      ]
+    },
+    {
+      "name": "diagram_part_label_arrow",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#000000",
+          "storedRGB": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_temporary_shape_fill_correct",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#5EBF43",
+          "storedRGB": [
+            0.368627450980392,
+            0.749019607843137,
+            0.262745098039216
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_temporary_shape_fill_gray",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#999999",
+          "storedRGB": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_temporary_shape_fill_primary",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#3399FF",
+          "storedRGB": [
+            0.2,
+            0.6,
+            1.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_temporary_shape_fill_quaternary",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#0DC9BB",
+          "storedRGB": [
+            0.050980392156863,
+            0.788235294117647,
+            0.733333333333333
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_temporary_shape_fill_secondary",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#DA51E5",
+          "storedRGB": [
+            0.854901960784314,
+            0.317647058823529,
+            0.898039215686275
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_temporary_shape_fill_tertiary",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#ADBD00",
+          "storedRGB": [
+            0.67843137254902,
+            0.741176470588235,
+            0.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        0.3,
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "diagram_vector_arrow",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#EC008C",
+          "storedRGB": [
+            0.925490196078431,
+            0.0,
+            0.549019607843137
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "graph_axis",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#999999",
+          "storedRGB": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        2.0
+      ]
+    },
+    {
+      "name": "graph_axis_marker",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#999999",
+          "storedRGB": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        2.0
+      ]
+    },
+    {
+      "name": "graph_axis_marker_emphasized",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#000000",
+          "storedRGB": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "graph_axis_with_arrow",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#999999",
+          "storedRGB": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "graph_curve_line",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#5EBF43",
+          "storedRGB": [
+            0.368627450980392,
+            0.749019607843137,
+            0.262745098039216
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        2.0
+      ]
+    },
+    {
+      "name": "graph_grid",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#E6E6E6",
+          "storedRGB": [
+            0.901960784313726,
+            0.901960784313726,
+            0.901960784313726
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        1.0
+      ]
+    },
+    {
+      "name": "graph_grid_primary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#3399FF",
+          "storedRGB": [
+            0.2,
+            0.6,
+            1.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        1.0
+      ]
+    },
+    {
+      "name": "graph_grid_quaternary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#0DC9BB",
+          "storedRGB": [
+            0.050980392156863,
+            0.788235294117647,
+            0.733333333333333
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        1.0
+      ]
+    },
+    {
+      "name": "graph_grid_secondary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#B755B7",
+          "storedRGB": [
+            0.717647058823529,
+            0.333333333333333,
+            0.717647058823529
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        1.0
+      ]
+    },
+    {
+      "name": "graph_grid_tertiary",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#ADBD00",
+          "storedRGB": [
+            0.67843137254902,
+            0.741176470588235,
+            0.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        1.0
+      ]
+    },
+    {
+      "name": "graph_plot_line_1",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#5BC9CA",
+          "storedRGB": [
+            0.356862745098039,
+            0.788235294117647,
+            0.792156862745098
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        2.0
+      ]
+    },
+    {
+      "name": "graph_plot_line_1_highlighted",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#5BC9CA",
+          "storedRGB": [
+            0.356862745098039,
+            0.788235294117647,
+            0.792156862745098
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "graph_plot_line_1_with_arrows",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#5BC9CA",
+          "storedRGB": [
+            0.356862745098039,
+            0.788235294117647,
+            0.792156862745098
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "graph_plot_line_2",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#EE706B",
+          "storedRGB": [
+            0.933333333333333,
+            0.43921568627451,
+            0.419607843137255
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        2.0
+      ]
+    },
+    {
+      "name": "graph_plot_line_2_highlighted",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#EE706B",
+          "storedRGB": [
+            0.933333333333333,
+            0.43921568627451,
+            0.419607843137255
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "graph_plot_line_2_with_arrows",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#EE706B",
+          "storedRGB": [
+            0.933333333333333,
+            0.43921568627451,
+            0.419607843137255
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "graph_plot_line_3",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#F29D38",
+          "storedRGB": [
+            0.949019607843137,
+            0.615686274509804,
+            0.219607843137255
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        2.0
+      ]
+    },
+    {
+      "name": "graph_plot_line_3_highlighted",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#F29D38",
+          "storedRGB": [
+            0.949019607843137,
+            0.615686274509804,
+            0.219607843137255
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "graph_plot_line_3_with_arrows",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#F29D38",
+          "storedRGB": [
+            0.949019607843137,
+            0.615686274509804,
+            0.219607843137255
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "graph_plot_line_4",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#CDCA52",
+          "storedRGB": [
+            0.803921568627451,
+            0.792156862745098,
+            0.32156862745098
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        2.0
+      ]
+    },
+    {
+      "name": "graph_plot_line_4_highlighted",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#CDCA52",
+          "storedRGB": [
+            0.803921568627451,
+            0.792156862745098,
+            0.32156862745098
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        5.0
+      ]
+    },
+    {
+      "name": "graph_plot_line_4_with_arrows",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#CDCA52",
+          "storedRGB": [
+            0.803921568627451,
+            0.792156862745098,
+            0.32156862745098
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        2.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "graph_secondary_axis_with_arrows",
+      "colors": [
+        {
+          "role": "stroke",
+          "hex": "#000000",
+          "storedRGB": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [
+        1.0
+      ],
+      "strokeWidthsInSource": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "point",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#000000",
+          "storedRGB": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        1.0
+      ]
+    },
+    {
+      "name": "point_highlighted_correct",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#5EBF43",
+          "storedRGB": [
+            0.368627450980392,
+            0.749019607843137,
+            0.262745098039216
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        1.0
+      ]
+    },
+    {
+      "name": "point_highlighted_primary",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#3399FF",
+          "storedRGB": [
+            0.2,
+            0.6,
+            1.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        1.0
+      ]
+    },
+    {
+      "name": "point_highlighted_quaternary",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#0DC9BB",
+          "storedRGB": [
+            0.050980392156863,
+            0.788235294117647,
+            0.733333333333333
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        1.0
+      ]
+    },
+    {
+      "name": "point_highlighted_secondary",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#DA51E5",
+          "storedRGB": [
+            0.854901960784314,
+            0.317647058823529,
+            0.898039215686275
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        1.0
+      ]
+    },
+    {
+      "name": "point_highlighted_tertiary",
+      "colors": [
+        {
+          "role": "fill",
+          "hex": "#ADBD00",
+          "storedRGB": [
+            0.67843137254902,
+            0.741176470588235,
+            0.0
+          ]
+        }
+      ],
+      "blendOpacityValues": [],
+      "strokeWidthsInSource": [
+        1.0
+      ]
+    }
+  ]
+}
