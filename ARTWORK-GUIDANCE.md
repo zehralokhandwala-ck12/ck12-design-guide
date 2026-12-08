@@ -60,3 +60,12 @@ UI exclusion: the Math source reference omits UI components, action buttons, int
 Owner decision: keep one Math grid, #E6E6E6 at 1 px, and replace legacy 5 px strokes with 2 px, including diagram highlights. Four colored graph_grid variants are excluded from the effective style inventory; it now contains 84 Math styles. Affected source stroke lists are replaced with currentStrokeWidthPx: 2 and an explicit override note, rather than presenting the old width as an active option. Other source widths, 5 px point diameters and spacing are preserved. The Math function-grid rule is updated from low-opacity black to the same light-grey grid. Axes, plotted-line/region colors, vectors and angle-marker exceptions remain context-specific.
 
 The SVG preview shows only that grey grid and 2 px highlighted strokes. The original .ai remains unmodified and is labelled as a legacy reference; its stored old appearance does not override the effective instruction guide.
+
+
+## Version 2.4 — measured final export, 8 December 2026
+
+The user reports downloaded generations mostly above 1000 px despite the canvas instructions. The packs now explicitly treat a larger generated output as an intermediate. FINAL-EXPORT.md requires choosing a final pixel canvas, tool-based proportional resizing/padding, saving, reopening to read actual width/height, and delivering the resized file rather than the original tool attachment. All subject files repeat this delivery requirement. DPI, browser preview size and filename are explicitly insufficient evidence of size. Labels follow final sizing; strokes/arrowheads require final-size checking too.
+
+If image-processing tools are unavailable, instructions require reporting an unverified draft, not claiming a resize or compliance. This is a workflow requirement, not a guarantee that an external ChatGPT session will execute tools. No actual user-generated image was available here for a resizing trial. The website includes the final-export download and explanation. All four ZIP byte/inclusion checks and source syntax checks pass.
+
+Technical reference reviewed: OpenAI image generation documentation, https://developers.openai.com/api/docs/guides/image-generation (output dimensions are subject to model/tool constraints; API documentation is not evidence of the exact model in the user's ChatGPT session).

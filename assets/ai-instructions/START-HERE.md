@@ -1,6 +1,6 @@
 # CK-12 AI artwork source pack
 
-Version 2.3 · 7 December 2026
+Version 2.4 · 8 December 2026
 
 1. Keep general-art-style.md together with the subject .md file and references folder.
 2. Add the two Markdown files as sources for your artwork task. Include the reference images relevant to the requested diagram; a ZIP or Drive link alone should not be assumed to make its images visible to the model.
@@ -12,8 +12,13 @@ Use general-art-style.md and the [subject].md file as standing artwork instructi
 
 For revisions: name the defect, request its correction and preserve accepted parts.
 
+## Required delivery step
+
+Use FINAL-EXPORT.md: save a resized final file, reopen it to verify actual dimensions, and provide that file as the download. A large native generation is an intermediate. If processing is unavailable, identify the output as an unverified draft.
+
 ## What is included
 
+- FINAL-EXPORT.md: mandatory file resizing and verification instructions.
 - A shared general style file based on the supplied Biology/general AI adaptation.
 - Subject artwork guidance plus a current specification snapshot. The snapshot includes manual text specs so they remain available for finishing; it does not request AI lettering.
 - The local reference images used on current spec cards and locally hosted relevant assets. Older creation-process archival galleries are not included. Original Word documents and all extracted images remain on the website source library.

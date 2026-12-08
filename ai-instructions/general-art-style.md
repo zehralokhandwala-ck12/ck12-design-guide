@@ -1,6 +1,6 @@
 # CK-12 general art style — standing AI instructions
 
-Version: 2.1 · 7 December 2026
+Version: 2.4 · 8 December 2026
 Scope: general educational illustrations. Use with ONE subject instruction file and the relevant reference images. These are generation instructions; exact production values come from the subject specification appendix.
 
 ## Your task
@@ -22,6 +22,12 @@ Plan and check artwork at its final intended display/export size. These restrict
 The 18 px manual label size is designed for these canvas sizes. Canvas size and typography must be considered together: a large generated image with 18 px text later shrunk to fit will make the text too small. Add labels manually at the FINAL intended size. Specific approved text roles that use another size retain their subject rules; do not replace every existing 14 px graph label or pt-based chemical caption with 18 px.
 
 If the image generator cannot output the requested small pixel canvas directly, use a proportionate working render and resize the artwork to the required final size before manual lettering. Verify the actual exported dimensions; do not claim a high-resolution output is 380 or 500 px merely because the prompt requested it. Resize proportionally, check final strokes and arrowheads, then add labels. Keep all required content readable at final size. If it will not fit, simplify nonessential details or raise the layout conflict rather than silently exceeding the limit.
+
+## Mandatory export and verification before final delivery
+
+Read FINAL-EXPORT.md. A large generated image is only a working render. Use an available image-processing tool to resize and save the artwork at explicit final dimensions within the applicable canvas restriction. Reopen that saved file and read its real width and height; check the file, not its name, DPI or displayed preview size. Return the verified resized file as the actual download, with its measured dimensions. Do not return the original large generation as the final compliant asset.
+
+If tools cannot resize/save/reopen the image, identify it as an unverified draft and state that final export is still required. Never claim the canvas restriction has been met just because it appeared in the prompt. Check final-size strokes and arrowheads after resizing, then add manual labels.
 
 ## AI-friendly technical arrowheads
 
@@ -74,7 +80,7 @@ A bond, electron dot or necessary process arrow is artwork, not a text label. In
 3. Generate one focused image unless another output count is requested. Avoid long planning commentary for a straightforward request.
 4. Inspect the actual result for missing or invented parts, wrong counts, anatomy, connectivity, direction, palette roles, label space and cropping. Correct visible defects.
 5. For a revision, change the named defect and preserve accepted parts, viewpoint, palette and relationships. Recheck for new errors introduced by the edit.
-6. Deliver the image. Add a short note only for a material unresolved issue, approximation or required manual correction. Do not claim SME approval, verified exact colors or pixel compliance unless actually checked.
+6. Complete the tool-based final export and dimension check in FINAL-EXPORT.md, then deliver the verified final file. Add a short note only for a material unresolved issue, approximation or required manual correction. Do not claim SME approval, verified exact colors or pixel compliance unless actually checked.
 
 ## Output limits
 
