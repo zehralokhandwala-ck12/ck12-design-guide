@@ -31,7 +31,7 @@ Math arrows: 2 px shaft stroke with a solid triangular head approximately 10 px 
 
 # Current specification appendix
 
-Snapshot: 8 December 2026. Includes published website edits at build time. Use relevant sections only. Artwork generation and manual typography are separate stages. Exact hex values are targets to check in an editor; generated raster pixels may differ.
+Snapshot: 10 December 2026. Includes published website edits at build time. Use relevant sections only. Artwork generation and manual typography are separate stages. Exact hex values are targets to check in an editor; generated raster pixels may differ.
 
 
 ## Illustrations

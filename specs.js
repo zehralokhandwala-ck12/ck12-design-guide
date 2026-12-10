@@ -133,7 +133,7 @@ const DATA = { subjects: [
       ]
     }]},
 
-    { id:"labelling", label:"Diagram Labelling", elements:[
+    { id:"length-arrows", label:"Length Arrows", elements:[
       { id:"arrow-length-marker", label:"Arrow (Length Marker)", gradeVaries:true, images:[],
         specs:[
           {label:"Arrow to diagram line", value:"10 px"},
@@ -152,7 +152,10 @@ const DATA = { subjects: [
           {type:"note", text:"If limited space or multiple labels, align the label <strong>along the direction of the line</strong> to clarify which label belongs to which segment."},
           {type:"info", text:"<strong>When to skip the arrow marker:</strong> No arrow needed when the measurement is already obvious (e.g. a single radius r=6cm). Arrow IS needed when there is potential confusion — e.g. a diameter where point O is the midpoint, or concentric circles where it is unclear which radius is being labelled."},
         ]
-      },
+      }
+    ]},
+
+    { id:"labelling", label:"Diagram Labelling", elements:[
       { id:"vertex-label", label:"Vertex Label", images:[],
         specs:[
           {label:"Font", value:"Latin Modern Roman CK12"},
