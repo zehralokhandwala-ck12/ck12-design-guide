@@ -85,3 +85,8 @@ Added SVG-FOR-ILLUSTRATOR.md to all packs. New text-free artwork remains the def
 These are conservative construction requirements, not a claim that Illustrator lacks all marker or CSS support. Adobe's SVG documentation confirms outlining removes text editability and that native editing preservation differs from generic SVG export. Actual repair/import validation requires an affected SVG and the receiving Illustrator version.
 
 Validation: each rebuilt ZIP includes byte-identical SVG guide and the updated general/subject/export rules; syntax and package integrity checks pass. No affected file was repaired and no Illustrator import test was performed in this pass.
+
+
+## Version 2.5.1 — negative graph/number-line labels
+
+Owner rule: negative numeric graph-axis and number-line labels use compact hyphen-minus U+002D, e.g. -1 and -2/3, instead of mathematical minus U+2212, to fit the available space. Added to Math and shared AI guidance, the number-line note and axis/function specs. It applies during manual lettering or authorized live SVG text; text-free generation remains the default. No global replacement of chemical charge symbols or equations below graphs is requested. Rebuilt Math ZIP includes the explicit character codes and examples; package content and proposal checks pass.

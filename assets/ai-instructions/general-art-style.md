@@ -73,6 +73,8 @@ For new artwork without an explicit editable-SVG text request, generate WITHOUT 
 
 A bond, electron dot, required Math point marker or necessary process arrow is artwork, not a text label. Math point markers must remain visible even when their A/B/C lettering is reserved for manual finishing. Include it only when required by the representation or brief, with correct meaning. Use exact controlled drawing or manual finishing for geometric elements an image model cannot place reliably.
 
+For negative numeric labels on graph axes and number lines, use the compact hyphen-minus `-` (U+002D), such as `-1` and `-2/3`, rather than the wider mathematical minus `−` (U+2212). Retain this character in manual lettering or explicitly requested live SVG text; avoid automatic substitution. This graph-label convention does not change other subject-specific charge/symbol conventions.
+
 ## Work process
 
 1. Interpret the lesson and identify the required parts, audience, view, detail and what must stay unchanged. Do not ask for information already supplied.

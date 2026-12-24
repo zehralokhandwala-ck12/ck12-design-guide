@@ -37,6 +37,14 @@ Use the existing grade- and context-specific point diameter and color. Ordinary 
 
 Before delivery, check every intended named diagram location against its visible marker, including all labelled vertices, endpoints and relevant intersections. Add any missing markers before final export. Preserve required markers when simplifying or revising the artwork.
 
+## Negative numbers on graph axes and number lines
+
+For negative-side numeric labels on graphs and number lines, use the compact hyphen-minus `-` (Unicode U+002D), not the wider mathematical minus `−` (U+2212). Examples: `-1`, `-2`, `-2/3`, `-1.5`. This is intentional for the available label space. Place the sign directly before the number or fraction without an added space; retain the requested fraction layout and mathematical value.
+
+Apply this when manually typesetting labels and when an explicitly requested editable SVG contains live label text. Preserve U+002D in <text>/<tspan> content; do not auto-replace it through smart typography or a math-rendering conversion. Keep text live in the SVG. This rule does not request labels in otherwise text-free AI artwork.
+
+The existing distinction remains: equations on the graph use the compact hyphen; equations below the graph use their approved mathematical symbols. This compact graph-label convention does not change Chemistry/Physics plus/minus symbols or every minus sign in surrounding prose.
+
 ## Accuracy first
 
 Preserve coordinates, values, counts, proportions, intersections, labels' reserved positions and the meaning of arrows. Verify a graph or construction mathematically; visual resemblance is insufficient. Keep text, numerals, equations and legends for manual typesetting.
@@ -423,7 +431,7 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=number-
 
 Context / exception: Font size rule: Use 14px when number line is part of a graph. Use 18px when it is a standalone image.
 
-Context / exception: Minus (−) symbol must be a hyphen on number lines. Do not use the math minus symbol.
+Context / exception: Negative labels on number lines and graph axes use the compact hyphen-minus - (U+002D), not the wider mathematical minus − (U+2212). Examples: -1, -2/3. Keep the sign directly before the value to save space.
 
 
 ### Number Line — Labels
@@ -474,6 +482,7 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=graph-a
 | Cap / Corner | Round |
 | Align Stroke | Center |
 | Axis marker height/width | 10px |
+| Negative axis numerals | Use hyphen-minus - (U+002D), not mathematical minus − (U+2212): -1, -2/3. No extra space after the sign. |
 
 Reference: [Graph axis tick marks](references/math/2025/image27.png)
 
@@ -545,6 +554,7 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=functio
 | Alphabet labels | Latin Modern Roman CK12, 16px, #666666, 10 Bold Italic |
 | Axis numeral markers | Latin Modern Roman CK12, 14px, #000000 @ 40% opacity · 10 Bold |
 | Axis labels (x, y) | Latin Modern Roman CK12, 14px, #666666, 10 Bold Italic |
+| Negative axis numerals | Use hyphen-minus - (U+002D), not mathematical minus − (U+2212): -1, -2/3. No extra space after the sign. |
 | Graph equation color | #999999 |
 | Equation color on low-contrast fills | #666666 |
 | Grid color | #E6E6E6, 1 px |

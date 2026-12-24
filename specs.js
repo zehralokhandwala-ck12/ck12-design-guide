@@ -288,7 +288,7 @@ const DATA = { subjects: [
         ],
         banners:[
           {type:"info", text:"<strong>Font size rule:</strong> Use <strong>14px</strong> when number line is part of a graph. Use <strong>18px</strong> when it is a standalone image."},
-          {type:"note", text:"Minus (−) symbol must be a hyphen on number lines. Do not use the math minus symbol."},
+          {type:"note", text:"Negative labels on number lines and graph axes use the compact hyphen-minus - (U+002D), not the wider mathematical minus − (U+2212). Examples: -1, -2/3. Keep the sign directly before the value to save space."},
         ]
       },
       { id:"number-line-fonts", label:"Number Line — Labels", gradeVaries:true,
@@ -324,6 +324,7 @@ const DATA = { subjects: [
           {label:"Cap / Corner", value:"Round"},
           {label:"Align Stroke", value:"Center"},
           {label:"Axis marker height/width", value:"10px"},
+          {label:"Negative axis numerals", value:"Use hyphen-minus - (U+002D), not mathematical minus − (U+2212): -1, -2/3. No extra space after the sign."},
         ]
       },
       { id:"linear-graph", label:"Linear Graph — Labels", images:[],
@@ -356,6 +357,7 @@ const DATA = { subjects: [
           {label:"Alphabet labels", value:"Latin Modern Roman CK12, 16px, #666666, 10 Bold Italic"},
           {label:"Axis numeral markers", value:"Latin Modern Roman CK12, 14px, #000000 @ 40% opacity"},
           {label:"Axis labels (x, y)", value:"Latin Modern Roman CK12, 14px, #666666, 10 Bold Italic"},
+          {label:"Negative axis numerals", value:"Use hyphen-minus - (U+002D), not mathematical minus − (U+2212): -1, -2/3. No extra space after the sign."},
           {label:"Graph equation color", value:"#999999", type:"color"},
           {label:"Equation color on low-contrast fills", value:"#666666", type:"color"},
           {label:"Grid color", value:"#E6E6E6, 1 px"},
