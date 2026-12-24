@@ -69,7 +69,7 @@ For people, use age-appropriate anatomy, hands and limb counts. Match requested 
 
 ## Text and manual finishing
 
-Generate the artwork WITHOUT text, headings, labels, letters, numerals, legends, equations, watermarks or logos. Leave usable label space; do not create empty label boxes or placeholder marks. Typography, chemical element letters, notation and label leader lines are added manually using the subject specs.
+For new artwork without an explicit editable-SVG text request, generate WITHOUT text, headings, labels, letters, numerals, legends, equations, watermarks or logos. For existing or explicitly authorized SVG text, apply the live-text preservation rules in SVG-FOR-ILLUSTRATOR.md. Leave usable label space; do not create empty label boxes or placeholder marks. Typography, chemical element letters, notation and label leader lines are added manually using the subject specs.
 
 A bond, electron dot, required Math point marker or necessary process arrow is artwork, not a text label. Math point markers must remain visible even when their A/B/C lettering is reserved for manual finishing. Include it only when required by the representation or brief, with correct meaning. Use exact controlled drawing or manual finishing for geometric elements an image model cannot place reliably.
 
@@ -81,6 +81,10 @@ A bond, electron dot, required Math point marker or necessary process arrow is a
 4. Inspect the actual result for missing or invented parts, wrong counts, anatomy, connectivity, direction, palette roles, label space and cropping. Correct visible defects.
 5. For a revision, change the named defect and preserve accepted parts, viewpoint, palette and relationships. Recheck for new errors introduced by the edit.
 6. Complete the tool-based final export and dimension check in FINAL-EXPORT.md, then deliver the verified final file. Add a short note only for a material unresolved issue, approximation or required manual correction. Do not claim SME approval, verified exact colors or pixel compliance unless actually checked.
+
+## Editable SVG handoff
+
+For an SVG request, also follow SVG-FOR-ILLUSTRATOR.md. Preserve authorized existing text as live <text>, not outlined paths or tracing. Generate new labels only when explicitly required; otherwise leave them for manual finishing. Build arrows from separate visible shaft strokes and explicit filled head geometry, rather than marker-based dependencies. Preserve an editable SVG master and check its Illustrator import separately from its browser preview. If Illustrator is unavailable, report that import has not been verified.
 
 ## Output limits
 

@@ -1,6 +1,6 @@
 # CK-12 AI artwork source pack
 
-Version 2.4.2 · 10 December 2026
+Version 2.5 · 10 December 2026
 
 1. Keep general-art-style.md together with the subject .md file and references folder.
 2. Add the two Markdown files as sources for your artwork task. Include the reference images relevant to the requested diagram; a ZIP or Drive link alone should not be assumed to make its images visible to the model.
@@ -11,6 +11,10 @@ Starter request:
 Use general-art-style.md and the [subject].md file as standing artwork instructions. Create [required image] for [lesson/grade]. Use [attached reference] for content and [attached reference] for style. Generate one image, white background, no text. Apply only relevant rules and approved corrections.
 
 For revisions: name the defect, request its correction and preserve accepted parts.
+
+## Editable SVGs
+
+Use SVG-FOR-ILLUSTRATOR.md for editable text, explicit arrow geometry and import checks. Keep an editable vector master; do not rasterize it to meet the PNG delivery procedure.
 
 ## Required delivery step
 

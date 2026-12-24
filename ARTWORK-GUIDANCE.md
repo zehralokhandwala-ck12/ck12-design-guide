@@ -74,3 +74,14 @@ Technical reference reviewed: OpenAI image generation documentation, https://dev
 ## Version 2.4.2 — markers for labelled Math locations
 
 Every named diagram location (A, B, C, Point A, named vertices/endpoints/intersections) must have a visible point marker at its exact location. Markers remain in text-free AI artwork so lettering can be added manually later. The rule uses existing grade/context-specific point sizes, preserves open-endpoint review scope and requires checking every planned label against its marker before final export. Added to the Math editorial instructions and Vertex Label spec, with a shared-guide reminder to retain Math markers. Rebuilt ZIP and content-inclusion checks passed; no image-generation trial is claimed.
+
+
+## Version 2.5 — editable SVG and Illustrator handoff
+
+The team reports text outlined into shapes and arrows/shafts missing in Illustrator despite browser previews. No affected generated SVG was present locally, so the specific import cause has not been established.
+
+Added SVG-FOR-ILLUSTRATOR.md to all packs. New text-free artwork remains the default, while existing or explicitly authorized text must remain live <text>/<tspan>; missing fonts must be reported instead of solved by outlining. Generated arrows use explicit stroked shafts and separate filled heads, avoiding marker dependencies and inherited/browser-only styling. The guide separates editable vector-master delivery from PNG export and requires an Illustrator-open/edit check before claiming compatibility. The website exposes the guide as an individual download too.
+
+These are conservative construction requirements, not a claim that Illustrator lacks all marker or CSS support. Adobe's SVG documentation confirms outlining removes text editability and that native editing preservation differs from generic SVG export. Actual repair/import validation requires an affected SVG and the receiving Illustrator version.
+
+Validation: each rebuilt ZIP includes byte-identical SVG guide and the updated general/subject/export rules; syntax and package integrity checks pass. No affected file was repaired and no Illustrator import test was performed in this pass.

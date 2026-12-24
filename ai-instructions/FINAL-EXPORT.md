@@ -7,7 +7,11 @@ Use with general-art-style.md and the relevant subject file. This is an operatio
 
 The generation tool may produce a working image above 1000 px. That is an intermediate, not the final CK-12 asset. A model's statement that it followed the canvas rule is not evidence of the saved file's dimensions. DPI metadata, browser display size, CSS width, prompt wording and a filename containing '380px' do not establish pixel size.
 
-## Required procedure for the AI
+## Choose the correct export route
+
+For a requested editable SVG, follow SVG-FOR-ILLUSTRATOR.md: save the editable vector master, inspect its width/height/viewBox and render a preview. Do not rasterize or trace the SVG master to satisfy the PNG procedure below. If text is present, preserve authorized text as live text; arrows must have visible editable shaft/head geometry. A PNG may accompany the SVG as a preview, but is not the editable deliverable.
+
+## Required procedure for raster delivery
 
 1. Identify the artwork category and choose explicit final WIDTH × HEIGHT in pixels consistent with the task and existing canvas rule. Small/simple diagrams: 350–380 px canvas. Large graphs: maximum canvas size 500 px. Concept illustrations: maximum width 500 px, except an explicitly agreed rare corner case. Preserve a suitable aspect ratio; do not turn 350–380 into an automatic 350 × 380 rectangle or mandatory square. Ask only if the required target dimensions cannot be determined from the brief and references.
 2. Generate the artwork without labels. Keep the composition and final-size stroke/arrowhead targets in mind. If a larger working render is necessary, treat it as an intermediate.
