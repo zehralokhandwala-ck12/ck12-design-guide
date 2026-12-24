@@ -71,7 +71,7 @@ For people, use age-appropriate anatomy, hands and limb counts. Match requested 
 
 Generate the artwork WITHOUT text, headings, labels, letters, numerals, legends, equations, watermarks or logos. Leave usable label space; do not create empty label boxes or placeholder marks. Typography, chemical element letters, notation and label leader lines are added manually using the subject specs.
 
-A bond, electron dot or necessary process arrow is artwork, not a text label. Include it only when required by the representation or brief, with correct meaning. Use exact controlled drawing or manual finishing for geometric elements an image model cannot place reliably.
+A bond, electron dot, required Math point marker or necessary process arrow is artwork, not a text label. Math point markers must remain visible even when their A/B/C lettering is reserved for manual finishing. Include it only when required by the representation or brief, with correct meaning. Use exact controlled drawing or manual finishing for geometric elements an image model cannot place reliably.
 
 ## Work process
 

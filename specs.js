@@ -163,6 +163,7 @@ const DATA = { subjects: [
           {label:"Color", value:"#666666", type:"color"},
           {label:"Style", value:"10 Bold Italic"},
           {label:"Alignment", value:"Center (paragraph panel)"},
+          {label:"Point marker", value:"Always add a visible point at every named diagram location (A, B, C, Point A, etc.). Use the grade- and context-specific point size. Keep the marker in AI artwork even when the label text is added manually."},
         ]
       },
       { id:"measurement-label", label:"Measurement Label", gradeVaries:true, images:[],

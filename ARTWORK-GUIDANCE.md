@@ -69,3 +69,8 @@ The user reports downloaded generations mostly above 1000 px despite the canvas 
 If image-processing tools are unavailable, instructions require reporting an unverified draft, not claiming a resize or compliance. This is a workflow requirement, not a guarantee that an external ChatGPT session will execute tools. No actual user-generated image was available here for a resizing trial. The website includes the final-export download and explanation. All four ZIP byte/inclusion checks and source syntax checks pass.
 
 Technical reference reviewed: OpenAI image generation documentation, https://developers.openai.com/api/docs/guides/image-generation (output dimensions are subject to model/tool constraints; API documentation is not evidence of the exact model in the user's ChatGPT session).
+
+
+## Version 2.4.2 — markers for labelled Math locations
+
+Every named diagram location (A, B, C, Point A, named vertices/endpoints/intersections) must have a visible point marker at its exact location. Markers remain in text-free AI artwork so lettering can be added manually later. The rule uses existing grade/context-specific point sizes, preserves open-endpoint review scope and requires checking every planned label against its marker before final export. Added to the Math editorial instructions and Vertex Label spec, with a shared-guide reminder to retain Math markers. Rebuilt ZIP and content-inclusion checks passed; no image-generation trial is claimed.

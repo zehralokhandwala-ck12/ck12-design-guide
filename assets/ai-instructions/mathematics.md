@@ -23,6 +23,16 @@ Use one Math graph grid only: light grey #E6E6E6 with a 1 px stroke. Ignore colo
 
 Use 2 px strokes for diagram highlights and all legacy library styles that used a 5 px stroke. Apply this replacement to stroke width only. Keep 5 px vector-point diameter, marker spacing and other non-stroke dimensions unchanged; vectors still use the specifically approved 3 px AI stroke.
 
+## Mandatory point markers for diagram labels
+
+Every diagram label naming a location, such as A, B, C, Point A, Point B, or a named vertex, must have a visible point marker at that exact location. A corner, endpoint or line intersection by itself does not count as an added point marker. A label must never float beside an unmarked location.
+
+Plan the labelled locations before generation. Draw their point markers in the artwork even when the letters are omitted for manual typesetting. Add the actual text manually later, beside the matching marker with clear spacing. One physical location needs one marker even if it has multiple references; do not duplicate overlapping dots.
+
+Use the existing grade- and context-specific point diameter and color. Ordinary solid diagram points use #000000. Diagram, construction, number-line and vector point sizes have separate rules below; this requirement does not give them a single common diameter or resolve open-endpoint styling.
+
+Before delivery, check every intended named diagram location against its visible marker, including all labelled vertices, endpoints and relevant intersections. Add any missing markers before final export. Preserve required markers when simplifying or revising the artwork.
+
 ## Accuracy first
 
 Preserve coordinates, values, counts, proportions, intersections, labels' reserved positions and the meaning of arrows. Verify a graph or construction mathematically; visual resemblance is insufficient. Keep text, numerals, equations and legends for manual typesetting.
@@ -196,6 +206,7 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=vertex-
 | Color | #666666 |
 | Style | 10 Bold Italic |
 | Alignment | Center (paragraph panel) |
+| Point marker | Always add a visible point at every named diagram location (A, B, C, Point A, etc.). Use the grade- and context-specific point size. Keep the marker in AI artwork even when the label text is added manually. |
 
 File: Diagram Labelling .ai Files — https://drive.google.com/open?id=1CN_AgUXP4Dc2roR0qbYdsArv28AY8N0f&usp=drive_fs
 
