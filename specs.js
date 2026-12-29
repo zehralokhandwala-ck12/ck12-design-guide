@@ -146,6 +146,7 @@ const DATA = { subjects: [
           {label:"Corner", value:"Round"},
           {label:"Align Stroke", value:"Center"},
           {label:"Multiple length measurements", value:"When two or more lengths are given, every measured span must have its own double-headed length-marker arrow showing both ends. Example: separate markers for the 3 cm and 5 cm sides. Keep markers in artwork even when measurement text is added manually."},
+          {label:"Shaft-to-head join", value:"The arrowhead tip is the visible endpoint. End the shaft at the triangular head base or slightly inside it; account for round-cap extension. No shaft, cap nub or stray line may protrude beyond the tip or sloping sides. Keep both ends clean on double-headed arrows and verify every head after export."},
         ],
         banners:[
           {type:"note", text:"Arrow placed first, then label. 10px spacing between arrow and diagram line."},
@@ -258,6 +259,7 @@ const DATA = { subjects: [
           {label:"Arrow type", value:"Arrow 7 (Illustrator)"},
           {label:"Point size", value:"5px (all grades)"},
           {label:"Point color", value:"#000000", type:"color"},
+          {label:"Shaft-to-head join", value:"The arrowhead tip is the visible endpoint. End the shaft at the triangular head base or slightly inside it; account for round-cap extension. No shaft, cap nub or stray line may protrude beyond the tip or sloping sides. Keep both ends clean on double-headed arrows and verify every head after export."},
         ],
         banners:[
           {type:"warn", text:"Vector guidelines have been updated. Old assets may have different arrowhead styles — do not replicate old styles."},
@@ -289,6 +291,7 @@ const DATA = { subjects: [
           {label:"Arrowhead", value:"Arrow 7, 60% scale"},
           {label:"AI arrowhead for a 2 px stroke", value:"Solid triangle, approximately 10 px"},
           {label:"Cap / Corner", value:"Round"},
+          {label:"Shaft-to-head join", value:"The arrowhead tip is the visible endpoint. End the shaft at the triangular head base or slightly inside it; account for round-cap extension. No shaft, cap nub or stray line may protrude beyond the tip or sloping sides. Keep both ends clean on double-headed arrows and verify every head after export."},
         ],
         banners:[
           {type:"info", text:"<strong>Font size rule:</strong> Use <strong>14px</strong> when number line is part of a graph. Use <strong>18px</strong> when it is a standalone image."},
@@ -329,6 +332,7 @@ const DATA = { subjects: [
           {label:"Align Stroke", value:"Center"},
           {label:"Axis marker height/width", value:"10px"},
           {label:"Negative axis numerals", value:"Use hyphen-minus - (U+002D), not mathematical minus − (U+2212): -1, -2/3. No extra space after the sign."},
+          {label:"Shaft-to-head join", value:"The arrowhead tip is the visible endpoint. End the shaft at the triangular head base or slightly inside it; account for round-cap extension. No shaft, cap nub or stray line may protrude beyond the tip or sloping sides. Keep both ends clean on double-headed arrows and verify every head after export."},
         ]
       },
       { id:"linear-graph", label:"Linear Graph — Labels", images:[],

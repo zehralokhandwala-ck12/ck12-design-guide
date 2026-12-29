@@ -37,6 +37,12 @@ Align each triangle with its shaft, point the tip in the required direction, and
 
 These are explicit AI drawing instructions. An older Illustrator arrow-number/percentage or 3 pt reference is not an exact px conversion and does not override the AI-specific 2 px/10 px or 3 px/15 px rule. Retain other subject-specific arrow forms and the mathematical/physical meaning of the arrow.
 
+## Clean arrow tips — all subjects
+
+The arrowhead tip must be the visible end of every arrow. Never let a shaft or its rounded end cap stick through or beyond the arrowhead or emerge along its sides. For a solid triangular head, end the shaft at the head's base midpoint or slightly inside near the base, not at the pointed tip. Allow a clean overlap without a gap. Check BOTH ends of double-headed arrows and every arrow in the illustration, including diagonal and curved arrows.
+
+Preserve the required head form, direction, color, stroke width and cap. Keep reaction, reversible and other subject-specific arrow forms correct. For editable SVGs, use the explicit construction and cap-clearance instructions in SVG-FOR-ILLUSTRATOR.md. Before delivery, inspect the saved/rendered result at final size and enlarged zoom; correct protrusions, tip bumps, gaps and clipped heads, then recheck the exported file. A prompt alone does not establish that the result passed this check.
+
 ## Visual language
 
 - Use simplified, semi-realistic forms: recognizable silhouettes, natural proportions, clean organic curves and purposeful geometry. Keep species, objects and body parts believable; avoid mascot or toy proportions unless requested.

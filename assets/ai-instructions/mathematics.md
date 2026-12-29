@@ -100,6 +100,8 @@ Use only relevant sections of the appendix. The background, artwork shading and 
 
 ## AI arrow geometry at final size
 
+Every arrowhead must end cleanly at its apex, with no shaft or rounded cap protruding beyond the tip or sides. Terminate each shaft at the triangular head's base midpoint or slightly inside near the base, accounting for the cap extension; never extend it to the apex. Apply at both ends of length markers and to graph, number-line, vector and curved arrows. Keep intended tip locations and approved sizes unchanged. Follow SVG-FOR-ILLUSTRATOR.md for explicit geometry and inspect every head at final size and enlarged zoom after export.
+
 Math arrows: 2 px shaft stroke with a solid triangular head approximately 10 px in size. Vectors: 3 px shaft stroke with a solid triangular head approximately 15 px in size. Align the triangle with the shaft and connect it cleanly. Preserve direction, required arrow ends and assigned color. Do not interpret the triangle size as an exact width-and-height pair, or convert the historical Illustrator 3 pt stroke into 3 px. The explicit AI geometry is the applicable generation rule; other arrow types retain their own meaning and settings.
 
 
@@ -220,6 +222,7 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=arrow-l
 | Corner | Round |
 | Align Stroke | Center |
 | Multiple length measurements | When two or more lengths are given, every measured span must have its own double-headed length-marker arrow showing both ends. Example: separate markers for the 3 cm and 5 cm sides. Keep markers in artwork even when measurement text is added manually. |
+| Shaft-to-head join | The arrowhead tip is the visible endpoint. End the shaft at the triangular head base or slightly inside it; account for round-cap extension. No shaft, cap nub or stray line may protrude beyond the tip or sloping sides. Keep both ends clean on double-headed arrows and verify every head after export. |
 
 Context / exception: Arrow placed first, then label. 10px spacing between arrow and diagram line.
 
@@ -422,6 +425,7 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=vector-
 | Arrow type | Arrow 7 (Illustrator) |
 | Point size | 5px (all grades) |
 | Point color | #000000 |
+| Shaft-to-head join | The arrowhead tip is the visible endpoint. End the shaft at the triangular head base or slightly inside it; account for round-cap extension. No shaft, cap nub or stray line may protrude beyond the tip or sloping sides. Keep both ends clean on double-headed arrows and verify every head after export. |
 
 Context / exception: Vector guidelines have been updated. Old assets may have different arrowhead styles — do not replicate old styles.
 
@@ -464,6 +468,7 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=number-
 | Arrowhead | Arrow 7, 60% scale |
 | AI arrowhead for a 2 px stroke | Solid triangle, approximately 10 px |
 | Cap / Corner | Round |
+| Shaft-to-head join | The arrowhead tip is the visible endpoint. End the shaft at the triangular head base or slightly inside it; account for round-cap extension. No shaft, cap nub or stray line may protrude beyond the tip or sloping sides. Keep both ends clean on double-headed arrows and verify every head after export. |
 
 Context / exception: Font size rule: Use 14px when number line is part of a graph. Use 18px when it is a standalone image.
 
@@ -519,6 +524,7 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=graph-a
 | Align Stroke | Center |
 | Axis marker height/width | 10px |
 | Negative axis numerals | Use hyphen-minus - (U+002D), not mathematical minus − (U+2212): -1, -2/3. No extra space after the sign. |
+| Shaft-to-head join | The arrowhead tip is the visible endpoint. End the shaft at the triangular head base or slightly inside it; account for round-cap extension. No shaft, cap nub or stray line may protrude beyond the tip or sloping sides. Keep both ends clean on double-headed arrows and verify every head after export. |
 
 Reference: [Graph axis tick marks](references/math/2025/image27.png)
 

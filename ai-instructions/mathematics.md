@@ -100,4 +100,6 @@ Use only relevant sections of the appendix. The background, artwork shading and 
 
 ## AI arrow geometry at final size
 
+Every arrowhead must end cleanly at its apex, with no shaft or rounded cap protruding beyond the tip or sides. Terminate each shaft at the triangular head's base midpoint or slightly inside near the base, accounting for the cap extension; never extend it to the apex. Apply at both ends of length markers and to graph, number-line, vector and curved arrows. Keep intended tip locations and approved sizes unchanged. Follow SVG-FOR-ILLUSTRATOR.md for explicit geometry and inspect every head at final size and enlarged zoom after export.
+
 Math arrows: 2 px shaft stroke with a solid triangular head approximately 10 px in size. Vectors: 3 px shaft stroke with a solid triangular head approximately 15 px in size. Align the triangle with the shaft and connect it cleanly. Preserve direction, required arrow ends and assigned color. Do not interpret the triangle size as an exact width-and-height pair, or convert the historical Illustrator 3 pt stroke into 3 px. The explicit AI geometry is the applicable generation rule; other arrow types retain their own meaning and settings.

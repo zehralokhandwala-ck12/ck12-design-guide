@@ -1,6 +1,6 @@
 # SVG for Adobe Illustrator — editable master requirements
 
-Version 2.5
+Version 2.5.6
 Use with general-art-style.md, FINAL-EXPORT.md and the relevant subject file. This is a conservative SVG construction profile for editable Illustrator handoff, not a guarantee that all SVG features import identically in every Illustrator version.
 
 ## Two deliverables have different jobs
@@ -28,6 +28,21 @@ For Math: 2 px shaft plus approximately 10 px triangular head. For vectors: 3 px
 
 Do not rely on marker-start, marker-mid, marker-end, context-stroke/context-fill, a referenced marker definition, text arrow glyphs or an Illustrator-only live arrow effect for generated arrows. Do not assume a marker that appears in a browser will necessarily survive the receiving Illustrator import. Expand arrow markers into explicit geometry while retaining the shaft as a visible editable stroke. This is not an instruction to convert ALL artwork or text to outlines.
 
+## Clean arrow tips — no shaft overshoot
+
+The arrowhead apex is the visible end of the arrow. No shaft, round-cap nub, duplicate line or stray path may protrude through or beyond the head, or show along its sloping sides. Apply this to EVERY arrowhead, including both ends of dimension arrows, graph axes, number lines, vectors and curved arrows. Preserve subject-specific open, half-head, reaction and reversible-arrow forms; do not replace them with solid triangles merely to conceal a defect.
+
+For a separate solid triangular head:
+
+1. Place its apex at the intended arrow endpoint. Align the triangle centerline with the shaft direction (the endpoint tangent for a curved shaft).
+2. Find the triangle's base midpoint. End the shaft at that midpoint or just inside the head near its base, with enough overlap to avoid a seam. Do NOT run the shaft to the apex or beyond it. For a double-headed arrow, shorten BOTH shaft ends to their respective head bases.
+3. Account for the actual stroke width and end cap: a round cap extends beyond its path endpoint. Keep the entire capped stroke near the join within the head silhouette so it cannot emerge near the tip or sides. Keep the specified round cap; correct the shaft geometry instead of changing the approved cap, shrinking the head or using a background-colored patch.
+4. Draw the head above the shaft in the SVG paint order. Remove duplicate or original full-length shafts left behind by marker expansion. Paint order alone cannot hide a shaft that extends beyond the triangle. If the arrow is translucent, apply shared opacity to the arrow group where appropriate so the overlap does not create a darker seam; preserve assigned subject opacity.
+
+Keep the shaft and head as separately editable geometry in one group. Shortening a covered shaft must not move the intended arrow tip, measured endpoints or diagram points. Check diagonal, horizontal, vertical and curved arrows, not only one convenient orientation.
+
+Before delivery, inspect EVERY head in a rendered preview at the final canvas size and at enlarged zoom. Reject protruding shafts, rounded tip bumps, gaps, clipped heads and misaligned joins; correct the geometry and re-render the saved file. Repeat this check after resizing/export and, when available, after opening in Illustrator. Do not claim an actual SVG is repaired or Illustrator-tested from a screenshot alone.
+
 ## Self-contained SVG styling and geometry
 
 - Supply a valid XML SVG with xmlns="http://www.w3.org/2000/svg", explicit width/height in the chosen units and a matching viewBox. Prefer a simple final-pixel coordinate system so numeric stroke and font sizes are straightforward to inspect.
@@ -47,7 +62,7 @@ Where tools support it, check that intended text is stored as <text>, arrows hav
 
 Open the saved SVG in Adobe Illustrator before claiming Illustrator compatibility:
 
-- Check every expected arrow: shaft visible, head visible, correct color/direction/size, no missing ends.
+- Check every expected arrow: shaft visible, head visible, correct color/direction/size, no missing ends, shaft overshoot, exposed round-cap nubs or gaps at the head join.
 - Select a label with the Type tool and edit one character. Check its font, size and position, then restore it.
 - Confirm shapes, shafts, heads, point markers and labels remain separately selectable.
 - Check the final artboard dimensions and visible crop.

@@ -109,3 +109,7 @@ For two or more linear measurements in a Math diagram, each measured span requir
 ## Version 2.5.5 — aligned point-label groups
 
 Point labels on the same straight line use a consistent side and clearance. Horizontal groups share a text baseline; A, D and B on one base are centered below their matching points. Vertical groups use a common column and sloping groups consistent outward placement. Preserve geometry and point positions, and allow only necessary collision exceptions. Added to Math editorial instructions and the Vertex Label spec, including reserved space in text-free artwork.
+
+## Version 2.5.6 — prevent shafts protruding through arrowheads
+
+The supplied screenshot shows a visible protruding shaft/cap at an arrow tip; the underlying SVG was not supplied, so its exact construction has not been diagnosed. Added a shared all-subject no-overshoot rule, Math guidance and shaft-to-head join rows on length arrows, vectors, number lines and graph axes. SVG instructions now terminate shafts near the head base, account for round caps, check both ends, remove duplicate shafts and preserve the intended tip locations and existing styles. Require inspection of every head at final size and enlarged zoom after export. No generated-image evaluation or Illustrator import test is claimed. Rebuilt all subject packs with the common instructions.
