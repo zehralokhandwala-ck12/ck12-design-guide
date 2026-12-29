@@ -100,3 +100,12 @@ Coordinate pairs in graph/diagram labels have no space after the comma: A(5,2), 
 ## Version 2.5.3 — upright Greek symbols
 
 Greek mathematical symbols such as alpha, beta and gamma use the existing Latin Modern Roman Math symbol typeface (CK12 family in the guide), in Regular or Bold only. Italic/Bold Italic, mathematical-italic Unicode variants and skewed substitutes are excluded for Greek, even when neighboring Latin variables are italic. Authorized SVG text uses explicit font-style normal and remains live. Manual finishing remains the default. Coordinate labels still have no space after the comma. Added to the Math editorial file and symbol specs; regenerated package checks pass.
+
+
+## Version 2.5.4 — multiple length measurements
+
+For two or more linear measurements in a Math diagram, each measured span requires a separate double-headed length marker showing both endpoints. The existing stroke, grade color, spacing and arrowhead settings apply. Arrows stay in text-free artwork for manual value placement later. SVG markers use explicit shaft and two-head geometry. Restricted the old omit-arrow exception to a single unambiguous measurement so it cannot contradict the new rule. Added to the editorial Math instructions and Length Arrows spec. Rebuilt ZIP inclusion and source/proposal checks passed.
+
+## Version 2.5.5 — aligned point-label groups
+
+Point labels on the same straight line use a consistent side and clearance. Horizontal groups share a text baseline; A, D and B on one base are centered below their matching points. Vertical groups use a common column and sloping groups consistent outward placement. Preserve geometry and point positions, and allow only necessary collision exceptions. Added to Math editorial instructions and the Vertex Label spec, including reserved space in text-free artwork.

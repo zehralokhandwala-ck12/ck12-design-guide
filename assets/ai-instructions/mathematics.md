@@ -27,6 +27,16 @@ Use one Math graph grid only: light grey #E6E6E6 with a 1 px stroke. Ignore colo
 
 Use 2 px strokes for diagram highlights and all legacy library styles that used a 5 px stroke. Apply this replacement to stroke width only. Keep 5 px vector-point diameter, marker spacing and other non-stroke dimensions unchanged; vectors still use the specifically approved 3 px AI stroke.
 
+## Multiple measurements — double-headed length markers required
+
+Whenever a Math diagram contains two or more linear measurements, give EACH measured span its own double-headed length-marker arrow. For example, if one side is 3 cm and another is 5 cm, show a separate two-ended marker for the 3 cm span and another for the 5 cm span. Do not leave the values floating beside sides without their markers or use one shared marker for different lengths.
+
+Each marker must indicate the exact start and end of its measured span, with a visible arrowhead at BOTH ends. Align the marker with that span and place its label clearly with it. Use the existing Length Arrows specification: 2 px stroke, grade-specific color, 10 px arrow-to-diagram-line spacing, round cap/join, and the approved compact arrowhead treatment. In AI artwork the triangular heads are approximately 10 px; keep the existing constrained-layout arrowhead exception where applicable. Reposition markers and labels when crowded rather than omitting a required end or marker.
+
+Length-marker arrows are part of the artwork and must remain even when the measurement text is reserved for manual finishing. Plan each value-to-span association before generating; add the correct measurement text manually later or preserve it as live text in an explicitly labelled editable SVG. In SVG, draw the shaft and BOTH arrowheads as explicit editable geometry under SVG-FOR-ILLUSTRATOR.md.
+
+This mandatory multi-measurement rule takes priority over the older option to omit an arrow for an obvious single measurement. That option may apply only when there is one unambiguous measurement. Before delivery, check that every intended linear measurement in a multi-measurement diagram has its own complete double-headed marker and correct span.
+
 ## Mandatory point markers for diagram labels
 
 Every diagram label naming a location, such as A, B, C, Point A, Point B, or a named vertex, must have a visible point marker at that exact location. A corner, endpoint or line intersection by itself does not count as an added point marker. A label must never float beside an unmarked location.
@@ -36,6 +46,14 @@ Plan the labelled locations before generation. Draw their point markers in the a
 Use the existing grade- and context-specific point diameter and color. Ordinary solid diagram points use #000000. Diagram, construction, number-line and vector point sizes have separate rules below; this requirement does not give them a single common diameter or resolve open-endpoint styling.
 
 Before delivery, check every intended named diagram location against its visible marker, including all labelled vertices, endpoints and relevant intersections. Add any missing markers before final export. Preserve required markers when simplifying or revising the artwork.
+
+## Point-label alignment — consistent side and baseline
+
+Treat labels for points on the same straight line or shared diagram edge as one coordinated group. Put them on the same side with consistent clearance from the line and their point markers. For a horizontal base with points A, D and B, place ALL three labels below their matching points on one shared text baseline, centered beneath the corresponding marker. Do not put A and B beside the endpoints while D sits below the base.
+
+For a vertical group, use one consistent side and a common label column. For a sloping group, use consistent outward placement and clearance while keeping each label clearly associated with its own point. Preserve the actual geometry and point positions; adjust label placement rather than moving points to achieve alignment.
+
+Check the whole group together during manual finishing and in an explicitly requested labelled SVG. If a line, angle marker, dimension arrow or another label causes a collision, first adjust the group's shared placement or spacing. Make a local exception only when needed for legibility and clear point association. Keep any required measurement markers and visible point markers. In text-free AI artwork, reserve clear, aligned space for the labels to be added later.
 
 ## Negative numbers on graph axes and number lines
 
@@ -201,6 +219,7 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=arrow-l
 | Cap | Round |
 | Corner | Round |
 | Align Stroke | Center |
+| Multiple length measurements | When two or more lengths are given, every measured span must have its own double-headed length-marker arrow showing both ends. Example: separate markers for the 3 cm and 5 cm sides. Keep markers in artwork even when measurement text is added manually. |
 
 Context / exception: Arrow placed first, then label. 10px spacing between arrow and diagram line.
 
@@ -208,7 +227,7 @@ Context / exception: Right-aligned labels are also valid depending on placement.
 
 Context / exception: If limited space or multiple labels, align the label along the direction of the line to clarify which label belongs to which segment.
 
-Context / exception: When to skip the arrow marker: No arrow needed when the measurement is already obvious (e.g. a single radius r=6cm). Arrow IS needed when there is potential confusion — e.g. a diameter where point O is the midpoint, or concentric circles where it is unclear which radius is being labelled.
+Context / exception: Single-measurement exception: An arrow may be omitted only for one unambiguous measurement, such as a single radius r=6cm. With two or more length measurements, always use a separate double-headed marker for every measured span. Arrows are also required when a single measurement could be ambiguous, such as a diameter across a midpoint or a radius in concentric circles.
 
 File: Diagram Labelling .ai Files — https://drive.google.com/open?id=1CN_AgUXP4Dc2roR0qbYdsArv28AY8N0f&usp=drive_fs
 
@@ -233,6 +252,7 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=vertex-
 | Style | 10 Bold Italic |
 | Alignment | Center (paragraph panel) |
 | Point marker | Always add a visible point at every named diagram location (A, B, C, Point A, etc.). Use the grade- and context-specific point size. Keep the marker in AI artwork even when the label text is added manually. |
+| Point-label placement | Align labels for points on the same straight line as a group: use the same side and consistent clearance. On a horizontal base, center A, D and B below their respective points on one shared text baseline; do not mix sideways endpoint labels with a lower middle label. Use a common column on vertical lines and consistent outward placement on slopes. Adjust label positions for collisions without moving the points. |
 
 File: Diagram Labelling .ai Files — https://drive.google.com/open?id=1CN_AgUXP4Dc2roR0qbYdsArv28AY8N0f&usp=drive_fs
 

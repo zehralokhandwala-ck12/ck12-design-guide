@@ -145,12 +145,13 @@ const DATA = { subjects: [
           {label:"Cap", value:"Round"},
           {label:"Corner", value:"Round"},
           {label:"Align Stroke", value:"Center"},
+          {label:"Multiple length measurements", value:"When two or more lengths are given, every measured span must have its own double-headed length-marker arrow showing both ends. Example: separate markers for the 3 cm and 5 cm sides. Keep markers in artwork even when measurement text is added manually."},
         ],
         banners:[
           {type:"note", text:"Arrow placed first, then label. 10px spacing between arrow and diagram line."},
           {type:"note", text:"<strong>Right-aligned</strong> labels are also valid depending on placement. Use left, center, or right alignment so that if text is edited later, it does not overlap the diagram."},
           {type:"note", text:"If limited space or multiple labels, align the label <strong>along the direction of the line</strong> to clarify which label belongs to which segment."},
-          {type:"info", text:"<strong>When to skip the arrow marker:</strong> No arrow needed when the measurement is already obvious (e.g. a single radius r=6cm). Arrow IS needed when there is potential confusion — e.g. a diameter where point O is the midpoint, or concentric circles where it is unclear which radius is being labelled."},
+          {type:"info", text:"<strong>Single-measurement exception:</strong> An arrow may be omitted only for one unambiguous measurement, such as a single radius r=6cm. With two or more length measurements, always use a separate double-headed marker for every measured span. Arrows are also required when a single measurement could be ambiguous, such as a diameter across a midpoint or a radius in concentric circles."},
         ]
       }
     ]},
@@ -164,6 +165,7 @@ const DATA = { subjects: [
           {label:"Style", value:"10 Bold Italic"},
           {label:"Alignment", value:"Center (paragraph panel)"},
           {label:"Point marker", value:"Always add a visible point at every named diagram location (A, B, C, Point A, etc.). Use the grade- and context-specific point size. Keep the marker in AI artwork even when the label text is added manually."},
+          {label:"Point-label placement", value:"Align labels for points on the same straight line as a group: use the same side and consistent clearance. On a horizontal base, center A, D and B below their respective points on one shared text baseline; do not mix sideways endpoint labels with a lower middle label. Use a common column on vertical lines and consistent outward placement on slopes. Adjust label positions for collisions without moving the points."},
         ]
       },
       { id:"measurement-label", label:"Measurement Label", gradeVaries:true, images:[],
