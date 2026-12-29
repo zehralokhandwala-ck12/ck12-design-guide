@@ -45,6 +45,12 @@ Apply this when manually typesetting labels and when an explicitly requested edi
 
 The existing distinction remains: equations on the graph use the compact hyphen; equations below the graph use their approved mathematical symbols. This compact graph-label convention does not change Chemistry/Physics plus/minus symbols or every minus sign in surrounding prose.
 
+## Coordinate-label comma spacing
+
+In graphs and coordinate diagrams, do not put a space after the comma in a coordinate pair. Write `A(5,2)`, `A(0,2)` and `(0,2)`, not `A(5, 2)`, `A(0, 2)` or `(0, 2)`. Apply the same rule to negative and fractional coordinates, such as `B(-1,-2/3)`; preserve the values and the approved compact negative sign.
+
+Apply this during manual label finishing and in explicitly requested live SVG text. Keep the text editable and do not let automatic formatting insert comma spacing. The normal AI artwork default remains text-free with point markers retained for later lettering. This is a coordinate-formatting rule, not a request to remove spaces after commas in ordinary sentences.
+
 ## Accuracy first
 
 Preserve coordinates, values, counts, proportions, intersections, labels' reserved positions and the meaning of arrows. Verify a graph or construction mathematically; visual resemblance is insufficient. Keep text, numerals, equations and legends for manual typesetting.
@@ -498,6 +504,7 @@ Shared rules: graph-axis (see matching sections in this appendix or the website)
 | Equation font | Latin Modern Roman CK12, 16 px |
 | Point color | #000000 |
 | Alphabet labels | Latin Modern Roman CK12, 16px, #666666, 10 Bold Italic |
+| Coordinate label spacing | No space after the comma: A(5,2), A(0,2), (0,2). Apply during manual typesetting and in editable SVG text. |
 | Axis numeral markers | Latin Modern Roman CK12, 14px, #999999, 10 Bold |
 | Axis labels (x, y) | Latin Modern Roman CK12, 14px, #999999, 10 Bold Italic |
 | Axis labels (X, X′, Y, Y′) | Latin Modern Roman CK12, 16px, #999999, 10 Bold Italic |
@@ -552,6 +559,7 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=functio
 | Equation font | Latin Modern Roman CK12, 16 px · letters 10 Bold Italic · numerals 10 Bold |
 | Axis labels (X, X′, Y, Y′) | Latin Modern Roman CK12, 16 px, #666666, 10 Bold Italic |
 | Alphabet labels | Latin Modern Roman CK12, 16px, #666666, 10 Bold Italic |
+| Coordinate label spacing | No space after the comma: A(5,2), A(0,2), (0,2). Apply during manual typesetting and in editable SVG text. |
 | Axis numeral markers | Latin Modern Roman CK12, 14px, #000000 @ 40% opacity · 10 Bold |
 | Axis labels (x, y) | Latin Modern Roman CK12, 14px, #666666, 10 Bold Italic |
 | Negative axis numerals | Use hyphen-minus - (U+002D), not mathematical minus − (U+2212): -1, -2/3. No extra space after the sign. |

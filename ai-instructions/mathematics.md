@@ -45,6 +45,12 @@ Apply this when manually typesetting labels and when an explicitly requested edi
 
 The existing distinction remains: equations on the graph use the compact hyphen; equations below the graph use their approved mathematical symbols. This compact graph-label convention does not change Chemistry/Physics plus/minus symbols or every minus sign in surrounding prose.
 
+## Coordinate-label comma spacing
+
+In graphs and coordinate diagrams, do not put a space after the comma in a coordinate pair. Write `A(5,2)`, `A(0,2)` and `(0,2)`, not `A(5, 2)`, `A(0, 2)` or `(0, 2)`. Apply the same rule to negative and fractional coordinates, such as `B(-1,-2/3)`; preserve the values and the approved compact negative sign.
+
+Apply this during manual label finishing and in explicitly requested live SVG text. Keep the text editable and do not let automatic formatting insert comma spacing. The normal AI artwork default remains text-free with point markers retained for later lettering. This is a coordinate-formatting rule, not a request to remove spaces after commas in ordinary sentences.
+
 ## Accuracy first
 
 Preserve coordinates, values, counts, proportions, intersections, labels' reserved positions and the meaning of arrows. Verify a graph or construction mathematically; visual resemblance is insufficient. Keep text, numerals, equations and legends for manual typesetting.

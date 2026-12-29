@@ -90,3 +90,8 @@ Validation: each rebuilt ZIP includes byte-identical SVG guide and the updated g
 ## Version 2.5.1 — negative graph/number-line labels
 
 Owner rule: negative numeric graph-axis and number-line labels use compact hyphen-minus U+002D, e.g. -1 and -2/3, instead of mathematical minus U+2212, to fit the available space. Added to Math and shared AI guidance, the number-line note and axis/function specs. It applies during manual lettering or authorized live SVG text; text-free generation remains the default. No global replacement of chemical charge symbols or equations below graphs is requested. Rebuilt Math ZIP includes the explicit character codes and examples; package content and proposal checks pass.
+
+
+## Version 2.5.2 — coordinate comma spacing
+
+Coordinate pairs in graph/diagram labels have no space after the comma: A(5,2), A(0,2), (0,2). The rule applies to manual lettering and authorized live SVG text, including negative/fractional coordinates; it does not alter ordinary prose punctuation or require text in otherwise unlabelled artwork. Added to Math instructions and linear/function graph specs. Rebuilt Math ZIP inclusion and source syntax checks passed.
