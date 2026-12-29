@@ -95,3 +95,8 @@ Owner rule: negative numeric graph-axis and number-line labels use compact hyphe
 ## Version 2.5.2 — coordinate comma spacing
 
 Coordinate pairs in graph/diagram labels have no space after the comma: A(5,2), A(0,2), (0,2). The rule applies to manual lettering and authorized live SVG text, including negative/fractional coordinates; it does not alter ordinary prose punctuation or require text in otherwise unlabelled artwork. Added to Math instructions and linear/function graph specs. Rebuilt Math ZIP inclusion and source syntax checks passed.
+
+
+## Version 2.5.3 — upright Greek symbols
+
+Greek mathematical symbols such as alpha, beta and gamma use the existing Latin Modern Roman Math symbol typeface (CK12 family in the guide), in Regular or Bold only. Italic/Bold Italic, mathematical-italic Unicode variants and skewed substitutes are excluded for Greek, even when neighboring Latin variables are italic. Authorized SVG text uses explicit font-style normal and remains live. Manual finishing remains the default. Coordinate labels still have no space after the comma. Added to the Math editorial file and symbol specs; regenerated package checks pass.

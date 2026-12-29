@@ -7,7 +7,7 @@ const ArtworkGuide = (() => {
     {id:'math',file:'mathematics',name:'Mathematics',description:'Grade-specific diagrams, geometry, number lines, graphs and chart rules.'}
   ];
   const base='assets/ai-instructions/';
-  const download=(file,label)=>'<a class="inline-file-link" href="'+base+file+'?v=math-coordinate252" download><span aria-hidden="true">↓</span> '+label+'</a>';
+  const download=(file,label)=>'<a class="inline-file-link" href="'+base+file+'?v=math-greek253" download><span aria-hidden="true">↓</span> '+label+'</a>';
   function render(subject){
     const selected=packs.find(p=>p.id===subject)||packs[0];
     document.getElementById('main').style.scrollPaddingTop='0px';

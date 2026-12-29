@@ -51,6 +51,14 @@ In graphs and coordinate diagrams, do not put a space after the comma in a coord
 
 Apply this during manual label finishing and in explicitly requested live SVG text. Keep the text editable and do not let automatic formatting insert comma spacing. The normal AI artwork default remains text-free with point markers retained for later lettering. This is a coordinate-formatting rule, not a request to remove spaces after commas in ordinary sentences.
 
+## Greek mathematical symbols — always upright
+
+Greek symbols such as α (alpha), β (beta), γ (gamma), δ, θ and similar mathematical symbols must NEVER be Italic or Bold Italic. Use the Latin Modern Roman math-symbol font (Latin Modern Roman CK12 in the current Math symbol specification), with Regular or Bold weight only, according to the required emphasis.
+
+This Greek-symbol rule overrides any surrounding italic alphabet-label or equation-variable style. Latin letters can retain their own approved italic style; the Greek symbols remain upright. Preserve the intended symbol and meaning.
+
+Apply the rule during manual lettering and to explicitly authorized live SVG text. Set font-style="normal" and the required regular/bold font weight on the Greek text span. Use upright Greek glyphs; avoid mathematical-italic Unicode variants, slanted substitutes, skew transforms and automatic equation formatting that silently italicizes Greek. Keep SVG text editable instead of converting the symbols to paths.
+
 ## Accuracy first
 
 Preserve coordinates, values, counts, proportions, intersections, labels' reserved positions and the meaning of arrows. Verify a graph or construction mathematically; visual resemblance is insufficient. Keep text, numerals, equations and legends for manual typesetting.
@@ -273,6 +281,8 @@ Website: https://zehralokhandwala-ck12.github.io/ck12-design-guide/?spec=math-sy
 | Property | Specification |
 |---|---|
 | Math symbol font | Latin Modern Roman CK12 (Regular) |
+| Greek symbol font | Latin Modern Roman CK12 (math symbols) |
+| Greek symbol style | Regular or Bold only; never Italic or Bold Italic. Applies to α, β, γ and other Greek mathematical symbols, including when surrounding Latin labels are italic. |
 | Prime glyph font | Latin Modern Roman CK12 · 10 Bold Italic |
 | Prime glyph size | 18 pt |
 | Prime glyph tracking | 100 in the Illustrator Character panel |

@@ -183,6 +183,8 @@ const DATA = { subjects: [
       { id:"math-symbol-label", label:"Math Symbols and Prime Glyphs", images:[],
         specs:[
           {label:"Math symbol font", value:"Latin Modern Roman CK12 (Regular)"},
+          {label:"Greek symbol font", value:"Latin Modern Roman CK12 (math symbols)"},
+          {label:"Greek symbol style", value:"Regular or Bold only; never Italic or Bold Italic. Applies to α, β, γ and other Greek mathematical symbols, including when surrounding Latin labels are italic."},
           {label:"Prime glyph font", value:"Latin Modern Roman CK12 · 10 Bold Italic"},
           {label:"Prime glyph size", value:"18 pt"},
           {label:"Prime glyph tracking", value:"100 in the Illustrator Character panel"},
